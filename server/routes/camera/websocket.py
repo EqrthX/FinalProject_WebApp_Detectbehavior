@@ -1,14 +1,28 @@
+from config.bn_supabase import supabase_admin
 import base64
 import asyncio
-from fastapi import APIRouter, WebSocket, WebSocketDisconnect
+from fastapi import APIRouter, WebSocket, WebSocketDisconnect, status
 
 from core.camera_thread import CameraThread, camera_threads
 
 router = APIRouter()
 
+def authenticate_ws(token:str | None) -> bool:
+    if not token:
+        return False
+    try:
+        res = supabase_admin.auth.get_user(token)
+        return bool(res and res.user and res.user.id)
+    except Exception:
+        return False
+
 # WebSocket สำหรับสตรีมภาพสดจากกล้อง
 @router.websocket("/ws/camera/{camera_id}")
 async def ws_camera(websocket: WebSocket, camera_id: str):
+    token = websocket.query_params.get("token")
+    if not authenticate_ws(token):
+        await websocket.close(code=status.WS_1008_POLICY_VIOLATION)
+        return
     await websocket.accept()
 
     loop = asyncio.get_running_loop()
@@ -60,6 +74,10 @@ async def ws_camera(websocket: WebSocket, camera_id: str):
 # WebSocket สำหรับส่งข้อมูลสรุป (Summary) แบบ Real-time
 @router.websocket("/ws/camera/summary/{camera_id}")
 async def ws_summary(websocket: WebSocket, camera_id: str):
+    token = websocket.query_params.get("token")
+    if not authenticate_ws(token):
+        await websocket.close(code=status.WS_1008_POLICY_VIOLATION)
+        return
     await websocket.accept()
 
     loop = asyncio.get_running_loop()

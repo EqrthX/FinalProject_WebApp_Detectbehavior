@@ -10,12 +10,12 @@ from utils.auth import verify_token
 router = APIRouter()
 
 
-@router.get("/list-camera")
-async def list_camera():
+@router.post("/list-camera")
+async def list_camera(user=Depends(verify_token)):
     return await camera_service.list_camera()
 
 
-@router.get("/start-all")
+@router.post("/start-all")
 async def start_all_detections(
     subject_id: Optional[str] = None,
     group: Optional[str] = None,
@@ -26,16 +26,18 @@ async def start_all_detections(
     )
 
 
-@router.get("/stop-all")
-async def stop_all_detections():
+@router.post("/stop-all")
+async def stop_all_detections(
+    user=Depends(verify_token)
+    ):
     return await camera_service.stop_all_detections()
 
 
-@router.get("/close-all")
-async def close_all_cameras():
+@router.post("/close-all")
+async def close_all_cameras(user=Depends(verify_token)):
     return await camera_service.close_all_cameras()
 
 
-@router.get("/summary-to-supabase")
-async def summary_to_supabase_route():
+@router.post("/summary-to-supabase")
+async def summary_to_supabase_route(user=Depends(verify_token)):
     return await summary_service.summary_to_supabase()

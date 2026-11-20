@@ -29,7 +29,7 @@ const RecordPage = () => {
   const convertClass = (cls) => {
     return CLASS_LABEL_MAP[cls] || cls;
   }
-  
+
   // ฟังก์ชันสร้างชื่อกล้องจาก id เช่น 0 -> "กล้องตัวที่ 1"
   const getCameraName = (id) => `กล้องตัวที่ ${Number(id) + 1}`;
 
@@ -72,14 +72,14 @@ const RecordPage = () => {
 
   // ฟังก์ชันเชื่อม WebSocket สำหรับ "สตรีมภาพกล้อง"
   const connectWebSocket = (cameraId) => {
+    const token = localStorage.getItem("token");
+
     const base = import.meta.env.VITE_API_BASE;
     const wsProtocol = base.startsWith("https") ? "wss" : "ws";
     const wsBase = base.replace(/^https?:\/\//, "");
     const wsUrl =
       `${wsProtocol}://${wsBase}/camera/ws/camera/${cameraId}` +
-      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}`;
-
-    console.log("[connectWebSocket] connecting", wsUrl);
+      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}&token=${token}`;
 
     const ws = new WebSocket(wsUrl);
 
@@ -127,12 +127,14 @@ const RecordPage = () => {
 
   // ฟังก์ชันเชื่อม WebSocket สำหรับรับข้อมูลสรุป (summary) ของกล้องแต่ละตัว
   const connectSummarySocket = (cameraId) => {
+    const token = localStorage.getItem("token");
+
     const base = import.meta.env.VITE_API_BASE;
     const wsProtocol = base.startsWith("https") ? "wss" : "ws";
     const wsBase = base.replace(/^https?:\/\//, "");
     const wsUrl =
       `${wsProtocol}://${wsBase}/camera/ws/camera/summary/${cameraId}` +
-      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}`;
+      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}&token=${token}`;
 
     console.log("[connectSummarySocket] connecting", wsUrl);
 
@@ -154,13 +156,13 @@ const RecordPage = () => {
       try {
         const data = JSON.parse(event.data);
 
-        if(data.type === "realtime") {
-          if(data.total_duration_sec !== undefined){
+        if (data.type === "realtime") {
+          if (data.total_duration_sec !== undefined) {
             setTimer(data.total_duration_sec);
           }
           return;
         }
-        
+
         setSummaryData((prev) => {
           const isDuplicate = prev.some(
             (item) => item.cameraId === cameraId && item.data.Time === data.Time
@@ -183,7 +185,7 @@ const RecordPage = () => {
     const initCameras = async () => {
       try {
         setLoading(true);
-        const res = await axios.get("camera/list-camera", {
+        const res = await axios.post("camera/list-camera", {
           headers: { "Cache-Control": "no-cache" },
         });
 
@@ -243,7 +245,7 @@ const RecordPage = () => {
       );
 
       try {
-        axios.get("camera/close-all");
+        axios.post("camera/close-all");
         console.log("Cleanup: เรียก API ปิดกล้องทั้งหมด");
       } catch (error) {
         console.error("ปิดกล้องทั้งหมดก่อนออกจาก Record ไม่สำเร็จ", error);
@@ -285,7 +287,7 @@ const RecordPage = () => {
         connectSummarySocket(cam.id);
       });
 
-      await axios.get(`camera/start-all`);
+      await axios.post(`camera/start-all`);
       toast.success(`เริ่มตรวจจับทุกกล้อง`);
     } catch (error) {
       setIsRecording(false);
@@ -299,7 +301,7 @@ const RecordPage = () => {
     setIsRecording(false);
 
     try {
-      await axios.get("camera/stop-all");
+      await axios.post("camera/stop-all");
       toast.success("ปิดกล้องทั้งหมดแล้ว");
     } catch {
       toast.error("ปิดกล้องทั้งหมดไม่สำเร็จ");
@@ -316,8 +318,8 @@ const RecordPage = () => {
     setTimer(0);
 
     try {
-      await axios.get(`camera/close-all`);
-      const summaryRes = await axios.get(`camera/summary-to-supabase`);
+      await axios.post(`camera/close-all`);
+      const summaryRes = await axios.post(`camera/summary-to-supabase`);
       console.log("Summary Done:", summaryRes.data);
 
       await new Promise((resolve) => setTimeout(resolve, 800));

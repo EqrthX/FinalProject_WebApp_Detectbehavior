@@ -2,7 +2,7 @@
 
 import logging
 
-from fastapi import HTTPException, status
+from fastapi import HTTPException, status, Response
 from httpx import TransportError
 from supabase import create_client
 from supabase_auth.errors import AuthApiError, AuthRetryableError
@@ -16,7 +16,7 @@ from config.bn_supabase import (
 logger = logging.getLogger(__name__)
 
 
-async def login_by_teacher_id(teacher_id: str, password: str):
+async def login_by_teacher_id(teacher_id: str, password: str, response: Response):
     try:        
 
         teacher = supabase_admin.table("teacher").select("*").eq("teacher_id", teacher_id).execute()
@@ -24,10 +24,8 @@ async def login_by_teacher_id(teacher_id: str, password: str):
         email = None
 
         if user_uuid:
-            all_users = supabase_admin.auth.admin.get_user_by_id(uid = user_uuid)
-            target_user = next(
-                (u for u in all_users if u.id == user_uuid), 
-                None)
+            user_response = supabase_admin.auth.admin.get_user_by_id(uid=user_uuid)
+            target_user = user_response.user
 
             if not target_user:
                 raise HTTPException(status_code=404, detail="ไม่พบผู้ใช้งานในระบบ Auth")
@@ -116,7 +114,24 @@ async def login_by_teacher_id(teacher_id: str, password: str):
                 major_result = supabase_admin.table("majors").select("major_name").eq("major_id", major_id).execute()
                 if major_result.data:
                     major_name = major_result.data[0]["major_name"]
+        response.set_cookie(
+            key="access_token",
+            value=login_response.session.access_token,
+            httponly=True,
+            samesite='lax',
+            secure=False,
+            max_age=3600
+        )
 
+        response.set_cookie(
+            key="refresh_token",
+            value=login_response.session.refresh_token,
+            httponly=True,
+            samesite="lax",
+            secure=False,  # Change to True in production
+            max_age=2592000,
+        )
+        
         return {
             "status": "success",
             "role": role,
@@ -137,7 +152,7 @@ async def login_by_teacher_id(teacher_id: str, password: str):
         ) from exc
 
     except Exception as exc:
-        logger.error("Unexpected login failure: %s", type(exc).__name__)
+        logger.exception("Unexpected login failure")
         raise HTTPException(
             status_code=500,
             detail="ระบบเกิดข้อผิดพลาด กรุณาลองใหม่ภายหลัง",

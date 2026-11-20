@@ -1,5 +1,6 @@
 """สแกน เริ่ม หยุด และปิดกล้อง โดยใช้ CameraThread และ state ชุดเดิม."""
 
+from cmath import exp
 import asyncio
 import time
 from typing import Optional
@@ -10,7 +11,13 @@ from config.bn_supabase import supabase_client
 from core.camera_thread import CameraThread, available_cameras, camera_threads
 
 
-async def list_camera():
+async def list_camera(user: dict):
+
+    try:
+        if user is None: 
+            return {"message": f"User not found, your can't scan camera."}
+    except Exception: pass  
+        
     cams = []
     available_cameras.clear()
     for i in range(10):
@@ -33,7 +40,6 @@ async def list_camera():
         return {"message": "ไม่เจอ USB ที่กำลังเชื่อมต่อกล้อง"}
 
     return {"cameras": cams}
-
 
 async def start_all_detections(
     subject_id: Optional[str] = None,
@@ -89,13 +95,13 @@ async def start_all_detections(
     return {"message": f"Started {len(started)} cameras", "started": started}
 
 
-async def stop_all_detections():
+async def stop_all_detections(user: dict):
     for th in camera_threads.values():
         th.detecting = False
     return {"message": "Stopped detection for all cameras"}
 
 
-async def close_all_cameras():
+async def close_all_cameras(user: dict):
     for cid, th in list(camera_threads.items()):
         th.detecting = False
 

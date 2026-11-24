@@ -96,7 +96,9 @@ class CameraThread(threading.Thread):
         self.last_class_update_time = time.time()
         self.session_id = int(time.time())
         self.start_time = None
-
+        self.frame_idx = 0
+        self.skip_frames = 3
+        
     # รีเซ็ตค่า State ต่างๆ ของกล้องให้กลับเป็นค่าเริ่มต้น
     def reset_state(self):
         with self.lock:
@@ -183,44 +185,47 @@ class CameraThread(threading.Thread):
                 annotated = frame
 
                 if self.detecting:
+                    self.frame_idx += 1
                     try:
-                        results = self.model.track(
-                            source=frame,
-                            conf=YOLO_CONF,
-                            iou=YOLO_IOU,
-                            device=self.device,
-                            verbose=False,
-                            persist=True,
-                            tracker="bytetrack.yaml",
-                        )
+                        if self.frame_idx % self.skip_frames == 0:
+                            results = self.model.track(
+                                source=frame,
+                                conf=YOLO_CONF,
+                                iou=YOLO_IOU,
+                                device=self.device,
+                                verbose=False,
+                                persist=True,
+                                tracker="bytetrack.yaml",
+                            )
 
-                        result = results[0]
-                        annotated = frame.copy()
-                        if result.boxes:
-                            for box in result.boxes:
-                                x1, y1, x2, y2 = map(int, box.xyxy[0])
-                                cls_idx = int(box.cls)
-                                raw_label = self.model.names[cls_idx]
-                                conf = float(box.conf)
+                            result = results[0]
+                            annotated = frame.copy()
+                            if result.boxes:
+                                for box in result.boxes:
+                                    x1, y1, x2, y2 = map(int, box.xyxy[0])
+                                    cls_idx = int(box.cls)
+                                    raw_label = self.model.names[cls_idx]
+                                    conf = float(box.conf)
 
-                                # ดึงค่า Config (สีและชื่อใหม่)
-                                mapping = CLASS_MAPPING.get(raw_label)
-                                label_text = mapping["label"] # ได้คำว่า "Looking Down"
-                                color = mapping["color"]
+                                    # ดึงค่า Config (สีและชื่อใหม่)
+                                    mapping = CLASS_MAPPING.get(raw_label)
+                                    label_text = mapping["label"] # ได้คำว่า "Looking Down"
+                                    color = mapping["color"]
 
-                                # 1. วาดกล่อง
-                                cv2.rectangle(annotated, (x1, y1), (x2, y2), color, 2)
+                                    # 1. วาดกล่อง
+                                    cv2.rectangle(annotated, (x1, y1), (x2, y2), color, 2)
 
-                                # 2. วาดป้ายชื่อ (พื้นหลัง + ตัวหนังสือ)
-                                text_show = f"{label_text} {conf:.2f}"
-                                (w, h), _ = cv2.getTextSize(text_show, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
-                                cv2.rectangle(annotated, (x1, y1 - 25), (x1 + w, y1), color, -1)
-                                cv2.putText(annotated, text_show, (x1, y1 - 8),
-                                            cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
-                                
-                        self.last_annotated = annotated
-                        self.process_behavior_track(result, now=time.time())
-
+                                    # 2. วาดป้ายชื่อ (พื้นหลัง + ตัวหนังสือ)
+                                    text_show = f"{label_text} {conf:.2f}"
+                                    (w, h), _ = cv2.getTextSize(text_show, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
+                                    cv2.rectangle(annotated, (x1, y1 - 25), (x1 + w, y1), color, -1)
+                                    cv2.putText(annotated, text_show, (x1, y1 - 8),
+                                                cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
+                                    
+                            self.last_annotated = annotated
+                            self.process_behavior_track(result, now=time.time())
+                        else:
+                            ...
                     except Exception as e:
                         print(f"❌ YOLO track error camera {self.camera_id}: {e}")
                         self.last_annotated = frame

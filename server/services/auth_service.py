@@ -1,6 +1,7 @@
 """ขั้นตอนเข้าสู่ระบบที่ย้ายมาจาก auth_route โดยคงการทำงานเดิม."""
 
 import logging
+import os
 
 from fastapi import HTTPException, status, Response
 from httpx import TransportError
@@ -15,6 +16,10 @@ from config.bn_supabase import (
 
 logger = logging.getLogger(__name__)
 
+# ตั้ง COOKIE_SECURE=true เมื่อ Backend อยู่หลัง HTTPS (เช่น Cloudflare Tunnel / server จริง)
+COOKIE_SECURE = os.getenv("COOKIE_SECURE", "false").lower() == "true"
+INVALID_LOGIN = "รหัสประจำตัว / อีเมล หรือรหัสผ่านไม่ถูกต้อง"
+
 
 async def login_by_teacher_id(teacher_id: str, password: str, response: Response):
     try:        
@@ -28,13 +33,13 @@ async def login_by_teacher_id(teacher_id: str, password: str, response: Response
             target_user = user_response.user
 
             if not target_user:
-                raise HTTPException(status_code=404, detail="ไม่พบผู้ใช้งานในระบบ Auth")
+                raise HTTPException(status_code=401, detail=INVALID_LOGIN)
             email = target_user.email
         else:
             email = teacher_id
 
         if not email:
-            raise HTTPException(status_code=404, detail="ผู้ใช้นี้ไม่มีอีเมลในระบบ Auth")
+            raise HTTPException(status_code=401, detail=INVALID_LOGIN)
         
         # Create an isolated auth client for this login request.
         auth_client = create_client(SUPABASE_URL, SUPABASE_KEY)
@@ -48,7 +53,7 @@ async def login_by_teacher_id(teacher_id: str, password: str, response: Response
             if exc.code == "invalid_credentials":
                 raise HTTPException(
                     status_code=401,
-                    detail="รหัสประจำตัว / อีเมล หรือรหัสผ่านไม่ถูกต้อง",
+                    detail=INVALID_LOGIN,
                 ) from exc
             if exc.code == "email_not_confirmed":
                 raise HTTPException(
@@ -118,8 +123,8 @@ async def login_by_teacher_id(teacher_id: str, password: str, response: Response
             key="access_token",
             value=login_response.session.access_token,
             httponly=True,
-            samesite='lax',
-            secure=False,
+            samesite="lax",
+            secure=COOKIE_SECURE,
             max_age=3600
         )
 
@@ -128,7 +133,7 @@ async def login_by_teacher_id(teacher_id: str, password: str, response: Response
             value=login_response.session.refresh_token,
             httponly=True,
             samesite="lax",
-            secure=False,  # Change to True in production
+            secure=COOKIE_SECURE,
             max_age=2592000,
         )
         

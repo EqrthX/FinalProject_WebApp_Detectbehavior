@@ -3,6 +3,7 @@
 from fastapi import APIRouter, Form, Response
 
 from services import auth_service
+from services.auth_service import COOKIE_SECURE
 
 auth_route = APIRouter(prefix="/api/auth", tags=["Auth"])
 
@@ -21,7 +22,7 @@ async def login_by_teacher_id(
 
 @auth_route.post("/logout")
 async def logout(response: Response):
-    response.delete_cookie(key="access_token", httponly=True, samesite="lax", secure=False)
-    response.delete_cookie(key="refresh_token", httponly=True, samesite="lax", secure=False)
+    response.delete_cookie(key="access_token", httponly=True, samesite="lax", secure=COOKIE_SECURE)
+    response.delete_cookie(key="refresh_token", httponly=True, samesite="lax", secure=COOKIE_SECURE)
     
     return {"status": "success", "detail": "ลงชื่อออกจากระบบสำเร็จ"}

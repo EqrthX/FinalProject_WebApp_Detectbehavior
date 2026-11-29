@@ -107,10 +107,10 @@ def _build_daily_row(data: dict, summary_date: str, avg_att: float, avg_non: flo
     }
 
 
-async def summary_to_supabase():
+async def summary_to_supabase(actor: dict):
     files = get_all_pending_files()
     print(f"📂 Found {len(files)} files pending upload")
-    
+
     if not files:
         return {"message": "ไม่มีข้อมูลค้างอยู่", "inserted": 0}
 
@@ -121,6 +121,10 @@ async def summary_to_supabase():
     for path in files:
         data = _read_log_file(path)
         if not data:
+            continue
+
+        # อาจารย์อัปโหลดได้เฉพาะ session ของตัวเอง แอดมินอัปโหลดได้ทั้งหมด
+        if not actor.get("is_admin") and data.get("teacher_id") != actor.get("teacher_code"):
             continue
 
         records = data.get("records", [])

@@ -208,7 +208,7 @@ class CameraThread(threading.Thread):
                                     conf = float(box.conf)
 
                                     # ดึงค่า Config (สีและชื่อใหม่)
-                                    mapping = CLASS_MAPPING.get(raw_label)
+                                    mapping = CLASS_MAPPING.get(raw_label, CLASS_MAPPING["Other"])
                                     label_text = mapping["label"] # ได้คำว่า "Looking Down"
                                     color = mapping["color"]
 

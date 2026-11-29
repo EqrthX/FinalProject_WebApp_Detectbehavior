@@ -51,7 +51,7 @@ VITE_SUPABASE_URL_CLIENT=https://your-supabase-url.supabase.co
 VITE_SUPABASE_KEY_CLIENT=your-anon-key
 ```
 
-> **หมายเหตุ:** หากต้องการรันระบบผ่านการแชร์เน็ต/อินเทอร์เน็ตภายนอก (เช่น ngrok หรือ Cloudflare Tunnel) ให้แก้ไข `VITE_API_BASE` ให้เป็น URL ที่ได้จาก Tunnel นั้นๆ เช่น `https://xxxx.ngrok-free.app/api`
+> **หมายเหตุ:** ถ้ารันบนเครื่องตัวเองอย่างเดียวไม่ต้องใช้ Tunnel แต่ถ้าใช้ Frontend บน Vercel ต้องให้ `VITE_API_BASE` เป็น URL แบบ HTTPS ของ Backend (เช่นจาก Cloudflare Tunnel `https://xxxx.trycloudflare.com/api`) แล้ว redeploy ทุกครั้งที่ URL เปลี่ยน ดูรายละเอียดที่หัวข้อ "การ Deploy" ใน README หลัก
 
 ---
 

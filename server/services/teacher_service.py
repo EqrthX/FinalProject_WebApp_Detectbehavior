@@ -1,9 +1,13 @@
-"""สร้างบัญชีและข้อมูลอาจารย์ด้วยขั้นตอนเดิมของโปรเจกต์."""
+"""สร้างและลบบัญชีอาจารย์ (เรียกได้เฉพาะแอดมินผ่าน admin_route)."""
+
+import logging
 
 from fastapi import HTTPException
 
 from config.bn_supabase import supabase_admin
 from schemas.teacher import TeacherCreateSchema
+
+logger = logging.getLogger(__name__)
 
 
 async def create_teacher(teacher: TeacherCreateSchema): # 3. รับค่าผ่าน Schema
@@ -47,5 +51,29 @@ async def create_teacher(teacher: TeacherCreateSchema): # 3. รับค่า�
             return {"status": "success", "detail": "เพิ่มอาจารย์เสร็จสิ้น (No data returned)"}
 
     except Exception as e:
-        print(f"Error Create Teacher: {e}") 
-        raise HTTPException(status_code=400, detail=str(e))
+        # ไม่ส่งข้อความ error ภายในกลับไปที่ client ให้เก็บไว้ใน log ฝั่ง server แทน
+        logger.error("Create teacher failed: %s", e)
+        message = str(e).lower()
+        if "already" in message or "duplicate" in message:
+            raise HTTPException(status_code=409, detail="อีเมลหรือรหัสอาจารย์นี้มีอยู่ในระบบแล้ว")
+        raise HTTPException(status_code=400, detail="ไม่สามารถเพิ่มอาจารย์ได้ กรุณาตรวจสอบข้อมูลอีกครั้ง")
+
+
+async def delete_teacher(user_id: str):
+    """ลบข้อมูลอาจารย์และบัญชี Auth ที่ผูกกัน."""
+    try:
+        supabase_admin.table("teacher").delete().eq("id", user_id).execute()
+    except Exception as e:
+        # 23503 = foreign key violation: อาจารย์ยังมีตารางสอนอยู่
+        if getattr(e, "code", None) == "23503" or "23503" in str(e):
+            raise HTTPException(status_code=409, detail="ลบข้อมูลไม่สำเร็จ เนื่องจากอาจารย์ท่านนี้มีตารางสอนอยู่")
+        logger.error("Delete teacher failed: %s", e)
+        raise HTTPException(status_code=400, detail="ลบข้อมูลไม่สำเร็จ")
+
+    # ลบบัญชี Auth ด้วย ไม่ให้เหลือบัญชีกำพร้าที่ยัง login ได้
+    try:
+        supabase_admin.auth.admin.delete_user(user_id)
+    except Exception as e:
+        logger.warning("Teacher row deleted but auth user removal failed: %s", e)
+
+    return {"status": "success", "detail": "ลบข้อมูลเรียบร้อย"}

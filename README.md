@@ -130,9 +130,14 @@ pip install -r requirement_cpu.txt
 SUPABASE_URL=https://your-project.supabase.co
 SUPABASE_KEY=your-anon-key
 SUPABASE_SERVICE_KEY=your-service-role-key
+
+# โดเมน Frontend ที่อนุญาตให้เรียก API (คั่นด้วยจุลภาค) ค่าเริ่มต้นคือ localhost:5173
+ALLOWED_ORIGINS=http://localhost:5173
+# ตั้งเป็น true เมื่อ Backend อยู่หลัง HTTPS (เช่น Cloudflare Tunnel)
+COOKIE_SECURE=false
 ```
 
-> **หมายเหตุ:** ค่าเหล่านี้หาได้จาก Supabase Dashboard → Settings → API
+> **หมายเหตุ:** ค่า Supabase หาได้จาก Supabase Dashboard → Settings → API
 
 ---
 
@@ -186,25 +191,60 @@ Frontend จะรันที่ → `http://localhost:5173`
 
 ## 🌐 การ Deploy (แชร์ให้คนอื่นใช้งาน)
 
-เนื่องจากระบบต้องใช้กล้อง USB จริง เครื่องที่ต่อกล้องต้องเปิดอยู่ตลอดเวลา
-แนะนำใช้ **Cloudflare Tunnel** เพื่อ Expose Backend ออก Internet ฟรี:
+### ต้องใช้ Cloudflare Tunnel ไหม?
+
+| วิธีใช้งาน | ต้องใช้ Tunnel ไหม |
+|---|---|
+| รันทุกอย่างบนเครื่องตัวเอง (`localhost:5173` + `localhost:8000`) | ❌ ไม่ต้อง |
+| เปิดจากเครื่องอื่นในวง LAN/Wi-Fi เดียวกัน | ❌ ไม่ต้อง ใช้ IP เครื่อง เช่น `http://192.168.1.10:8000/api` |
+| ใช้ Frontend บน **Vercel** (เว็บ Live) | ✅ **ต้องมี** Backend ที่เป็น URL สาธารณะแบบ **HTTPS** |
+
+เหตุผล: Frontend บน Vercel รันใน browser ของผู้ใช้แต่ละคน จึงเรียก `localhost` ของเครื่องเราไม่ได้
+และหน้าเว็บ HTTPS เรียก API ที่เป็น `http://` ไม่ได้ (browser บล็อก mixed content)
+Cloudflare Tunnel เป็นวิธีฟรีที่ให้ URL แบบ HTTPS กับ Backend ที่รันอยู่บนเครื่องที่ต่อกล้อง
+(ถ้าย้าย Backend ไปอยู่บน server ที่มี HTTPS อยู่แล้ว ก็ไม่ต้องใช้ Tunnel)
+
+> ⚠️ เครื่องที่ต่อกล้อง USB ยังเป็น server อยู่ และต้องเปิดเครื่องทิ้งไว้ตลอดเวลาที่ใช้งาน
+
+### ขั้นตอน (Quick Tunnel — ไม่ต้องมีบัญชี / โดเมน)
+
+**1. รัน Backend ตามปกติ** (ดูหัวข้อ "วิธีรันโปรเจกต์") ที่ port `8000`
+
+**2. ติดตั้งและเปิด Tunnel ใน Terminal ใหม่:**
 
 ```bash
-# ติดตั้ง cloudflared
 winget install --id Cloudflare.cloudflared
-
-# Expose backend port 8000
 cloudflared tunnel --url http://localhost:8000
-# ได้ URL เช่น: https://xxxx.trycloudflare.com
+# จะได้ URL เช่น: https://xxxx.trycloudflare.com
 ```
 
-จากนั้นอัปเดต `client/.env`:
+**3. ตั้งค่า Environment Variable ของ Frontend** ใน Vercel → Project → Settings → Environment Variables
 
 ```env
 VITE_API_BASE=https://xxxx.trycloudflare.com/api
+VITE_SUPABASE_URL_CLIENT=https://your-project.supabase.co
+VITE_SUPABASE_KEY_CLIENT=your-anon-key
 ```
 
-และ Deploy Frontend ขึ้น **[Vercel](https://vercel.com)** ได้เลยฟรี ✅
+**4. อนุญาตโดเมน Vercel ฝั่ง Backend** ใน `server/.env` แล้วรีสตาร์ท Backend
+
+```env
+ALLOWED_ORIGINS=http://localhost:5173,https://your-app.vercel.app
+COOKIE_SECURE=true
+```
+
+ถ้าไม่ใส่ โดเมน Vercel จะโดน CORS บล็อก
+
+**5. กด Redeploy บน Vercel** — ค่า `VITE_*` ถูกฝังตอน build ถ้าแก้แล้วไม่ redeploy จะยังใช้ URL เก่า
+
+WebSocket ไม่ต้องตั้งแยก: Frontend แปลง `https://` เป็น `wss://` ให้อัตโนมัติ และ Cloudflare Tunnel รองรับ WebSocket
+
+### ข้อจำกัดของ Quick Tunnel
+
+- **URL เปลี่ยนทุกครั้งที่รัน `cloudflared` ใหม่** → ต้องแก้ `VITE_API_BASE` และ redeploy Vercel ทุกครั้ง
+- ถ้าต้องการ URL คงที่ ให้ใช้ **Named Tunnel** (ฟรี แต่ต้องมีบัญชี Cloudflare และโดเมนที่ผูกกับ Cloudflare)
+  ดูวิธีที่ [Cloudflare Tunnel docs](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/)
+- Quick Tunnel เหมาะกับการ demo / ทดสอบ ไม่ควรใช้เป็น production
 
 ---
 
@@ -220,7 +260,7 @@ VITE_API_BASE=https://xxxx.trycloudflare.com/api
 ## ⚠️ หมายเหตุสำคัญ
 
 - Model weights (`best.pt`) ต้องอยู่ใน `datasetnew_boundingbox/datasetnew_boundingbox/detect/train/weights/best.pt`
-- กล้อง USB ต้องต่ออยู่กับเครื่องที่รัน Backend เท่านั้น
+- กล้อง USB ต้องต่ออยู่กับเครื่องที่รัน Backend เท่านั้น (Backend ใช้ `cv2.VideoCapture` เปิดกล้องของเครื่องตัวเอง จึงยกไปรันบน cloud ตรง ๆ ไม่ได้)
 - ข้อมูลจะถูก Buffer ไว้ใน `server/jsonlogs/` และอัปโหลดไป Supabase เมื่อกด "จบการตรวจจับ"
 
 ---

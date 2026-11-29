@@ -242,29 +242,15 @@ export const DeleteConfirmModal = ({ isOpen, onClose, onConfirm, title = "ลบ
 // =========================================================
 export const deleteTeacher = async (id) => {
   try {
-    // 🟢 สั่งลบข้อมูลเลย (ไม่ต้องเช็ค count ก่อน)
-    const { error } = await supabase.from("teacher").delete().eq("id", id);
-
-    if (error) {
-      // 🟢 ดักจับ Error Code '23503' (Foreign Key Violation)
-      // แปลว่าลบไม่ได้ เพราะข้อมูลถูกใช้อยู่ในตารางอื่น (เช่น class_schedule)
-      if (error.code === '23503') {
-        toast.error("ลบข้อมูลไม่สำเร็จ เนื่องจากอาจารย์ท่านนี้มีตารางสอนอยู่");
-        return false;
-      }
-      
-      // ถ้าเป็น Error อื่นๆ ให้โยนไปที่ catch
-      throw error;
-    }
-
-    // ถ้าไม่มี Error แปลว่าลบสำเร็จ
+    // ลบผ่าน Backend ที่ตรวจสิทธิ์แอดมิน (ไม่ลบตรงจาก Supabase ด้วย anon key)
+    await axios.delete(`admin/teacher/${id}`);
     toast.success("ลบข้อมูลเรียบร้อย");
     return true;
-
   } catch (err) {
     console.error("Delete Error:", err);
-    // แสดง Error อื่นๆ (ถ้ามี)
-    toast.error("เกิดข้อผิดพลาด: " + (err.message || "ลบข้อมูลไม่สำเร็จ"));
+    // 409 = อาจารย์ยังมีตารางสอนอยู่ (Backend ส่งข้อความมาให้แล้ว)
+    const detail = err.response?.data?.detail;
+    toast.error(typeof detail === "string" ? detail : "ลบข้อมูลไม่สำเร็จ");
     return false;
   }
 };

@@ -1,5 +1,12 @@
-import json, os, glob
+import json, os, glob, re
 from datetime import datetime
+
+_UNSAFE_CHARS = re.compile(r"[^A-Za-z0-9_-]")
+
+
+def _safe_part(value) -> str:
+    """กันค่าจากผู้ใช้ (เช่น ../) ไม่ให้กลายเป็น path ในชื่อไฟล์."""
+    return _UNSAFE_CHARS.sub("_", str(value))[:64] or "none"
 
 def get_json_dir():
     base_dir = os.path.dirname(os.path.abspath(__file__))
@@ -12,7 +19,17 @@ def get_json_dir():
 def get_buffer_file(camera_id: str, teacher_id: str, subject_id: str, group, session_id):
     buffer_dir = get_json_dir()
     # ใส่ session_id ลงไปในชื่อไฟล์
-    return os.path.join(buffer_dir, f"camera_{int(camera_id) + 1}_{teacher_id}_{subject_id}_{group}_{session_id}.json")
+    name = "_".join([
+        f"camera_{int(camera_id) + 1}",
+        _safe_part(teacher_id),
+        _safe_part(subject_id),
+        _safe_part(group),
+        _safe_part(session_id),
+    ]) + ".json"
+    path = os.path.join(buffer_dir, name)
+    if os.path.dirname(os.path.abspath(path)) != os.path.abspath(buffer_dir):
+        raise ValueError("invalid buffer path")
+    return path
 
 # ✅ ปรับแก้: รับ parameter session_id เพิ่ม
 def save_buffer(camera_id: str, teacher_id, ATT, NON, class_json, subject_id: str, group, class_duration, session_id):

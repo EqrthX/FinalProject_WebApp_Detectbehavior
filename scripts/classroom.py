@@ -5,8 +5,11 @@ import time
 from datetime import datetime
 
 class ClassroomLoggerBBox:
-    def __init__(self, source=0):
+    def __init__(self, source=0, duration=35):
         print("Loading models with Tracking enabled...")
+        self.duration = duration
+        if self.duration:
+            print(f"Auto-stop duration set to: {self.duration} seconds")
         
         # 1. โมเดลตรวจจับโทรศัพท์ (ใช้ตัวเดิม)
         self.model_phone = YOLO('yolov8n.pt') 
@@ -48,12 +51,21 @@ class ClassroomLoggerBBox:
 
     def run(self):
         try:
+            start_time = None
             while self.cap.isOpened():
                 success, frame = self.cap.read()
                 if not success: break
                 
-                privacy_frame = np.zeros(frame.shape, dtype=np.uint8)
+                if start_time is None:
+                    start_time = time.time()
+                
                 current_time = time.time()
+                elapsed_time = current_time - start_time
+                if self.duration is not None and elapsed_time >= self.duration:
+                    print(f"\nครบกำหนดเวลา {self.duration} วินาทีแล้ว ปิดโปรแกรมอัตโนมัติ...")
+                    break
+                
+                privacy_frame = np.zeros(frame.shape, dtype=np.uint8)
                 should_log = (current_time - self.last_log_time) >= self.log_interval
                 timestamp_str = datetime.now().strftime("%H:%M:%S.%f")[:-3]
 
@@ -106,6 +118,12 @@ class ClassroomLoggerBBox:
                 if should_log:
                     self.last_log_time = current_time
                     self.file.flush()
+
+                # แสดงเวลานับถอยหลังบนหน้าจอ
+                if self.duration is not None and self.show_text:
+                    time_left = max(0, int(self.duration - elapsed_time))
+                    cv2.putText(privacy_frame, f"Time left: {time_left}s", (10, 30), 
+                                cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 255), 2)
 
                 cv2.imshow("Classroom Logger (BBox)", privacy_frame)
                 

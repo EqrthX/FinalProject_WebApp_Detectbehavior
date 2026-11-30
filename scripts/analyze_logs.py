@@ -23,11 +23,13 @@ CLASS_MAPPING = {
     # Looking Away
     "looking away": "Looking Away",
     "look left": "Looking Away",
+    "look right": "Looking Away",
 
     # Looking down to write
     "sleeping": "Looking down to write",
     "looking down to write": "Looking down to write",
-
+    "looking down": "Looking down to write",
+    
     # Using Phone
     "using phone": "Using Phone"
 }
@@ -296,20 +298,34 @@ for model_name in sorted(os.listdir(BASE_PATH)):
 
             # ==================================================
             # ถ้าไม่มี prediction
+            # - ไม่มีบรรทัด log เลย -> ข้าม
+            # - มี log แต่เป็น Unknown ทั้งหมด (เช่น note / lookdown ที่โมเดลตรวจไม่เจอ)
+            #   -> ไม่ข้าม นับเป็น 0% (Total Logs = จำนวนบรรทัด Unknown)
             # ==================================================
+            no_detection_total = 0
+
             if len(predictions) == 0:
 
+                if sum(unmapped.values()) == 0:
+
+                    log_print(
+                        "⚠️ ไม่มีข้อมูลที่อ่านได้"
+                    )
+                    continue
+
+                no_detection_total = sum(unmapped.values())
+
                 log_print(
-                    "⚠️ ไม่มีข้อมูลที่อ่านได้"
+                    "⚠️ โมเดลตรวจไม่เจอเลย (Unknown ทั้งไฟล์) "
+                    "-> นับเป็น 0%"
                 )
-                continue
 
             # ==================================================
             # นับจำนวน class
             # ==================================================
             counter = Counter(predictions)
 
-            total = len(predictions)
+            total = len(predictions) or no_detection_total
 
             correct = counter.get(
                 ground_truth,

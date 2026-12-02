@@ -14,7 +14,7 @@ const Schedule = () => {
   // --- State สำหรับ Modal ---
   const [showModal, setShowModal] = useState(false);
   const [modalData, setModalData] = useState(null);
-  const [modalLoading, setModalLoading] = useState(false);
+  const [, setModalLoading] = useState(false);
 
   const days = ["จันทร์", "อังคาร", "พุธ", "พฤหัสบดี", "ศุกร์"];
   const timeSlots = [8, 9, 10, 11, 12, 13, 14, 15, 16];

@@ -1,0 +1,37 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:34:47.677 | ID:1 | Using Phone   | 60% | Phone:False
+14:34:48.221 | ID:2 | Looking at the board | 81% | Phone:False
+14:34:48.764 | ID:1 | Using Phone   | 63% | Phone:False
+14:34:50.893 | ID:1 | Using Phone   | 63% | Phone:False
+14:34:51.436 | ID:1 | Using Phone   | 54% | Phone:False
+14:35:01.180 | ID:4 | Using Phone   | 61% | Phone:False
+14:35:01.725 | ID:4 | Using Phone   | 71% | Phone:False
+14:35:02.269 | ID:4 | Using Phone   | 70% | Phone:False
+14:35:02.813 | ID:4 | Using Phone   | 67% | Phone:False
+14:35:03.356 | ID:4 | Using Phone   | 59% | Phone:False
+14:35:03.901 | ID:4 | Using Phone   | 60% | Phone:False
+14:35:04.444 | ID:4 | Using Phone   | 66% | Phone:False
+14:35:04.988 | ID:4 | Using Phone   | 67% | Phone:False
+14:35:05.533 | ID:4 | Using Phone   | 65% | Phone:False
+14:35:06.077 | ID:4 | Using Phone   | 70% | Phone:False
+14:35:06.621 | ID:4 | Using Phone   | 66% | Phone:False
+14:35:07.165 | ID:4 | Using Phone   | 55% | Phone:False
+14:35:07.693 | ID:4 | Using Phone   | 58% | Phone:False
+14:35:08.204 | ID:4 | Using Phone   | 55% | Phone:False
+14:35:08.749 | ID:4 | Using Phone   | 66% | Phone:False
+14:35:09.293 | ID:4 | Using Phone   | 62% | Phone:False
+14:35:09.837 | ID:4 | Using Phone   | 62% | Phone:False
+14:35:10.381 | ID:4 | Using Phone   | 61% | Phone:False
+14:35:10.925 | ID:4 | Using Phone   | 57% | Phone:False
+14:35:11.469 | ID:4 | Using Phone   | 67% | Phone:False
+14:35:12.012 | ID:4 | Using Phone   | 54% | Phone:False
+14:35:12.557 | ID:4 | Using Phone   | 53% | Phone:False
+14:35:13.101 | ID:4 | Using Phone   | 59% | Phone:False
+14:35:13.644 | ID:4 | Using Phone   | 55% | Phone:False
+14:35:14.732 | ID:4 | Using Phone   | 55% | Phone:False
+14:35:15.276 | ID:4 | Using Phone   | 59% | Phone:False
+14:35:15.821 | ID:4 | Using Phone   | 64% | Phone:False
+14:35:16.364 | ID:4 | Using Phone   | 58% | Phone:False
+14:35:16.893 | ID:4 | Using Phone   | 67% | Phone:False
+14:35:17.404 | ID:4 | Using Phone   | 63% | Phone:False

@@ -1,0 +1,89 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+16:02:13.806 | ID:1 | Front         | 88% | Phone:False
+16:02:14.351 | ID:1 | Front         | 89% | Phone:False
+16:02:14.910 | ID:1 | Front         | 90% | Phone:False
+16:02:15.456 | ID:1 | Front         | 89% | Phone:False
+16:02:16.018 | ID:1 | Front         | 89% | Phone:False
+16:02:16.576 | ID:1 | Front         | 90% | Phone:False
+16:02:17.104 | ID:1 | Front         | 90% | Phone:False
+16:02:17.621 | ID:1 | Front         | 91% | Phone:False
+16:02:18.152 | ID:1 | Front         | 90% | Phone:False
+16:02:18.725 | ID:1 | Front         | 90% | Phone:False
+16:02:19.242 | ID:1 | Front         | 89% | Phone:False
+16:02:19.802 | ID:1 | Front         | 90% | Phone:False
+16:02:20.361 | ID:1 | Front         | 88% | Phone:False
+16:02:20.922 | ID:1 | Front         | 90% | Phone:False
+16:02:21.452 | ID:1 | Front         | 89% | Phone:False
+16:02:21.979 | ID:1 | Front         | 88% | Phone:False
+16:02:22.506 | ID:1 | Front         | 88% | Phone:False
+16:02:23.038 | ID:1 | Front         | 89% | Phone:False
+16:02:23.552 | ID:1 | Front         | 89% | Phone:False
+16:02:24.092 | ID:1 | Front         | 89% | Phone:False
+16:02:24.637 | ID:1 | Front         | 90% | Phone:False
+16:02:25.209 | ID:1 | Front         | 90% | Phone:False
+16:02:25.772 | ID:1 | Front         | 90% | Phone:False
+16:02:26.284 | ID:1 | Front         | 89% | Phone:False
+16:02:26.842 | ID:1 | Front         | 89% | Phone:False
+16:02:27.385 | ID:1 | Front         | 89% | Phone:False
+16:02:27.944 | ID:1 | Front         | 89% | Phone:False
+16:02:28.457 | ID:1 | Front         | 90% | Phone:False
+16:02:29.014 | ID:1 | Front         | 89% | Phone:False
+16:02:29.525 | ID:1 | Front         | 89% | Phone:False
+16:02:30.038 | ID:1 | Front         | 89% | Phone:False
+16:02:30.563 | ID:1 | Front         | 88% | Phone:False
+16:02:31.092 | ID:1 | Front         | 88% | Phone:False
+16:02:31.624 | ID:1 | Front         | 88% | Phone:False
+16:02:32.151 | ID:1 | Front         | 89% | Phone:False
+16:02:32.709 | ID:1 | Front         | 88% | Phone:False
+16:02:33.240 | ID:1 | Front         | 88% | Phone:False
+16:02:33.240 | ID:2 | Unknown       | 0% | Phone:False
+16:02:33.779 | ID:1 | Front         | 89% | Phone:False
+16:02:33.779 | ID:2 | Unknown       | 0% | Phone:False
+16:02:34.306 | ID:1 | Front         | 89% | Phone:False
+16:02:34.306 | ID:2 | Unknown       | 0% | Phone:False
+16:02:34.821 | ID:1 | Front         | 87% | Phone:False
+16:02:34.821 | ID:2 | Unknown       | 0% | Phone:False
+16:02:35.396 | ID:1 | Front         | 89% | Phone:False
+16:02:35.396 | ID:2 | Unknown       | 0% | Phone:False
+16:02:35.924 | ID:1 | Front         | 89% | Phone:False
+16:02:35.924 | ID:2 | Unknown       | 0% | Phone:False
+16:02:36.484 | ID:1 | Front         | 88% | Phone:False
+16:02:36.484 | ID:2 | Unknown       | 0% | Phone:False
+16:02:37.024 | ID:1 | Front         | 88% | Phone:False
+16:02:37.024 | ID:2 | Unknown       | 0% | Phone:False
+16:02:37.570 | ID:1 | Front         | 88% | Phone:False
+16:02:37.570 | ID:2 | Unknown       | 0% | Phone:False
+16:02:38.112 | ID:1 | Front         | 88% | Phone:False
+16:02:38.112 | ID:2 | Unknown       | 0% | Phone:False
+16:02:38.622 | ID:1 | Front         | 87% | Phone:False
+16:02:38.622 | ID:2 | Unknown       | 0% | Phone:False
+16:02:39.178 | ID:1 | Front         | 84% | Phone:False
+16:02:39.178 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:39.689 | ID:1 | Front         | 88% | Phone:False
+16:02:39.689 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:40.252 | ID:1 | Front         | 85% | Phone:False
+16:02:40.252 | ID:2 | Unknown       | 0% | Phone:False
+16:02:40.791 | ID:1 | Front         | 88% | Phone:False
+16:02:41.355 | ID:1 | Front         | 89% | Phone:False
+16:02:41.355 | ID:2 | Unknown       | 0% | Phone:False
+16:02:41.893 | ID:1 | Front         | 87% | Phone:False
+16:02:41.893 | ID:2 | Unknown       | 0% | Phone:False
+16:02:42.440 | ID:1 | Front         | 89% | Phone:False
+16:02:42.440 | ID:2 | Unknown       | 0% | Phone:False
+16:02:42.965 | ID:1 | Front         | 88% | Phone:False
+16:02:42.965 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:43.537 | ID:1 | Front         | 88% | Phone:False
+16:02:43.537 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:44.086 | ID:1 | Front         | 89% | Phone:False
+16:02:44.086 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:44.609 | ID:1 | Front         | 89% | Phone:False
+16:02:44.609 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:45.174 | ID:1 | Front         | 88% | Phone:False
+16:02:45.174 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:45.699 | ID:1 | Front         | 88% | Phone:False
+16:02:45.699 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:46.227 | ID:1 | Front         | 88% | Phone:False
+16:02:46.227 | ID:2 | Hand Up       | 85% | Phone:False
+16:02:46.807 | ID:1 | Front         | 88% | Phone:False
+16:02:46.807 | ID:2 | Unknown       | 0% | Phone:False

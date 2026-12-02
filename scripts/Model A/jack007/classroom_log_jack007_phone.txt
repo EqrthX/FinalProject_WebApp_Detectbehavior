@@ -1,0 +1,70 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:55:21.528 | ID:1 | Using Phone           | 82% | Phone:True
+13:55:21.528 | ID:2 | Looking at the board  | 64% | Phone:True
+13:55:22.208 | ID:1 | Using Phone           | 81% | Phone:True
+13:55:22.717 | ID:1 | Using Phone           | 81% | Phone:True
+13:55:23.219 | ID:1 | Using Phone           | 82% | Phone:True
+13:55:23.749 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:24.279 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:24.793 | ID:1 | Using Phone           | 81% | Phone:True
+13:55:25.323 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:25.843 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:26.354 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:26.897 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:27.415 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:27.922 | ID:1 | Using Phone           | 76% | Phone:True
+13:55:28.450 | ID:1 | Using Phone           | 76% | Phone:True
+13:55:28.951 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:29.480 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:29.994 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:30.514 | ID:1 | Using Phone           | 73% | Phone:True
+13:55:31.052 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:31.555 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:32.083 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:32.586 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:33.090 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:33.618 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:34.146 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:34.659 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:35.162 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:35.683 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:36.213 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:36.728 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:37.258 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:37.777 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:38.290 | ID:1 | Using Phone           | 82% | Phone:True
+13:55:38.821 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:39.334 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:39.858 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:40.386 | ID:1 | Using Phone           | 80% | Phone:True
+13:55:40.917 | ID:1 | Using Phone           | 82% | Phone:True
+13:55:41.427 | ID:1 | Using Phone           | 81% | Phone:True
+13:55:41.954 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:42.456 | ID:1 | Using Phone           | 78% | Phone:False
+13:55:42.994 | ID:1 | Using Phone           | 80% | Phone:False
+13:55:43.524 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:44.028 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:44.546 | ID:1 | Using Phone           | 81% | Phone:True
+13:55:45.060 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:45.561 | ID:1 | Using Phone           | 79% | Phone:True
+13:55:46.082 | ID:1 | Using Phone           | 78% | Phone:True
+13:55:46.594 | ID:1 | Using Phone           | 77% | Phone:True
+13:55:47.122 | ID:1 | Using Phone           | 80% | Phone:True
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 1 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 1 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 50 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 50 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 1.96% | ไม่ตั้งใจเรียน 98.04%
+==================================================

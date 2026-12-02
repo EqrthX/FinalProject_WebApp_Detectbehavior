@@ -1,0 +1,46 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:19:19.525 | ID:1 | Using Phone   | 55% | Phone:True
+15:19:28.725 | ID:8 | Using Phone   | 71% | Phone:True
+15:19:29.813 | ID:8 | Looking at the board | 70% | Phone:False
+15:19:30.357 | ID:8 | Looking at the board | 62% | Phone:False
+15:19:30.901 | ID:9 | Using Phone   | 81% | Phone:True
+15:19:31.445 | ID:9 | Using Phone   | 78% | Phone:True
+15:19:31.989 | ID:9 | Using Phone   | 80% | Phone:False
+15:19:32.532 | ID:9 | Using Phone   | 73% | Phone:True
+15:19:33.077 | ID:9 | Using Phone   | 68% | Phone:True
+15:19:33.620 | ID:9 | Using Phone   | 66% | Phone:False
+15:19:34.164 | ID:9 | Using Phone   | 63% | Phone:False
+15:19:34.709 | ID:9 | Using Phone   | 66% | Phone:False
+15:19:35.237 | ID:9 | Using Phone   | 69% | Phone:True
+15:19:35.748 | ID:9 | Using Phone   | 64% | Phone:False
+15:19:36.293 | ID:9 | Using Phone   | 67% | Phone:True
+15:19:36.836 | ID:9 | Using Phone   | 63% | Phone:True
+15:19:37.381 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:37.925 | ID:9 | Using Phone   | 61% | Phone:True
+15:19:38.468 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:39.012 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:39.557 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:40.101 | ID:9 | Using Phone   | 64% | Phone:True
+15:19:40.644 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:41.189 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:41.733 | ID:9 | Using Phone   | 61% | Phone:True
+15:19:42.277 | ID:9 | Using Phone   | 59% | Phone:True
+15:19:42.821 | ID:9 | Using Phone   | 59% | Phone:True
+15:19:43.365 | ID:9 | Using Phone   | 58% | Phone:True
+15:19:43.909 | ID:9 | Using Phone   | 61% | Phone:True
+15:19:44.437 | ID:9 | Using Phone   | 62% | Phone:True
+15:19:44.948 | ID:9 | Using Phone   | 63% | Phone:True
+15:19:45.494 | ID:9 | Using Phone   | 60% | Phone:True
+15:19:46.036 | ID:9 | Using Phone   | 60% | Phone:True
+15:19:46.581 | ID:9 | Using Phone   | 59% | Phone:True
+15:19:47.124 | ID:9 | Using Phone   | 58% | Phone:True
+15:19:47.669 | ID:9 | Using Phone   | 58% | Phone:True
+15:19:48.213 | ID:9 | Using Phone   | 58% | Phone:True
+15:19:48.756 | ID:9 | Using Phone   | 58% | Phone:True
+15:19:49.300 | ID:9 | Using Phone   | 64% | Phone:True
+15:19:49.845 | ID:9 | Using Phone   | 59% | Phone:True
+15:19:50.388 | ID:9 | Using Phone   | 64% | Phone:True
+15:19:50.933 | ID:9 | Using Phone   | 66% | Phone:True
+15:19:51.477 | ID:9 | Using Phone   | 55% | Phone:True
+15:19:52.021 | ID:9 | Using Phone   | 63% | Phone:True

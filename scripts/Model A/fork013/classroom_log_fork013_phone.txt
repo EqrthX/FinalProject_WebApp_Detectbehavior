@@ -1,0 +1,89 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:43:13.296 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:13.832 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:14.349 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:14.851 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:15.364 | ID:1 | Using Phone           | 75% | Phone:True
+14:43:15.870 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:16.401 | ID:1 | Using Phone           | 74% | Phone:True
+14:43:16.905 | ID:1 | Using Phone           | 74% | Phone:True
+14:43:17.406 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:17.936 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:18.468 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:18.970 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:19.502 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:20.030 | ID:1 | Using Phone           | 73% | Phone:True
+14:43:20.531 | ID:1 | Using Phone           | 74% | Phone:True
+14:43:21.038 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:21.566 | ID:1 | Using Phone           | 72% | Phone:True
+14:43:22.094 | ID:1 | Using Phone           | 75% | Phone:True
+14:43:22.606 | ID:1 | Using Phone           | 69% | Phone:True
+14:43:23.136 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:23.651 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:24.181 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:24.712 | ID:1 | Using Phone           | 75% | Phone:True
+14:43:25.231 | ID:1 | Using Phone           | 74% | Phone:True
+14:43:25.743 | ID:1 | Using Phone           | 76% | Phone:True
+14:43:26.248 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:26.766 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:27.298 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:27.812 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:28.343 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:28.845 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:29.345 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:29.875 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:30.404 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:30.910 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:31.438 | ID:1 | Using Phone           | 81% | Phone:True
+14:43:31.966 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:32.510 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:33.010 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:33.541 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:34.079 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:34.621 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:35.134 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:35.634 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:36.149 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:36.670 | ID:1 | Using Phone           | 81% | Phone:True
+14:43:37.198 | ID:1 | Using Phone           | 79% | Phone:False
+14:43:37.712 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:38.240 | ID:1 | Using Phone           | 82% | Phone:True
+14:43:38.770 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:39.284 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:39.806 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:40.318 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:40.846 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:41.368 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:41.873 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:42.378 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:42.889 | ID:1 | Using Phone           | 77% | Phone:True
+14:43:43.406 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:43.936 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:44.456 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:44.969 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:45.471 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:45.983 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:46.484 | ID:1 | Using Phone           | 80% | Phone:True
+14:43:47.006 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:47.534 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:48.044 | ID:1 | Using Phone           | 78% | Phone:True
+14:43:48.573 | ID:1 | Using Phone           | 79% | Phone:True
+14:43:49.074 | ID:1 | Using Phone           | 78% | Phone:True
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 0 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 70 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 70 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 0.00% | ไม่ตั้งใจเรียน 100.00%
+==================================================

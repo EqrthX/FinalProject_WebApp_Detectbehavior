@@ -1,0 +1,71 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:27:07.766 | ID:1 | Looking down to write | 57% | Phone:False
+15:27:08.292 | ID:1 | Looking down to write | 57% | Phone:False
+15:27:08.794 | ID:1 | Looking down to write | 59% | Phone:False
+15:27:09.322 | ID:1 | Looking down to write | 62% | Phone:False
+15:27:09.840 | ID:1 | Looking down to write | 61% | Phone:False
+15:27:10.346 | ID:1 | Looking down to write | 63% | Phone:False
+15:27:10.853 | ID:1 | Looking down to write | 59% | Phone:False
+15:27:11.355 | ID:1 | Looking down to write | 61% | Phone:False
+15:27:11.898 | ID:1 | Looking down to write | 58% | Phone:False
+15:27:12.403 | ID:1 | Looking down to write | 60% | Phone:False
+15:27:12.922 | ID:1 | Looking down to write | 56% | Phone:False
+15:27:14.475 | ID:1 | Looking down to write | 63% | Phone:False
+15:27:15.002 | ID:1 | Looking down to write | 57% | Phone:False
+15:27:17.602 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:18.106 | ID:3 | Looking down to write | 70% | Phone:False
+15:27:18.634 | ID:3 | Looking down to write | 64% | Phone:False
+15:27:19.136 | ID:3 | Looking down to write | 62% | Phone:False
+15:27:19.642 | ID:3 | Looking down to write | 61% | Phone:False
+15:27:20.142 | ID:3 | Looking down to write | 60% | Phone:False
+15:27:20.650 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:21.179 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:21.722 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:22.248 | ID:3 | Looking down to write | 56% | Phone:False
+15:27:22.778 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:23.292 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:23.808 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:24.340 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:24.868 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:25.370 | ID:3 | Looking down to write | 55% | Phone:False
+15:27:25.900 | ID:3 | Looking down to write | 56% | Phone:False
+15:27:26.400 | ID:3 | Looking down to write | 56% | Phone:False
+15:27:26.917 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:27.434 | ID:3 | Looking down to write | 55% | Phone:False
+15:27:27.946 | ID:3 | Looking down to write | 57% | Phone:False
+15:27:28.476 | ID:3 | Looking down to write | 57% | Phone:False
+15:27:28.976 | ID:3 | Looking down to write | 57% | Phone:False
+15:27:29.481 | ID:3 | Looking down to write | 57% | Phone:False
+15:27:30.010 | ID:3 | Looking down to write | 60% | Phone:False
+15:27:30.521 | ID:3 | Looking down to write | 61% | Phone:False
+15:27:31.049 | ID:3 | Looking down to write | 58% | Phone:False
+15:27:31.562 | ID:3 | Looking down to write | 59% | Phone:False
+15:27:32.082 | ID:3 | Looking down to write | 61% | Phone:False
+15:27:32.583 | ID:3 | Looking down to write | 61% | Phone:False
+15:27:33.101 | ID:3 | Looking down to write | 61% | Phone:False
+15:27:33.601 | ID:3 | Looking down to write | 60% | Phone:False
+15:27:34.105 | ID:3 | Looking down to write | 60% | Phone:False
+15:27:34.634 | ID:3 | Looking down to write | 57% | Phone:False
+15:27:36.205 | ID:3 | Looking down to write | 50% | Phone:False
+15:27:36.716 | ID:3 | Looking down to write | 54% | Phone:False
+15:27:37.219 | ID:3 | Looking down to write | 50% | Phone:False
+15:27:37.754 | ID:3 | Looking down to write | 53% | Phone:False
+15:27:38.282 | ID:3 | Looking down to write | 57% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 52 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 52 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

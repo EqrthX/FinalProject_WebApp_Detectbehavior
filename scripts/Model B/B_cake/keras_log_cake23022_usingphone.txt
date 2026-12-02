@@ -1,0 +1,68 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+15:58:39.982 | Looking down to write | 99%
+15:58:40.533 | Looking down to write | 90%
+15:58:41.068 | Looking Away         | 87%
+15:58:41.617 | Looking down to write | 75%
+15:58:42.156 | Looking down to write | 100%
+15:58:42.678 | Using Phone          | 76%
+15:58:43.221 | Looking down to write | 94%
+15:58:43.744 | Looking down to write | 85%
+15:58:44.264 | Using Phone          | 49%
+15:58:44.807 | Looking down to write | 100%
+15:58:45.327 | Using Phone          | 57%
+15:58:45.865 | Looking down to write | 56%
+15:58:46.371 | Looking down to write | 68%
+15:58:46.926 | Using Phone          | 48%
+15:58:47.444 | Using Phone          | 84%
+15:58:47.964 | Using Phone          | 99%
+15:58:48.469 | Using Phone          | 100%
+15:58:48.982 | Looking at the board | 100%
+15:58:49.506 | Looking at the board | 100%
+15:58:50.049 | Looking down to write | 61%
+15:58:50.594 | Looking at the board | 99%
+15:58:51.112 | Looking at the board | 100%
+15:58:51.661 | Using Phone          | 93%
+15:58:52.175 | Using Phone          | 96%
+15:58:52.704 | Using Phone          | 100%
+15:58:53.222 | Using Phone          | 88%
+15:58:53.737 | Using Phone          | 98%
+15:58:54.261 | Using Phone          | 48%
+15:58:54.781 | Using Phone          | 61%
+15:58:55.312 | Using Phone          | 90%
+15:58:55.815 | Using Phone          | 100%
+15:58:56.326 | Using Phone          | 100%
+15:58:56.865 | Using Phone          | 98%
+15:58:57.378 | Using Phone          | 100%
+15:58:57.879 | Using Phone          | 100%
+15:58:58.411 | Using Phone          | 98%
+15:58:58.944 | Using Phone          | 99%
+15:58:59.444 | Using Phone          | 98%
+15:58:59.965 | Using Phone          | 99%
+15:59:00.481 | Using Phone          | 99%
+15:59:01.013 | Using Phone          | 86%
+15:59:01.524 | Using Phone          | 98%
+15:59:02.044 | Looking Away         | 77%
+15:59:02.563 | Looking at the board | 100%
+15:59:03.084 | Looking at the board | 100%
+15:59:03.594 | Looking at the board | 100%
+15:59:04.094 | Looking at the board | 100%
+15:59:04.615 | Looking at the board | 100%
+15:59:05.160 | Looking at the board | 96%
+15:59:05.685 | Looking at the board | 86%
+15:59:06.220 | Looking at the board | 100%
+15:59:06.744 | Looking down to write | 99%
+15:59:07.260 | Looking down to write | 100%
+15:59:07.794 | Looking down to write | 67%
+15:59:08.314 | Looking down to write | 100%
+15:59:08.817 | Looking at the board | 97%
+15:59:09.344 | Looking at the board | 100%
+15:59:09.893 | Looking at the board | 98%
+15:59:10.413 | Looking at the board | 42%
+15:59:10.971 | Using Phone          | 70%
+15:59:11.502 | Looking at the board | 100%
+15:59:12.019 | Looking at the board | 100%
+15:59:12.544 | Looking Away         | 100%
+15:59:13.105 | Looking Away         | 100%
+15:59:13.616 | Looking Away         | 99%
+15:59:14.166 | Looking Away         | 98%

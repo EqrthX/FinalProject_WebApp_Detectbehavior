@@ -1,0 +1,59 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+14:25:37.776 | Looking at t...      | 94%
+14:25:38.370 | Looking at t...      | 98%
+14:25:38.940 | Looking at t...      | 87%
+14:25:39.454 | Looking at t...      | 81%
+14:25:40.036 | Looking at t...      | 86%
+14:25:40.538 | Looking down...      | 56%
+14:25:41.120 | Looking down...      | 81%
+14:25:41.686 | Looking down...      | 50%
+14:25:42.263 | Looking down...      | 98%
+14:25:42.835 | Looking down...      | 100%
+14:25:43.387 | Looking down...      | 94%
+14:25:43.967 | Looking down...      | 97%
+14:25:44.542 | Looking at t...      | 52%
+14:25:45.053 | Looking at t...      | 59%
+14:25:45.613 | Looking at t...      | 79%
+14:25:46.114 | Looking at t...      | 88%
+14:25:46.688 | Looking at t...      | 91%
+14:25:47.265 | Looking at t...      | 73%
+14:25:47.842 | Looking down...      | 79%
+14:25:48.351 | Looking down...      | 70%
+14:25:48.921 | Looking down...      | 86%
+14:25:49.494 | Looking down...      | 58%
+14:25:50.002 | Looking down...      | 62%
+14:25:50.572 | Looking at t...      | 52%
+14:25:51.149 | Looking down...      | 81%
+14:25:51.652 | Looking down...      | 98%
+14:25:52.152 | Looking down...      | 88%
+14:25:52.708 | Looking at t...      | 73%
+14:25:53.214 | Looking down...      | 94%
+14:25:53.794 | Looking down...      | 97%
+14:25:54.379 | Looking down...      | 61%
+14:25:54.953 | Looking down...      | 90%
+14:25:55.523 | Looking down...      | 93%
+14:25:56.030 | Looking down...      | 49%
+14:25:56.600 | Looking at t...      | 58%
+14:25:57.105 | Looking at t...      | 82%
+14:25:57.681 | Looking at t...      | 64%
+14:25:58.234 | Looking at t...      | 39%
+14:25:58.818 | Looking at t...      | 65%
+14:25:59.393 | Looking at t...      | 92%
+14:25:59.961 | Looking at t...      | 86%
+14:26:00.474 | Looking at t...      | 89%
+14:26:01.061 | Looking down...      | 51%
+14:26:01.641 | Looking down...      | 93%
+14:26:02.210 | Looking down...      | 79%
+14:26:02.716 | Looking down...      | 80%
+14:26:03.280 | Looking down...      | 66%
+14:26:03.782 | Looking down...      | 84%
+14:26:04.284 | Looking down...      | 62%
+14:26:04.865 | Looking down...      | 97%
+14:26:05.444 | Using Phone          | 66%
+14:26:05.948 | Looking down...      | 81%
+14:26:06.532 | Looking down...      | 40%
+14:26:07.093 | Looking down...      | 44%
+14:26:07.597 | Looking down...      | 87%
+14:26:08.156 | Using Phone          | 97%
+14:26:08.658 | Using Phone          | 74%

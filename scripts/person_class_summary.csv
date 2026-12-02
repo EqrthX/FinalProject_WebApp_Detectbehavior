@@ -1,0 +1,653 @@
+﻿Model,Person,Class,File,Total Logs,Correct,Wrong,Score (%),Avg Front Confidence,Looking at the board,Looking Away,Looking down to write,Using Phone
+Model A,A_cake23022,Looking Away,classroom_log_cake23022_lookaway.txt,53,51,2,96.23,,2,51,0,0
+Model A,A_cake23022,Looking at the board,classroom_log_cake23022_lookboard.txt,62,57,5,91.94,,57,5,0,0
+Model A,A_cake23022,Looking down to write,classroom_log_cake23022_lookdown.txt,43,38,5,88.37,,3,2,38,0
+Model A,A_cake23022,Using Phone,classroom_log_cake23022_usingphone.txt,64,64,0,100.0,,0,0,0,64
+Model A,A_ceasar_005,Looking Away,classroom_log_ceasar005_lookaway.txt,61,51,10,83.61,,10,51,0,0
+Model A,A_ceasar_005,Looking at the board,classroom_log_ceasar005_lookboard.txt,63,63,0,100.0,,63,0,0,0
+Model A,A_ceasar_005,Using Phone,classroom_log_ceasar005_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model A,A_ceasar_005,Looking down to write,classroom_log_ceasar555_lookdown.txt,55,54,1,98.18,,0,1,54,0
+Model A,A_dui_240035,Looking Away,classroom_log_dui240035_lookaway.txt,59,55,4,93.22,,4,55,0,0
+Model A,A_dui_240035,Looking at the board,classroom_log_dui240035_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,A_dui_240035,Looking down to write,classroom_log_dui240035_lookdown.txt,51,51,0,100.0,,0,0,51,0
+Model A,A_dui_240035,Using Phone,classroom_log_dui240035_usingphone.txt,64,64,0,100.0,,0,0,0,64
+Model A,A_first,Looking Away,classroom_log_first_lookaway.txt,61,51,10,83.61,,10,51,0,0
+Model A,A_first,Looking at the board,classroom_log_first_lookboard.txt,61,42,19,68.85,,42,19,0,0
+Model A,A_first,Looking down to write,classroom_log_first_lookdown.txt,48,47,1,97.92,,0,1,47,0
+Model A,A_first,Using Phone,classroom_log_first_usingphone.txt,61,61,0,100.0,,0,0,0,61
+Model A,A_namo_033,Looking at the board,classroom_log_namo033_ lookborad.txt,60,58,2,96.67,,58,0,0,2
+Model A,A_namo_033,Looking Away,classroom_log_namo033_lookaway.txt,41,38,3,92.68,,3,38,0,0
+Model A,A_namo_033,Looking down to write,classroom_log_namo033_lookdown.txt,59,59,0,100.0,,0,0,59,0
+Model A,A_namo_033,Using Phone,classroom_log_namo033_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model A,A_nia_2406003,Looking Away,classroom_log_nia2406003_lookaway.txt,62,60,2,96.77,,2,60,0,0
+Model A,A_nia_2406003,Looking at the board,classroom_log_nia2406003_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,A_nia_2406003,Looking down to write,classroom_log_nia2406003_lookdown.txt,40,40,0,100.0,,0,0,40,0
+Model A,A_nia_2406003,Using Phone,classroom_log_nia2406003_usingphone.txt,55,55,0,100.0,,0,0,0,55
+Model A,A_own_01026,Looking Away,classroom_log_own_lookaway.txt,63,61,2,96.83,,2,61,0,0
+Model A,A_own_01026,Looking at the board,classroom_log_own_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,A_own_01026,Looking down to write,classroom_log_own_lookdown.txt,62,59,3,95.16,,0,1,59,2
+Model A,A_own_01026,Using Phone,classroom_log_own_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model A,A_phu23009,Looking Away,classroom_log_phu_lookaway.txt,56,47,9,83.93,,9,47,0,0
+Model A,A_phu23009,Looking at the board,classroom_log_phu_lookboard.txt,64,62,2,96.88,,62,1,0,1
+Model A,A_phu23009,Looking down to write,classroom_log_phu_lookdown.txt,52,52,0,100.0,,0,0,52,0
+Model A,A_phu23009,Using Phone,classroom_log_phu_usingphone.txt,53,52,1,98.11,,0,0,1,52
+Model A,A_shock2406003,Looking Away,classroom_log_shock2406003_lookaway.txt,55,44,11,80.0,,11,44,0,0
+Model A,A_shock2406003,Looking at the board,classroom_log_shock2406003_lookboard.txt,61,61,0,100.0,,61,0,0,0
+Model A,A_shock2406003,Looking down to write,classroom_log_shock2406003_lookdown.txt,59,58,1,98.31,,1,0,58,0
+Model A,A_shock2406003,Using Phone,classroom_log_shock2406003_usingphone.txt,63,62,1,98.41,,1,0,0,62
+Model A,A_tangao23028,Looking Away,classroom_log_tangao_lookaway.txt,61,60,1,98.36,,1,60,0,0
+Model A,A_tangao23028,Looking at the board,classroom_log_tangao_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,A_tangao23028,Looking down to write,classroom_log_tangao_lookdown.txt,54,50,4,92.59,,4,0,50,0
+Model A,A_tangao23028,Using Phone,classroom_log_tangao_usingphone.txt,62,62,0,100.0,,0,0,0,62
+Model A,X24022,Looking Away,classroom_log_X24022_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,X24022,Looking at the board,classroom_log_X24022_lookborad.txt,62,62,0,100.0,,62,0,0,0
+Model A,X24022,Looking down to write,classroom_log_X24022_lookdown.txt,60,60,0,100.0,,0,0,60,0
+Model A,X24022,Using Phone,classroom_log_X24022_usephone.txt,62,62,0,100.0,,0,0,0,62
+Model A,beam24032,Looking Away,classroom_log_beam24032_lookaway.txt,62,60,2,96.77,,2,60,0,0
+Model A,beam24032,Looking at the board,classroom_log_beam24032_lookborad.txt,62,62,0,100.0,,62,0,0,0
+Model A,beam24032,Looking down to write,classroom_log_beam24032_lookdown.txt,54,54,0,100.0,,0,0,54,0
+Model A,beam24032,Using Phone,classroom_log_beam24032_usingphone.txt,62,62,0,100.0,,0,0,0,62
+Model A,boss24027,Looking Away,classroom_log_boss24027_lookaway.txt,47,45,2,95.74,,2,45,0,0
+Model A,boss24027,Looking at the board,classroom_log_boss24027_lookboard.txt,61,53,8,86.89,,53,8,0,0
+Model A,boss24027,Looking down to write,classroom_log_boss24027_lookdown.txt,50,46,4,92.0,,2,2,46,0
+Model A,boss24027,Using Phone,classroom_log_boss24027_usingphone.txt,61,59,2,96.72,,1,1,0,59
+Model A,boss24040,Looking Away,classroom_log_boss24040_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,boss24040,Looking at the board,classroom_log_boss24040_lookborad.txt,62,61,1,98.39,,61,1,0,0
+Model A,boss24040,Looking down to write,classroom_log_boss24040_lookdown.txt,37,31,6,83.78,,2,1,31,3
+Model A,boss24040,Using Phone,classroom_log_boss24040_usesingphone.txt,55,55,0,100.0,,0,0,0,55
+Model A,chompoo6042,Looking Away,classroom_log_chompoo6042_lookaway.txt,45,36,9,80.0,,8,36,0,1
+Model A,chompoo6042,Looking at the board,classroom_log_chompoo6042_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,chompoo6042,Looking down to write,classroom_log_chompoo6042_lookdown.txt,62,62,0,100.0,,0,0,62,0
+Model A,chompoo6042,Using Phone,classroom_log_chompoo6042_phone.txt,66,66,0,100.0,,0,0,0,66
+Model A,dee24025,Looking Away,classroom_log_dee24025_lookaway.txt,61,61,0,100.0,,0,61,0,0
+Model A,dee24025,Looking at the board,classroom_log_dee24025_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,dee24025,Looking down to write,classroom_log_dee24025_lookdown.txt,61,61,0,100.0,,0,0,61,0
+Model A,dee24025,Using Phone,classroom_log_dee24025_usingphone.txt,44,42,2,95.45,,2,0,0,42
+Model A,deli6029,Looking Away,classroom_log_deli6029_lookaway.txt,61,57,4,93.44,,4,57,0,0
+Model A,deli6029,Looking at the board,classroom_log_deli6029_lookboard.txt,62,61,1,98.39,,61,1,0,0
+Model A,deli6029,Looking down to write,classroom_log_deli6029_lookdown.txt,61,61,0,100.0,,0,0,61,0
+Model A,deli6029,Using Phone,classroom_log_deli6029_phone.txt,61,53,8,86.89,,1,0,7,53
+Model A,earth001,Looking Away,classroom_log_earth001_Looking Away.txt,58,58,0,100.0,,0,58,0,0
+Model A,earth001,Looking at the board,classroom_log_earth001_Looking at the board.txt,65,65,0,100.0,,65,0,0,0
+Model A,earth001,Looking down to write,classroom_log_earth001_Looking down to write.txt,81,71,10,87.65,,10,0,71,0
+Model A,earth001,Using Phone,classroom_log_earth001_Using Phone.txt,43,43,0,100.0,,0,0,0,43
+Model A,earth018,Looking Away,18_away.txt,46,46,0,100.0,,0,46,0,0
+Model A,earth018,Looking at the board,18_board.txt,50,50,0,100.0,,50,0,0,0
+Model A,earth018,Looking down to write,18_note.txt,52,52,0,100.0,,0,0,52,0
+Model A,earth018,Using Phone,18_phone.txt,61,61,0,100.0,,0,0,0,61
+Model A,fang6001,Looking Away,classroom_log_fang6001_lookaway.txt,35,24,11,68.57,,11,24,0,0
+Model A,fang6001,Looking at the board,classroom_log_fang6001_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,fang6001,Looking down to write,classroom_log_fang6001_lookdown.txt,50,42,8,84.0,,4,4,42,0
+Model A,fang6001,Using Phone,classroom_log_fang6001_usephone.txt,55,55,0,100.0,,0,0,0,55
+Model A,first24013,Looking Away,classroom_log_first24013_lookaway.txt,53,35,18,66.04,,18,35,0,0
+Model A,first24013,Looking at the board,classroom_log_first24013_lookboard.txt,61,61,0,100.0,,61,0,0,0
+Model A,first24013,Looking down to write,classroom_log_first24013_lookdown.txt,59,56,3,94.92,,3,0,56,0
+Model A,first24013,Using Phone,classroom_log_first24013_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model A,fiw24012,Looking Away,classroom_log_fiw24012_lookaway.txt,62,61,1,98.39,,1,61,0,0
+Model A,fiw24012,Looking at the board,classroom_log_fiw24012_lookborad.txt,61,61,0,100.0,,61,0,0,0
+Model A,fiw24012,Looking down to write,classroom_log_fiw24012_lookdown.txt,36,36,0,100.0,,0,0,36,0
+Model A,fiw24012,Using Phone,classroom_log_fiw24012_useingphone.txt,20,19,1,95.0,,0,1,0,19
+Model A,flim23019,Looking Away,classroom_log_flim23019_lookaway.txt,61,60,1,98.36,,0,60,0,1
+Model A,flim23019,Looking at the board,classroom_log_flim23019_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,flim23019,Looking down to write,classroom_log_flim23019_lookdown.txt,33,32,1,96.97,,1,0,32,0
+Model A,flim23019,Using Phone,classroom_log_flim23019_usingphone.txt,59,59,0,100.0,,0,0,0,59
+Model A,fork013,Looking Away,classroom_log_fork013_lookaway.txt,60,60,0,100.0,,0,60,0,0
+Model A,fork013,Looking at the board,classroom_log_fork013_lookboard.txt,74,73,1,98.65,,73,1,0,0
+Model A,fork013,Looking down to write,classroom_log_fork013_lookdown.txt,64,64,0,100.0,,0,0,64,0
+Model A,fork013,Using Phone,classroom_log_fork013_phone.txt,70,70,0,100.0,,0,0,0,70
+Model A,fresh24031,Looking Away,classroom_log_fresh24031_lookaway.txt,64,64,0,100.0,,0,64,0,0
+Model A,fresh24031,Looking at the board,classroom_log_fresh24031_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,fresh24031,Looking down to write,classroom_log_fresh24031_lookdown.txt,62,62,0,100.0,,0,0,62,0
+Model A,fresh24031,Using Phone,classroom_log_fresh24031_usingphone.txt,57,57,0,100.0,,0,0,0,57
+Model A,gunn24019,Looking Away,classroom_log_gunn24019_lookaway.txt,44,44,0,100.0,,0,44,0,0
+Model A,gunn24019,Looking at the board,classroom_log_gunn24019_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,gunn24019,Looking down to write,classroom_log_gunn24019_lookdown.txt,53,53,0,100.0,,0,0,53,0
+Model A,gunn24019,Using Phone,classroom_log_gunn24019_usingphone.txt,49,49,0,100.0,,0,0,0,49
+Model A,gunn24026,Looking Away,classroom_log_gunn24026_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model A,gunn24026,Looking at the board,classroom_log_gunn24026_lookboard.txt,63,63,0,100.0,,63,0,0,0
+Model A,gunn24026,Looking down to write,classroom_log_gunn24026_lookdown.txt,44,44,0,100.0,,0,0,44,0
+Model A,gunn24026,Using Phone,classroom_log_gunn24026_usingphone.txt,58,58,0,100.0,,0,0,0,58
+Model A,guy012,Looking Away,classroom_log_20260507__guy012_Looking aways.txt,46,30,16,65.22,,16,30,0,0
+Model A,guy012,Looking at the board,classroom_log_20260507_guy012_Looking at the board.txt,69,69,0,100.0,,69,0,0,0
+Model A,guy012,Using Phone,classroom_log_20260507_guy012_Using Phone.txt,52,52,0,100.0,,0,0,0,52
+Model A,guy012,Looking down to write,classroom_log_guy007_lookdown.txt,59,55,4,93.22,,0,3,55,1
+Model A,jack007,Looking at the board,classroom_log_jack007_Look Board.txt,52,52,0,100.0,,52,0,0,0
+Model A,jack007,Looking Away,classroom_log_jack007_Look aways.txt,55,54,1,98.18,,1,54,0,0
+Model A,jack007,Using Phone,classroom_log_jack007_phone.txt,51,50,1,98.04,,1,0,0,50
+Model A,jack007,Looking down to write,classroom_log_jack_007_Look down write.txt,43,43,0,100.0,,0,0,43,0
+Model A,jack029,Looking Away,classroom_log_jack029_Looking Away.txt,50,50,0,100.0,,0,50,0,0
+Model A,jack029,Looking at the board,classroom_log_jack029_board.txt,54,53,1,98.15,,53,1,0,0
+Model A,jack029,Looking down to write,classroom_log_jack029_lookdown.txt,70,70,0,100.0,,0,0,70,0
+Model A,jack029,Using Phone,classroom_log_jack029_phone.txt,51,51,0,100.0,,0,0,0,51
+Model A,jame014,Looking Away,classroom_log_jame014_lookaway.txt,57,57,0,100.0,,0,57,0,0
+Model A,jame014,Looking at the board,classroom_log_jame014_lookboard.txt,45,45,0,100.0,,45,0,0,0
+Model A,jame014,Looking down to write,classroom_log_jame014_lookdown.txt,91,91,0,100.0,,0,0,91,0
+Model A,jame014,Using Phone,classroom_log_jame014_phone.txt,59,59,0,100.0,,0,0,0,59
+Model A,jeng24041,Looking Away,classroom_log_jeng24041_lookaway.txt,64,57,7,89.06,,7,57,0,0
+Model A,jeng24041,Looking at the board,classroom_log_jeng24041_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,jeng24041,Looking down to write,classroom_log_jeng24041_lookdown.txt,59,59,0,100.0,,0,0,59,0
+Model A,jeng24041,Using Phone,classroom_log_jeng24041_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model A,jr24033,Looking Away,classroom_log_jr24033_lookaway.txt,57,23,34,40.35,,34,23,0,0
+Model A,jr24033,Looking at the board,classroom_log_jr24033_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,jr24033,Looking down to write,classroom_log_jr24033_lookdown.txt,61,61,0,100.0,,0,0,61,0
+Model A,jr24033,Using Phone,classroom_log_jr24033_usingphone.txt,61,61,0,100.0,,0,0,0,61
+Model A,kit24046,Looking Away,classroom_log_kit24046_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,kit24046,Looking at the board,classroom_log_kit24046_lookboard.txt,60,60,0,100.0,,60,0,0,0
+Model A,kit24046,Looking down to write,classroom_log_kit24046_lookdown.txt,15,6,9,40.0,,3,6,6,0
+Model A,kit24046,Using Phone,classroom_log_kit24046_usingphone.txt,62,62,0,100.0,,0,0,0,62
+Model A,kong015,Looking Away,classroom_log_kong015_lookaway.txt,56,53,3,94.64,,3,53,0,0
+Model A,kong015,Looking at the board,classroom_log_kong015_lookboard.txt,57,52,5,91.23,,52,5,0,0
+Model A,kong015,Looking down to write,classroom_log_kong015_lookdown.txt,49,48,1,97.96,,0,0,48,1
+Model A,kong015,Using Phone,classroom_log_kong015_phone.txt,65,65,0,100.0,,0,0,0,65
+Model A,m24011,Looking Away,classroom_log_m24011_lookaway.txt,41,24,17,58.54,,17,24,0,0
+Model A,m24011,Looking at the board,classroom_log_m24011_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,m24011,Looking down to write,classroom_log_m24011_lookdown.txt,48,48,0,100.0,,0,0,48,0
+Model A,m24011,Using Phone,classroom_log_m24011_usingphone.txt,55,55,0,100.0,,0,0,0,55
+Model A,na24006,Looking Away,classroom_log_na24006_lookaway.txt,59,58,1,98.31,,1,58,0,0
+Model A,na24006,Looking at the board,classroom_log_na24006_lookboard.txt,64,64,0,100.0,,64,0,0,0
+Model A,na24006,Looking down to write,classroom_log_na24006_lookdown.txt,44,44,0,100.0,,0,0,44,0
+Model A,na24006,Using Phone,classroom_log_na24006_usingphone.txt,52,51,1,98.08,,1,0,0,51
+Model A,non24039,Looking Away,classroom_log_non24039_lookaway.txt,60,60,0,100.0,,0,60,0,0
+Model A,non24039,Looking at the board,classroom_log_non24039_lookboard.txt,59,58,1,98.31,,58,1,0,0
+Model A,non24039,Looking down to write,classroom_log_non24039_lookdown.txt,58,54,4,93.1,,0,4,54,0
+Model A,non24039,Using Phone,classroom_log_non24039_usingphone.txt,61,59,2,96.72,,0,2,0,59
+Model A,pee25009,Looking Away,classroom_log_pee25009_lookaway.txt,61,61,0,100.0,,0,61,0,0
+Model A,pee25009,Looking at the board,classroom_log_pee25009_lookborad.txt,62,62,0,100.0,,62,0,0,0
+Model A,pee25009,Looking down to write,classroom_log_pee25009_lookdown.txt,65,65,0,100.0,,0,0,65,0
+Model A,pee25009,Using Phone,classroom_log_pee25009_useingphone.txt,62,62,0,100.0,,0,0,0,62
+Model A,petch019,Looking Away,classroom_log_petch019_Look aways.txt,30,30,0,100.0,,0,30,0,0
+Model A,petch019,Looking at the board,classroom_log_petch019_lookboard.txt,53,53,0,100.0,,53,0,0,0
+Model A,petch019,Looking down to write,classroom_log_petch019_lookdown.txt,65,65,0,100.0,,0,0,65,0
+Model A,petch019,Using Phone,classroom_log_petch019_phone.txt,51,51,0,100.0,,0,0,0,51
+Model A,phoom24009,Looking Away,classroom_log_phoom24009_lookaway.txt,52,31,21,59.62,,21,31,0,0
+Model A,phoom24009,Looking at the board,classroom_log_phoom24009_lookborad.txt,62,62,0,100.0,,62,0,0,0
+Model A,phoom24009,Looking down to write,classroom_log_phoom24009_lookdown.txt,43,43,0,100.0,,0,0,43,0
+Model A,phoom24009,Using Phone,classroom_log_phoom24009_usesingphone.txt,62,62,0,100.0,,0,0,0,62
+Model A,plam22023,Looking Away,classroom_log_plam22023_lookaway.txt,62,58,4,93.55,,4,58,0,0
+Model A,plam22023,Looking at the board,classroom_log_plam22023_lookboard.txt,63,63,0,100.0,,63,0,0,0
+Model A,plam22023,Looking down to write,classroom_log_plam22023_lookdown.txt,26,26,0,100.0,,0,0,26,0
+Model A,plam22023,Using Phone,classroom_log_plam22023_usingphone.txt,61,60,1,98.36,,1,0,0,60
+Model A,pugun6023,Looking Away,classroom_log_pugun6023_lookaway.txt,49,43,6,87.76,,5,43,0,1
+Model A,pugun6023,Looking at the board,classroom_log_pugun6023_lookboard.txt,59,28,31,47.46,,28,6,1,24
+Model A,pugun6023,Looking down to write,classroom_log_pugun6023_lookdown.txt,52,50,2,96.15,,0,0,50,2
+Model A,pugun6023,Using Phone,classroom_log_pugun6023_phone.txt,35,34,1,97.14,,1,0,0,34
+Model A,q24010,Looking Away,classroom_log_q24010_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,q24010,Looking at the board,classroom_log_q24010_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,q24010,Looking down to write,classroom_log_q24010_lookdown.txt,9,5,4,55.56,,0,0,5,4
+Model A,q24010,Using Phone,classroom_log_q24010_usingphone.txt,54,46,8,85.19,,0,0,8,46
+Model A,ramita,Looking Away,classroom_log_ramita_lookaway.txt,38,28,10,73.68,,10,28,0,0
+Model A,ramita,Looking at the board,classroom_log_ramita_lookboard.txt,61,61,0,100.0,,61,0,0,0
+Model A,ramita,Looking down to write,classroom_log_ramita_lookdown.txt,47,44,3,93.62,,2,1,44,0
+Model A,ramita,Using Phone,classroom_log_ramita_usephone.txt,62,62,0,100.0,,0,0,0,62
+Model A,sin24030,Looking Away,classroom_log_sin24030_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,sin24030,Looking at the board,classroom_log_sin24030_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,sin24030,Looking down to write,classroom_log_sin24030_lookdown.txt,20,19,1,95.0,,0,1,19,0
+Model A,sin24030,Using Phone,classroom_log_sin24030_usingphone.txt,53,53,0,100.0,,0,0,0,53
+Model A,tang6024,Looking Away,classroom_log_tang6024_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model A,tang6024,Looking at the board,classroom_log_tang6024_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,tang6024,Looking down to write,classroom_log_tang6024_lookdown.txt,57,57,0,100.0,,0,0,57,0
+Model A,tang6024,Using Phone,classroom_log_tang6024_phone.txt,61,61,0,100.0,,0,0,0,61
+Model A,tawan24034,Looking Away,classroom_log_tawan24034_lookaway.txt,62,61,1,98.39,,1,61,0,0
+Model A,tawan24034,Looking at the board,classroom_log_tawan24034_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,tawan24034,Looking down to write,classroom_log_tawan24034_lookdown.txt,48,46,2,95.83,,0,0,46,2
+Model A,tawan24034,Using Phone,classroom_log_tawan24034_usingphone.txt,61,61,0,100.0,,0,0,0,61
+Model A,toon030,Looking Away,classroom_log_toon030.lookaway.txt,60,60,0,100.0,,0,60,0,0
+Model A,toon030,Looking at the board,classroom_log_toon030_lookboard.txt,51,39,12,76.47,,39,0,12,0
+Model A,toon030,Looking down to write,classroom_log_toon030_lookdown.txt,50,43,7,86.0,,0,0,43,7
+Model A,toon030,Using Phone,classroom_log_toon030_phone.txt,59,58,1,98.31,,0,1,0,58
+Model A,tor028,Looking Away,classroom_log_tor028_lookaway.txt,71,71,0,100.0,,0,71,0,0
+Model A,tor028,Looking at the board,classroom_log_tor028_lookboard.txt,66,63,3,95.45,,63,0,0,3
+Model A,tor028,Looking down to write,classroom_log_tor028_lookdown.txt,60,59,1,98.33,,0,0,59,1
+Model A,tor028,Using Phone,classroom_log_tor028_phone.txt,60,60,0,100.0,,0,0,0,60
+Model A,toto24016,Looking Away,classroom_log_toto24016_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model A,toto24016,Looking at the board,classroom_log_toto24016_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,toto24016,Looking down to write,classroom_log_toto24016_lookdown.txt,24,4,20,16.67,,0,0,4,20
+Model A,toto24016,Using Phone,classroom_log_toto24016_usingphone.txt,19,14,5,73.68,,5,0,0,14
+Model A,vunsen6005,Looking Away,classroom_log_vunsen6005_lookaway.txt,62,61,1,98.39,,1,61,0,0
+Model A,vunsen6005,Looking at the board,classroom_log_vunsen6005_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,vunsen6005,Looking down to write,classroom_log_vunsen6005_lookdown.txt,60,58,2,96.67,,2,0,58,0
+Model A,vunsen6005,Using Phone,classroom_log_vunsen6005_phone.txt,62,60,2,96.77,,1,1,0,60
+Model A,win022,Looking Away,classroom_log_win022_lookaway.txt,57,57,0,100.0,,0,57,0,0
+Model A,win022,Looking at the board,classroom_log_win022_lookboard.txt,31,31,0,100.0,,31,0,0,0
+Model A,win022,Looking down to write,classroom_log_win022_lookdown.txt,48,48,0,100.0,,0,0,48,0
+Model A,win022,Using Phone,classroom_log_win022_phone.txt,76,76,0,100.0,,0,0,0,76
+Model A,you011,Looking Away,classroom_log_u011_lookaway.txt,61,61,0,100.0,,0,61,0,0
+Model A,you011,Looking at the board,classroom_log_u011_lookboard.txt,62,62,0,100.0,,62,0,0,0
+Model A,you011,Looking down to write,classroom_log_u011_lookdown.txt,81,62,19,76.54,,0,19,62,0
+Model A,you011,Using Phone,classroom_log_u011_phone.txt,62,62,0,100.0,,0,0,0,62
+Model B,011,Looking at the board,011_fn.txt,59,59,0,100.0,,59,0,0,0
+Model B,011,Looking Away,011_la.txt,59,59,0,100.0,,0,59,0,0
+Model B,011,Looking down to write,011_tn.txt,60,0,60,0.0,,0,60,0,0
+Model B,011,Using Phone,011_up.txt,60,51,9,85.0,,0,9,0,51
+Model B,013,Using Phone,013_Up.txt,58,58,0,100.0,,0,0,0,58
+Model B,013,Looking at the board,013_front.txt,60,19,41,31.67,,19,7,0,34
+Model B,013,Looking Away,013_la.txt,59,59,0,100.0,,0,59,0,0
+Model B,013,Looking down to write,013_tn.txt,58,0,58,0.0,,2,0,0,56
+Model B,014,Looking at the board,014_fn.txt,58,58,0,100.0,,58,0,0,0
+Model B,014,Looking Away,014_la.txt,62,30,32,48.39,,32,30,0,0
+Model B,014,Using Phone,014_pu.txt,80,3,77,3.75,,75,0,2,3
+Model B,014,Looking down to write,014_tn.txt,61,60,1,98.36,,0,1,60,0
+Model B,015,Looking at the board,015_fn.txt,60,56,4,93.33,,56,4,0,0
+Model B,015,Looking Away,015_la.txt,59,57,2,96.61,,2,57,0,0
+Model B,015,Using Phone,015_pu.txt,60,31,29,51.67,,27,2,0,31
+Model B,015,Looking down to write,015_tn.txt,60,4,56,6.67,,1,53,4,2
+Model B,018,Looking Away,lookaway_018.txt,70,63,7,90.0,,0,63,4,3
+Model B,018,Looking at the board,lookboard_018.txt,56,56,0,100.0,,56,0,0,0
+Model B,018,Looking down to write,lookdown_018.txt,58,0,58,0.0,,2,46,0,10
+Model B,018,Using Phone,phone_018..txt,59,52,7,88.14,,0,7,0,52
+Model B,022,Looking down to write,022_TN.txt,57,33,24,57.89,,21,0,33,3
+Model B,022,Looking at the board,022_fn.txt,58,58,0,100.0,,58,0,0,0
+Model B,022,Looking Away,022_la.txt,58,44,14,75.86,,14,44,0,0
+Model B,022,Using Phone,022_pn.txt,58,43,15,74.14,,11,4,0,43
+Model B,028,Looking at the board,28_fn.txt,61,61,0,100.0,,61,0,0,0
+Model B,028,Looking Away,28_la.txt,61,39,22,63.93,,11,39,0,11
+Model B,028,Using Phone,28_pu.txt,60,58,2,96.67,,2,0,0,58
+Model B,028,Looking down to write,28_tn.txt,59,0,59,0.0,,3,56,0,0
+Model B,03,Looking at the board,03_fn.txt,58,51,7,87.93,,51,7,0,0
+Model B,03,Looking Away,03_la.txt,60,60,0,100.0,,0,60,0,0
+Model B,03,Looking down to write,03_tn.txt,62,0,62,0.0,,0,62,0,0
+Model B,03,Using Phone,03_up.txt,66,54,12,81.82,,0,12,0,54
+Model B,030,Looking Away,30_away.txt,60,49,11,81.67,,0,49,0,11
+Model B,030,Looking at the board,30_board.txt,63,61,2,96.83,,61,0,0,2
+Model B,030,Looking down to write,30_note.txt,57,0,57,0.0,,0,18,0,39
+Model B,030,Using Phone,30_phone.txt,73,41,32,56.16,,30,2,0,41
+Model B,06007,Looking Away,07_away.txt,56,33,23,58.93,,23,33,0,0
+Model B,06007,Looking at the board,07_board.txt,56,56,0,100.0,,56,0,0,0
+Model B,06007,Looking down to write,07_note.txt,58,0,58,0.0,,6,51,0,1
+Model B,06007,Using Phone,07_phone.txt,57,0,57,0.0,,57,0,0,0
+Model B,06012,Looking down to write,012_tn_edit.txt,64,21,43,32.81,,16,10,21,17
+Model B,06012,Looking down to write,11_tanking.txt,63,0,63,0.0,,2,1,0,60
+Model B,06012,Using Phone,11_useing.txt,61,0,61,0.0,,8,53,0,0
+Model B,06012,Looking Away,guy_Looking Away .txt,62,23,39,37.1,,39,23,0,0
+Model B,06012,Looking at the board,guy_fron.txt,60,60,0,100.0,,60,0,0,0
+Model B,06019,Looking Away,19_away.txt,57,55,2,96.49,,2,55,0,0
+Model B,06019,Looking at the board,19_board.txt,57,57,0,100.0,,57,0,0,0
+Model B,06019,Looking down to write,19_note.txt,59,0,59,0.0,,0,9,0,50
+Model B,06019,Looking down to write,19_note_edit.txt,58,0,58,0.0,,0,51,0,7
+Model B,06019,Using Phone,19_phone.txt,56,34,22,60.71,,1,21,0,34
+Model B,06029,Looking Away,29_away.txt,56,56,0,100.0,,0,56,0,0
+Model B,06029,Looking at the board,29_board.txt,58,24,34,41.38,,24,34,0,0
+Model B,06029,Looking down to write,29_note.txt,60,0,60,0.0,,0,60,0,0
+Model B,06029,Looking down to write,29_note_edit.txt,56,0,56,0.0,,0,6,0,50
+Model B,06029,Using Phone,29_phone.txt,56,56,0,100.0,,0,0,0,56
+Model B,B_cake,Looking Away,keras_log_cake23022_lookaway.txt,65,53,12,81.54,,8,53,3,1
+Model B,B_cake,Looking at the board,keras_log_cake23022_lookboard.txt,66,45,21,68.18,,45,21,0,0
+Model B,B_cake,Looking down to write,keras_log_cake23022_lookdown.txt,66,3,63,4.55,,56,0,3,7
+Model B,B_cake,Using Phone,keras_log_cake23022_usingphone.txt,66,28,38,42.42,,18,6,14,28
+Model B,B_ceaser_005,Looking Away,keras_log_ceaser005_lookaway.txt,65,33,32,50.77,,11,33,21,0
+Model B,B_ceaser_005,Looking at the board,keras_log_ceaser005_lookboard.txt,65,59,6,90.77,,59,4,2,0
+Model B,B_ceaser_005,Looking down to write,keras_log_ceaser005_lookdown.txt,65,62,3,95.38,,0,3,62,0
+Model B,B_ceaser_005,Using Phone,keras_log_ceaser005_usingphone.txt,65,24,41,36.92,,31,0,10,24
+Model B,B_dui240035,Looking Away,keras_log_dui240035_lookaway.txt,65,62,3,95.38,,0,62,3,0
+Model B,B_dui240035,Looking at the board,keras_log_dui240035_lookboard.txt,65,1,64,1.54,,1,64,0,0
+Model B,B_dui240035,Using Phone,keras_log_dui240035_usingphone.txt,60,25,35,41.67,,35,0,0,25
+Model B,B_dui240035,Looking at the board,keras_log_dui24035_lookboard.txt,65,61,4,93.85,,61,4,0,0
+Model B,B_first2306032,Looking Away,keras_log_first2306032_lookaway.txt,66,34,32,51.52,,32,34,0,0
+Model B,B_first2306032,Looking at the board,keras_log_first2306032_lookboard.txt,61,41,20,67.21,,41,20,0,0
+Model B,B_first2306032,Looking down to write,keras_log_first2306032_lookdown.txt,60,53,7,88.33,,5,2,53,0
+Model B,B_first2306032,Using Phone,keras_log_first2306032_usingphone.txt,59,0,59,0.0,,50,5,4,0
+Model B,B_namo033,Looking Away,keras_log_namo033_lookaway.txt,65,25,40,38.46,,1,25,38,1
+Model B,B_namo033,Looking at the board,keras_log_namo033_lookboard.txt,65,25,40,38.46,,25,3,35,2
+Model B,B_namo033,Looking down to write,keras_log_namo033_lookdown.txt,65,56,9,86.15,,0,9,56,0
+Model B,B_namo033,Using Phone,keras_log_namo033_usingphone.txt,66,1,65,1.52,,0,3,62,1
+Model B,B_nia_240645,Looking Away,keras_log_nia246045_lookaway.txt,65,39,26,60.0,,7,39,10,9
+Model B,B_nia_240645,Looking at the board,keras_log_nia246045_lookboard.txt,64,55,9,85.94,,55,1,4,4
+Model B,B_nia_240645,Looking down to write,keras_log_nia246045_lookdown.txt,65,27,38,41.54,,2,8,27,28
+Model B,B_nia_240645,Using Phone,keras_log_nia246045_usingphone.txt,65,32,33,49.23,,31,2,0,32
+Model B,B_own_01026,Looking Away,keras_log_own_lookaway.txt,66,62,4,93.94,,0,62,4,0
+Model B,B_own_01026,Looking at the board,keras_log_own_lookboard.txt,62,61,1,98.39,,61,0,0,1
+Model B,B_own_01026,Looking down to write,keras_log_own_lookdown.txt,65,36,29,55.38,,0,29,36,0
+Model B,B_own_01026,Using Phone,keras_log_own_usingphone.txt,65,9,56,13.85,,2,54,0,9
+Model B,B_phu23009,Looking Away,keras_log_phu_lookaway.txt,60,17,43,28.33,,22,17,15,6
+Model B,B_phu23009,Looking at the board,keras_log_phu_lookboard.txt,65,63,2,96.92,,63,2,0,0
+Model B,B_phu23009,Looking down to write,keras_log_phu_lookdown.txt,61,26,35,42.62,,20,14,26,1
+Model B,B_phu23009,Using Phone,keras_log_phu_usingphone.txt,63,21,42,33.33,,24,5,13,21
+Model B,B_shock2406003,Looking Away,keras_log_shock2406003_lookaway.txt,65,3,62,4.62,,52,3,2,8
+Model B,B_shock2406003,Looking at the board,keras_log_shock2406003_lookboard1.txt,62,62,0,100.0,,62,0,0,0
+Model B,B_shock2406003,Looking down to write,keras_log_shock2406003_lookdown.txt,66,29,37,43.94,,36,0,29,1
+Model B,B_shock2406003,Using Phone,keras_log_shock2406003_usingphone.txt,65,14,51,21.54,,46,0,5,14
+Model B,B_tangao23028,Looking Away,keras_log_tangao23028_lookaway.txt,66,63,3,95.45,,2,63,1,0
+Model B,B_tangao23028,Looking at the board,keras_log_tangao23028_lookboard.txt,65,65,0,100.0,,65,0,0,0
+Model B,B_tangao23028,Looking down to write,keras_log_tangao23028_lookdown.txt,66,14,52,21.21,,51,1,14,0
+Model B,B_tangao23028,Using Phone,keras_log_tangao23028_usingphone.txt,65,0,65,0.0,,65,0,0,0
+Model B,beam24032,Looking Away,keras_log_beam24032_lookaway.txt,63,50,13,79.37,,13,50,0,0
+Model B,beam24032,Looking at the board,keras_log_beam24032_lookboard.txt,63,9,54,14.29,,9,0,0,54
+Model B,beam24032,Looking down to write,keras_log_beam24032_lookdown.txt,4,0,4,0.0,,4,0,0,0
+Model B,beam24032,Using Phone,keras_log_beam24032_usingphone.txt,63,3,60,4.76,,0,4,56,3
+Model B,boss24027,Looking Away,keras_log_boss24027_lookaway.txt,63,62,1,98.41,,1,62,0,0
+Model B,boss24027,Looking at the board,keras_log_boss24027_lookboard.txt,63,35,28,55.56,,35,19,0,9
+Model B,boss24027,Looking down to write,keras_log_boss24027_lookdown.txt,63,61,2,96.83,,0,2,61,0
+Model B,boss24027,Using Phone,keras_log_boss24027_usingphone.txt,63,9,54,14.29,,0,39,15,9
+Model B,boss24040,Looking Away,keras_log_boss24040_lookaway.txt,63,4,59,6.35,,42,4,0,17
+Model B,boss24040,Looking at the board,keras_log_boss24040_lookboard.txt,63,38,25,60.32,,38,0,0,25
+Model B,boss24040,Looking down to write,keras_log_boss24040_lookdown.txt,63,52,11,82.54,,0,6,52,5
+Model B,boss24040,Using Phone,keras_log_boss24040_usingphone.txt,62,7,55,11.29,,0,2,53,7
+Model B,chompoo24042,Looking Away,keras_log_chompoo24042_lookaway.txt,63,43,20,68.25,,0,43,0,20
+Model B,chompoo24042,Looking at the board,keras_log_chompoo24042_lookboard.txt,63,45,18,71.43,,45,14,0,4
+Model B,chompoo24042,Looking down to write,keras_log_chompoo24042_lookdown.txt,56,55,1,98.21,,0,1,55,0
+Model B,chompoo24042,Using Phone,keras_log_chompoo24042_usingphone.txt,63,50,13,79.37,,1,11,1,50
+Model B,dee24025,Looking Away,keras_log_dee24025_lookaway.txt,54,54,0,100.0,,0,54,0,0
+Model B,dee24025,Looking at the board,keras_log_dee24025_lookboard.txt,63,0,63,0.0,,0,63,0,0
+Model B,dee24025,Looking down to write,keras_log_dee24025_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,dee24025,Using Phone,keras_log_dee24025_usingphone.txt,61,0,61,0.0,,0,48,13,0
+Model B,deri246029,Looking Away,keras_log_deri246029_lookaway.txt,63,0,63,0.0,,26,0,0,37
+Model B,deri246029,Looking at the board,keras_log_deri246029_lookboard.txt,63,51,12,80.95,,51,9,0,3
+Model B,deri246029,Looking down to write,keras_log_deri246029_lookdown.txt,63,0,63,0.0,,21,28,0,14
+Model B,deri246029,Using Phone,keras_log_deri246029_usingphone.txt,63,4,59,6.35,,38,21,0,4
+Model B,fang246001,Looking Away,keras_log_fang246001_lookaway.txt,63,20,43,31.75,,43,20,0,0
+Model B,fang246001,Looking at the board,keras_log_fang246001_lookboard.txt,63,63,0,100.0,,63,0,0,0
+Model B,fang246001,Looking down to write,keras_log_fang246001_lookdown.txt,63,36,27,57.14,,0,27,36,0
+Model B,fang246001,Using Phone,keras_log_fang246001_usingphone.txt,63,40,23,63.49,,20,3,0,40
+Model B,film23019,Looking Away,keras_log_film23019_lookaway.txt,7,0,7,0.0,,2,0,0,5
+Model B,film23019,Looking at the board,keras_log_film23019_lookboard.txt,63,1,62,1.59,,1,0,0,62
+Model B,film23019,Looking down to write,keras_log_film23019_lookdown.txt,63,23,40,36.51,,0,0,23,40
+Model B,film23019,Using Phone,keras_log_film23019_usingphone.txt,63,1,62,1.59,,0,0,62,1
+Model B,first24013,Looking Away,keras_log_first24013_lookaway.txt,63,43,20,68.25,,19,43,0,1
+Model B,first24013,Looking at the board,keras_log_first24013_lookboard.txt,63,49,14,77.78,,49,11,3,0
+Model B,first24013,Looking down to write,keras_log_first24013_lookdown.txt,63,36,27,57.14,,0,27,36,0
+Model B,first24013,Using Phone,keras_log_first24013_usingphone.txt,65,20,45,30.77,,0,45,0,20
+Model B,fiw24012,Looking Away,keras_log_fiw24012_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,fiw24012,Looking at the board,keras_log_fiw24012_lookboard.txt,63,56,7,88.89,,56,4,3,0
+Model B,fiw24012,Looking down to write,keras_log_fiw24012_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,fiw24012,Using Phone,keras_log_fiw24012_usingphone.txt,62,2,60,3.23,,1,8,51,2
+Model B,fresh24031,Looking Away,keras_log_fresh24031_lookaway.txt,63,10,53,15.87,,53,10,0,0
+Model B,fresh24031,Looking at the board,keras_log_fresh24031_lookboard.txt,55,55,0,100.0,,55,0,0,0
+Model B,fresh24031,Looking down to write,keras_log_fresh24031_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,fresh24031,Using Phone,keras_log_fresh24031_usingphone.txt,63,58,5,92.06,,5,0,0,58
+Model B,gunn24019,Looking Away,keras_log_gunn24019_lookaway.txt,63,62,1,98.41,,1,62,0,0
+Model B,gunn24019,Looking at the board,keras_log_gunn24019_lookboard.txt,63,45,18,71.43,,45,0,0,18
+Model B,gunn24019,Looking down to write,keras_log_gunn24019_lookdown.txt,63,61,2,96.83,,1,0,61,1
+Model B,gunn24019,Using Phone,keras_log_gunn24019_usingphone.txt,63,3,60,4.76,,0,60,0,3
+Model B,gunn24026,Looking Away,keras_log_gunn24026_lookaway.txt,62,62,0,100.0,,0,62,0,0
+Model B,gunn24026,Looking at the board,keras_log_gunn24026_lookboard.txt,63,45,18,71.43,,45,1,0,17
+Model B,gunn24026,Looking down to write,keras_log_gunn24026_lookdown.txt,63,61,2,96.83,,0,2,61,0
+Model B,gunn24026,Using Phone,keras_log_gunn24026_usingphone.txt,63,1,62,1.59,,0,59,3,1
+Model B,jeng24041,Looking Away,keras_log_jeng24041_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,jeng24041,Looking at the board,keras_log_jeng24041_lookboard.txt,52,51,1,98.08,,51,1,0,0
+Model B,jeng24041,Looking down to write,keras_log_jeng24041_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,jeng24041,Using Phone,keras_log_jeng24041_usingphone.txt,55,2,53,3.64,,14,37,2,2
+Model B,jr24033,Looking Away,keras_log_jr24033_lookaway.txt,63,61,2,96.83,,2,61,0,0
+Model B,jr24033,Looking at the board,keras_log_jr24033_lookboard.txt,63,0,63,0.0,,0,63,0,0
+Model B,jr24033,Looking down to write,keras_log_jr24033_lookdown.txt,63,62,1,98.41,,0,1,62,0
+Model B,jr24033,Using Phone,keras_log_jr24033_usingphone.txt,63,49,14,77.78,,0,14,0,49
+Model B,kit24046,Looking Away,keras_log_kit24046_lookaway.txt,63,12,51,19.05,,50,12,0,1
+Model B,kit24046,Looking at the board,keras_log_kit24046_lookboard.txt,63,63,0,100.0,,63,0,0,0
+Model B,kit24046,Looking down to write,keras_log_kit24046_lookdown.txt,63,58,5,92.06,,3,0,58,2
+Model B,kit24046,Using Phone,keras_log_kit24046_usingphone.txt,63,46,17,73.02,,2,0,15,46
+Model B,m24011,Looking Away,keras_log_m24011_lookaway.txt,60,48,12,80.0,,8,48,2,2
+Model B,m24011,Looking at the board,keras_log_m24011_lookboard.txt,63,60,3,95.24,,60,3,0,0
+Model B,m24011,Looking down to write,keras_log_m24011_lookdown.txt,63,11,52,17.46,,0,52,11,0
+Model B,m24011,Using Phone,keras_log_m24011_usingphone.txt,63,35,28,55.56,,3,16,9,35
+Model B,na24006,Looking Away,keras_log_na24006_lookaway.txt,53,53,0,100.0,,0,53,0,0
+Model B,na24006,Looking at the board,keras_log_na24006_lookboard.txt,63,47,16,74.6,,47,0,0,16
+Model B,na24006,Looking down to write,keras_log_na24006_lookdown.txt,62,62,0,100.0,,0,0,62,0
+Model B,na24006,Using Phone,keras_log_na24006_usingphone.txt,63,0,63,0.0,,1,56,6,0
+Model B,non24039,Looking Away,keras_log_non24039_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,non24039,Looking at the board,keras_log_non24039_lookboard.txt,63,40,23,63.49,,40,11,0,12
+Model B,non24039,Looking down to write,keras_log_non24039_lookdown.txt,63,55,8,87.3,,0,8,55,0
+Model B,non24039,Using Phone,keras_log_non24039_usingphone.txt,63,0,63,0.0,,8,35,20,0
+Model B,pee25009,Looking Away,keras_log_pee25009_lookaway.txt,63,1,62,1.59,,62,1,0,0
+Model B,pee25009,Looking at the board,keras_log_pee25009_lookboard.txt,63,41,22,65.08,,41,0,0,22
+Model B,pee25009,Looking down to write,keras_log_pee25009_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,pee25009,Using Phone,keras_log_pee25009_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model B,phoom24009,Looking Away,keras_log_phoom24009_lookaway.txt,63,45,18,71.43,,17,45,0,1
+Model B,phoom24009,Looking at the board,keras_log_phoom24009_lookboard.txt,63,0,63,0.0,,0,1,0,62
+Model B,phoom24009,Looking down to write,keras_log_phoom24009_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,phoom24009,Using Phone,keras_log_phoom24009_usingphone.txt,63,43,20,68.25,,16,3,1,43
+Model B,plam22023,Looking Away,keras_log_plam22023_lookaway.txt,63,61,2,96.83,,2,61,0,0
+Model B,plam22023,Looking at the board,keras_log_plam22023_lookboard.txt,63,56,7,88.89,,56,1,0,6
+Model B,plam22023,Looking down to write,keras_log_plam22023_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,plam22023,Using Phone,keras_log_plam22023_usingphone.txt,63,0,63,0.0,,43,0,20,0
+Model B,pugun24023,Looking at the board,keras_log_pugun24023_lookboard.txt,63,11,52,17.46,,11,32,0,20
+Model B,pugun24023,Looking Away,keras_log_pugun_lookaway.txt,63,30,33,47.62,,1,30,0,32
+Model B,pugun24023,Looking down to write,keras_log_pugun_lookdown.txt,61,0,61,0.0,,9,15,0,37
+Model B,pugun24023,Using Phone,keras_log_pugun_usingphone.txt,62,58,4,93.55,,2,2,0,58
+Model B,q24010,Looking Away,keras_log_q24010_lookaway.txt,61,0,61,0.0,,0,0,0,61
+Model B,q24010,Looking at the board,keras_log_q24010_lookboard.txt,63,1,62,1.59,,1,0,0,62
+Model B,q24010,Looking down to write,keras_log_q24010_lookdown.txt,54,14,40,25.93,,0,0,14,40
+Model B,q24010,Using Phone,keras_log_q24010_usingphone.txt,63,53,10,84.13,,0,0,10,53
+Model B,ramita,Looking Away,keras_log_ramita_lookaway.txt,63,20,43,31.75,,4,20,0,39
+Model B,ramita,Looking at the board,keras_log_ramita_lookboard.txt,63,60,3,95.24,,60,0,0,3
+Model B,ramita,Looking down to write,keras_log_ramita_lookdown.txt,63,0,63,0.0,,12,51,0,0
+Model B,ramita,Using Phone,keras_log_ramita_usingphone.txt,63,34,29,53.97,,0,29,0,34
+Model B,sin24030,Looking Away,keras_log_sin24030_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,sin24030,Looking at the board,keras_log_sin24030_lookboard.txt,63,16,47,25.4,,16,22,0,25
+Model B,sin24030,Looking down to write,keras_log_sin24030_lookdown.txt,62,62,0,100.0,,0,0,62,0
+Model B,sin24030,Using Phone,keras_log_sin24030_usingphone.txt,63,7,56,11.11,,5,1,50,7
+Model B,tang6024,Looking Away,keras_log_tang6024_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,tang6024,Looking at the board,keras_log_tang6024_lookboard.txt,63,12,51,19.05,,12,1,0,50
+Model B,tang6024,Looking down to write,keras_log_tang6024_lookdown.txt,62,12,50,19.35,,0,46,12,4
+Model B,tang6024,Using Phone,keras_log_tang6024_usingphone.txt,63,63,0,100.0,,0,0,0,63
+Model B,tawan24034,Looking Away,keras_log_tawan24034_lookaway.txt,53,44,9,83.02,,5,44,4,0
+Model B,tawan24034,Looking at the board,keras_log_tawan24034_lookboard.txt,63,60,3,95.24,,60,3,0,0
+Model B,tawan24034,Looking down to write,keras_log_tawan24034_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,tawan24034,Using Phone,keras_log_tawan24034_usingphone.txt,63,0,63,0.0,,0,33,30,0
+Model B,toto24016,Looking Away,keras_log_toto24016_lookaway.txt,63,4,59,6.35,,0,4,0,59
+Model B,toto24016,Looking at the board,keras_log_toto24016_lookboard.txt,64,0,64,0.0,,0,13,0,51
+Model B,toto24016,Looking down to write,keras_log_toto24016_lookdown.txt,63,0,63,0.0,,0,0,0,63
+Model B,toto24016,Using Phone,keras_log_toto24016_usingphone.txt,63,31,32,49.21,,0,2,30,31
+Model B,woonsen24005,Looking Away,keras_log_woonsen24005_lookaway.txt,63,63,0,100.0,,0,63,0,0
+Model B,woonsen24005,Looking at the board,keras_log_woonsen24005_lookboard.txt,63,0,63,0.0,,0,48,0,15
+Model B,woonsen24005,Looking down to write,keras_log_woonsen_lookdown.txt,59,22,37,37.29,,2,13,22,22
+Model B,woonsen24005,Using Phone,keras_log_woonsen_usingphone.txt,63,24,39,38.1,,36,3,0,24
+Model B,x24022,Looking Away,keras_log_x24022_lookaway.txt,63,61,2,96.83,,2,61,0,0
+Model B,x24022,Looking at the board,keras_log_x24022_lookboard.txt,17,17,0,100.0,,17,0,0,0
+Model B,x24022,Looking down to write,keras_log_x24022_lookdown.txt,63,63,0,100.0,,0,0,63,0
+Model B,x24022,Using Phone,keras_log_x24022_usingphone.txt,63,0,63,0.0,,0,0,63,0
+model C,003,Looking Away,01_away.txt,63,63,0,100.0,,0,63,0,0
+model C,003,Looking at the board,01_board.txt,67,62,5,92.54,,62,4,1,0
+model C,003,Looking down to write,01_note.txt,36,3,33,8.33,,21,12,3,0
+model C,003,Using Phone,01_phone.txt,111,0,111,86.02,86.02,64,0,47,0
+model C,007,Looking at the board,007_front.txt,53,52,1,98.11,,52,0,1,0
+model C,007,Looking Away,007_la.txt,54,53,1,98.15,,1,53,0,0
+model C,007,Looking down to write,007_tn.txt,46,6,40,13.04,,40,0,6,0
+model C,007,Using Phone,007_up.txt,65,0,65,87.98,87.98,56,0,9,0
+model C,011,Looking Away,11_away.txt,126,126,0,100.0,,0,126,0,0
+model C,011,Looking at the board,11_board.txt,119,62,57,52.1,,62,54,3,0
+model C,011,Looking down to write,11_note.txt,64,17,47,26.56,,27,20,17,0
+model C,011,Using Phone,11_phone.txt,102,0,102,89.65,89.65,62,38,2,0
+model C,012,Looking down to write,12_note2.txt,40,4,36,10.0,,1,35,4,0
+model C,012,Looking Away,guy_Look Left.txt,51,43,8,84.31,,8,43,0,0
+model C,012,Looking at the board,guy_front_.txt,52,52,0,100.0,,52,0,0,0
+model C,012,Looking down to write,guy_tn.txt,54,18,36,33.33,,32,4,18,0
+model C,012,Using Phone,guy_up.txt,54,0,54,87.35,87.35,54,0,0,0
+model C,013,Looking Away,13_away.txt,118,69,49,58.47,,12,69,37,0
+model C,013,Looking at the board,13_board.txt,113,72,41,63.72,,72,3,38,0
+model C,013,Looking down to write,13_note.txt,1,0,1,0.0,,0,1,0,0
+model C,013,Using Phone,13_phone.txt,118,0,118,81.68,81.68,59,0,59,0
+model C,014,Looking Away,14_away.txt,128,124,4,96.88,,0,124,4,0
+model C,014,Looking at the board,14_board.txt,125,57,68,45.6,,57,68,0,0
+model C,014,Looking down to write,14_note.txt,44,20,24,45.45,,0,24,20,0
+model C,014,Using Phone,14_phone.txt,122,0,122,86.79,86.79,61,0,61,0
+model C,015,Looking Away,15_away.txt,67,66,1,98.51,,1,66,0,0
+model C,015,Looking at the board,15_baord.txt,119,80,39,67.23,,80,37,2,0
+model C,015,Looking down to write,15_note.txt,132,38,94,28.79,,22,72,38,0
+model C,015,Using Phone,15_phone.txt,102,0,102,88.72,88.72,67,22,13,0
+model C,019,Looking at the board,019_fn.txt,57,54,3,94.74,,54,2,1,0
+model C,019,Looking Away,019_la.txt,54,54,0,100.0,,0,54,0,0
+model C,019,Looking down to write,019_tn.txt,54,0,54,0.0,,54,0,0,0
+model C,019,Using Phone,019_up.txt,53,0,53,79.11,79.11,53,0,0,0
+model C,019,Looking down to write,19_note2.txt,123,21,102,17.07,,58,44,21,0
+model C,022,Looking Away,22_away.txt,113,96,17,84.96,,5,96,12,0
+model C,022,Looking at the board,22_board.txt,87,1,86,1.15,,1,86,0,0
+model C,022,Looking down to write,22_note.txt,50,0,50,0.0,,0,0,0,0
+model C,022,Using Phone,22_phone.txt,119,0,119,85.35,85.35,80,34,5,0
+model C,028,Looking Away,28_away.txt,154,113,41,73.38,,36,113,5,0
+model C,028,Looking at the board,28_board.txt,104,77,27,74.04,,77,4,23,0
+model C,028,Looking down to write,28_note.txt,44,15,29,34.09,,19,10,15,0
+model C,028,Using Phone,28_phone.txt,101,0,101,74.64,74.64,76,20,5,0
+model C,029,Looking at the board,029_fn.txt,53,53,0,100.0,,53,0,0,0
+model C,029,Looking Away,029_la.txt,53,53,0,100.0,,0,53,0,0
+model C,029,Looking down to write,029_tn.txt,56,0,56,0.0,,56,0,0,0
+model C,029,Using Phone,029_up.txt,52,0,52,87.42,87.42,52,0,0,0
+model C,029,Looking down to write,29_note2.txt,98,0,98,0.0,,1,97,0,0
+model C,18,Looking at the board,18_fn.txt,76,61,15,80.26,,61,7,8,0
+model C,18,Looking Away,18_la.txt,105,80,25,76.19,,19,80,6,0
+model C,18,Using Phone,18_ph.txt,65,0,65,88.92,88.92,63,1,1,0
+model C,18,Looking down to write,18_tn.txt,81,43,38,53.09,,1,37,43,0
+model C,30,Looking at the board,30_fn.txt,69,66,3,95.65,,66,2,1,0
+model C,30,Looking Away,30_la.txt,98,87,11,88.78,,0,87,11,0
+model C,30,Using Phone,30_pu.txt,64,0,64,86.95,86.95,61,3,0,0
+model C,30,Looking down to write,30_tn.txt,74,42,32,56.76,,10,22,42,0
+model C,C_dui,Looking Away,classroom_log_dui240035_lookaway.txt,65,57,8,87.69,,8,57,0,0
+model C,C_dui,Looking at the board,classroom_log_dui240035_lookboard.txt,63,63,0,100.0,,63,0,0,0
+model C,C_dui,Looking down to write,classroom_log_dui240035_lookdown.txt,63,45,18,71.43,,0,18,45,0
+model C,C_dui,Using Phone,classroom_log_dui240035_usingphone.txt,62,0,62,93.37,93.37,62,0,0,0
+model C,C_nia,Looking Away,classroom_log_nia_lookaway.txt,63,22,41,34.92,,41,22,0,0
+model C,C_nia,Looking at the board,classroom_log_nia_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,C_nia,Looking down to write,classroom_log_nia_lookdown.txt,63,21,42,33.33,,41,1,21,0
+model C,C_nia,Using Phone,classroom_log_nia_usingphone.txt,63,0,63,88.97,88.97,61,2,0,0
+model C,C_shock,Looking Away,classroom_log_shock_lookaway.txt,61,61,0,100.0,,0,61,0,0
+model C,C_shock,Looking at the board,classroom_log_shock_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,C_shock,Looking down to write,classroom_log_shock_lookdown.txt,57,0,57,0.0,,20,37,0,0
+model C,C_shock,Using Phone,classroom_log_shock_usingphone.txt,59,0,59,81.03,81.03,37,22,0,0
+model C,First24013,Looking Away,classroom_log_First24013_1lookaway.txt,59,41,18,69.49,,18,41,0,0
+model C,First24013,Looking at the board,classroom_log_First24013_lookboard.txt,65,57,8,87.69,,57,1,7,0
+model C,First24013,Looking down to write,classroom_log_First24013_lookdown.txt,45,23,22,51.11,,1,21,23,0
+model C,First24013,Using Phone,classroom_log_First24013_phone.txt,63,0,63,87.0,87.0,1,62,0,0
+model C,beam24032,Looking Away,classroom_log_beam24032_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,beam24032,Looking at the board,classroom_log_beam_24032_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,beam24032,Looking down to write,classroom_log_beam_24032_lookdown.txt,63,0,63,0.0,,0,0,0,0
+model C,beam24032,Using Phone,classroom_log_beam_24032_usingphone.txt,62,0,62,89.35,89.35,62,0,0,0
+model C,boss24040,Looking Away,classroom_log_boss24040_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,boss24040,Looking at the board,classroom_log_boss24040_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,boss24040,Looking down to write,classroom_log_boss24040_lookdown.txt,61,30,31,49.18,,26,5,30,0
+model C,boss24040,Using Phone,classroom_log_boss24040_usingphone.txt,96,0,96,83.88,83.88,67,2,27,0
+model C,boss2427,Looking at the board,classroom_log_boss_2427_lookboard.txt,63,45,18,71.43,,45,18,0,0
+model C,boss2427,Looking down to write,classroom_log_boss_2427_lookdown.txt,5,5,0,100.0,,0,0,5,0
+model C,boss2427,Using Phone,classroom_log_boss_2427_usingphone.txt,63,0,63,86.68,86.68,63,0,0,0
+model C,c_cake,Looking Away,classroom_log_cake_lookaway.txt,63,59,4,93.65,,4,59,0,0
+model C,c_cake,Looking at the board,classroom_log_cake_lookboard.txt,62,55,7,88.71,,55,7,0,0
+model C,c_cake,Looking down to write,classroom_log_cake_lookdown.txt,63,45,18,71.43,,0,18,45,0
+model C,c_cake,Using Phone,classroom_log_cake_usingphone.txt,63,0,63,84.62,84.62,53,10,0,0
+model C,c_ceaser005,Looking Away,classroom_log_ceasar005_lookaway.txt,62,51,11,82.26,,11,51,0,0
+model C,c_ceaser005,Looking at the board,classroom_log_ceasar005_lookboard_.txt,63,63,0,100.0,,63,0,0,0
+model C,c_ceaser005,Looking down to write,classroom_log_ceasar005_lookdown.txt,63,0,63,0.0,,0,0,0,0
+model C,c_ceaser005,Using Phone,classroom_log_ceaser005_usingphone.txt,58,0,58,84.31,84.31,51,7,0,0
+model C,c_first,Looking Away,classroom_log_first_lookaway.txt,48,37,11,77.08,,11,37,0,0
+model C,c_first,Looking at the board,classroom_log_first_lookboard.txt,63,31,32,49.21,,31,32,0,0
+model C,c_first,Looking down to write,classroom_log_first_lookdown.txt,64,27,37,42.19,,1,36,27,0
+model C,c_first,Using Phone,classroom_log_first_usingphone.txt,62,0,62,89.87,89.87,62,0,0,0
+model C,c_namo033_033,Looking Away,classroom_log_namo033_lookaway.txt,55,48,7,87.27,,7,48,0,0
+model C,c_namo033_033,Looking at the board,classroom_log_namo033_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,c_namo033_033,Looking down to write,classroom_log_namo033_lookdown.txt,63,63,0,100.0,,0,0,63,0
+model C,c_namo033_033,Using Phone,classroom_log_namo033_usingphone.txt,62,0,62,88.43,88.43,61,1,0,0
+model C,c_phu,Looking Away,classroom_log_phu23009_lookaway.txt,48,36,12,75.0,,12,36,0,0
+model C,c_phu,Looking at the board,classroom_log_phu23009_lookboard.txt,51,45,6,88.24,,45,6,0,0
+model C,c_phu,Looking down to write,classroom_log_phu23009_lookdown.txt,57,0,57,0.0,,20,37,0,0
+model C,c_phu,Using Phone,classroom_log_phu23009_usingphone.txt,62,0,62,90.8,90.8,55,7,0,0
+model C,c_tangao,Looking Away,classroom_log_tangao_lookaway.txt,63,57,6,90.48,,6,57,0,0
+model C,c_tangao,Looking at the board,classroom_log_tangao_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,c_tangao,Looking down to write,classroom_log_tangao_lookdown.txt,63,0,63,0.0,,63,0,0,0
+model C,c_tangao,Using Phone,classroom_log_tangao_usingphone.txt,62,0,62,88.63,88.63,62,0,0,0
+model C,chompoo_2442,Looking at the board,classroom_log_chompoo_2410511106042_lookboard.txt,206,146,60,70.87,,146,48,12,0
+model C,chompoo_2442,Looking Away,classroom_log_chompoo_2442_lookaway.txt,138,41,97,29.71,,52,41,45,0
+model C,chompoo_2442,Looking down to write,classroom_log_chompoo_2442_lookdown.txt,99,69,30,69.7,,9,21,69,0
+model C,chompoo_2442,Using Phone,classroom_log_chompoo_2442_phone.txt,192,0,192,83.64,83.64,100,47,45,0
+model C,dee24025,Looking Away,classroom_log_dee24025_lookaway.txt,63,63,0,100.0,,0,63,0,0
+model C,dee24025,Looking at the board,classroom_log_dee24025_lookboard.txt,64,62,2,96.88,,62,0,2,0
+model C,dee24025,Looking down to write,classroom_log_dee24025_lookdown.txt,61,0,61,0.0,,30,31,0,0
+model C,dee24025,Using Phone,classroom_log_dee24025_usingphone.txt,81,0,81,91.3,91.3,64,1,16,0
+model C,deri,Looking Away,classroom_log_nongderi_lookaway.txt,93,56,37,60.22,,35,56,2,0
+model C,deri,Looking at the board,classroom_log_nongderi_lookboard.txt,92,73,19,79.35,,73,11,8,0
+model C,deri,Looking down to write,classroom_log_nongderi_lookdown.txt,61,0,61,0.0,,30,31,0,0
+model C,deri,Using Phone,classroom_log_nongderi_phone.txt,69,0,69,91.02,91.02,63,4,2,0
+model C,fang,Looking Away,classroom_log_fang_lookaway.txt,62,49,13,79.03,,13,49,0,0
+model C,fang,Looking at the board,classroom_log_fang_lookboard.txt,67,62,5,92.54,,62,0,5,0
+model C,fang,Looking down to write,classroom_log_fang_lookdown.txt,70,0,70,0.0,,61,9,0,0
+model C,fang,Using Phone,classroom_log_fang_phone.txt,105,0,105,85.39,85.39,89,3,13,0
+model C,fiw24012,Looking Away,classroom_log_fiw24012_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,fiw24012,Looking at the board,classroom_log_fiw24012_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,fiw24012,Looking down to write,classroom_log_fiw24012_lookdown.txt,48,0,48,0.0,,0,0,0,0
+model C,fiw24012,Using Phone,classroom_log_fiw24012_usingphone.txt,62,0,62,84.84,84.84,58,4,0,0
+model C,flim_23019,Looking Away,classroom_log_flim_23019_lookaway.txt,71,63,8,88.73,,0,63,8,0
+model C,flim_23019,Looking at the board,classroom_log_flim_23019_lookboard.txt,79,62,17,78.48,,62,2,15,0
+model C,flim_23019,Looking down to write,classroom_log_flim_23019_lookdown.txt,69,65,4,94.2,,3,1,65,0
+model C,flim_23019,Using Phone,classroom_log_flim_23019_usingphone.txt,91,0,91,66.88,66.88,8,19,64,0
+model C,fresh2431,Looking Away,classroom_log_fresh24031_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,fresh2431,Looking down to write,classroom_log_fresh24031_lookdown.txt,64,15,49,23.44,,1,48,15,0
+model C,fresh2431,Using Phone,classroom_log_fresh24031_usingphone.txt,63,0,63,92.81,92.81,62,0,1,0
+model C,fresh2431,Looking at the board,classroom_log_fresh2431_lookboard.txt,71,65,6,91.55,,65,3,3,0
+model C,gunn24019,Looking Away,classroom_log_gunn24019_lookaway.txt,71,62,9,87.32,,0,62,9,0
+model C,gunn24019,Looking at the board,classroom_log_gunn24019_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,gunn24019,Looking down to write,classroom_log_gunn24019_lookdown.txt,62,60,2,96.77,,2,0,60,0
+model C,gunn24019,Using Phone,classroom_log_gunn24019_usingphone.txt,62,0,62,91.02,91.02,62,0,0,0
+model C,gunn24026,Looking Away,classroom_log_gunn24026_lookaway.txt,63,63,0,100.0,,0,63,0,0
+model C,gunn24026,Looking at the board,classroom_log_gunn24026_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,gunn24026,Looking down to write,classroom_log_gunn24026_lookdown.txt,76,75,1,98.68,,0,1,75,0
+model C,gunn24026,Using Phone,classroom_log_gunn24026_usingphone.txt,95,0,95,89.82,89.82,62,0,33,0
+model C,jeng24041,Looking Away,classroom_log_jeng24041_lookaway.txt,73,72,1,98.63,,1,72,0,0
+model C,jeng24041,Looking at the board,classroom_log_jeng24041_lookboard.txt,67,62,5,92.54,,62,1,4,0
+model C,jeng24041,Looking down to write,classroom_log_jeng24041_lookdown.txt,10,0,10,0.0,,0,0,0,0
+model C,jeng24041,Using Phone,classroom_log_jeng24041_useingphone.txt,100,0,100,88.91,88.91,64,36,0,0
+model C,jr,Looking Away,classroom_log_jr_lookaway.txt,74,44,30,59.46,,23,44,7,0
+model C,jr,Looking at the board,classroom_log_jr_lookboard.txt,62,60,2,96.77,,60,2,0,0
+model C,jr,Looking down to write,classroom_log_jr_lookdown.txt,62,0,62,0.0,,62,0,0,0
+model C,jr,Using Phone,classroom_log_jr_usingphone.txt,71,0,71,88.58,88.58,59,8,4,0
+model C,kit24046,Looking Away,classroom_log_kit24046_lookaway.txt,86,65,21,75.58,,0,65,21,0
+model C,kit24046,Looking at the board,classroom_log_kit24046_lookboard.txt,122,63,59,51.64,,63,0,59,0
+model C,kit24046,Looking down to write,classroom_log_kit24046_lookdown.txt,83,70,13,84.34,,13,0,70,0
+model C,kit24046,Using Phone,classroom_log_kit24046_usingphone.txt,90,0,90,88.73,88.73,63,2,25,0
+model C,m24011,Looking Away,classroom_log_m24011_lookaway.txt,62,47,15,75.81,,14,47,1,0
+model C,m24011,Looking at the board,classroom_log_m24011_lookboard.txt,82,65,17,79.27,,65,3,14,0
+model C,m24011,Looking down to write,classroom_log_m24011_lookdown.txt,89,56,33,62.92,,19,14,56,0
+model C,m24011,Using Phone,classroom_log_m24011_usingphone.txt,63,0,63,89.06,89.06,62,1,0,0
+model C,na_24006,Looking at the board,classroom_log_na24006_lookboard.txt,72,63,9,87.5,,63,0,9,0
+model C,na_24006,Looking Away,classroom_log_na_24006_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,na_24006,Looking down to write,classroom_log_na_24006_lookdown.txt,62,22,40,35.48,,40,0,22,0
+model C,na_24006,Using Phone,classroom_log_na_24006_usingphone.txt,103,0,103,89.94,89.94,63,0,40,0
+model C,non24039,Looking Away,classroom_log_non24039_lookaway.txt,63,62,1,98.41,,0,62,1,0
+model C,non24039,Looking at the board,classroom_log_non24039_lookboard_.txt,161,92,69,57.14,,92,24,45,0
+model C,non24039,Looking down to write,classroom_log_non24039_lookdown.txt,64,48,16,75.0,,15,1,48,0
+model C,non24039,Using Phone,classroom_log_non24039_usingphone.txt,62,0,62,92.16,92.16,62,0,0,0
+model C,own_cs_01026,Looking Away,classroom_log_own_lookaway.txt,59,58,1,98.31,,1,58,0,0
+model C,own_cs_01026,Looking at the board,classroom_log_own_lookboard.txt,62,62,0,100.0,,62,0,0,0
+model C,own_cs_01026,Looking down to write,classroom_log_own_lookdown.txt,7,3,4,42.86,,3,1,3,0
+model C,own_cs_01026,Using Phone,classroom_log_own_usingphone.txt,63,0,63,90.03,90.03,60,3,0,0
+model C,palm_6023,Looking Away,classroom_log_palm_6023_lookaway.txt,72,65,7,90.28,,4,65,3,0
+model C,palm_6023,Looking at the board,classroom_log_palm_6023_lookboard.txt,112,91,21,81.25,,91,21,0,0
+model C,palm_6023,Looking down to write,classroom_log_palm_6023_lookdown.txt,102,56,46,54.9,,43,3,56,0
+model C,palm_6023,Using Phone,classroom_log_palm_6023_usingphone.txt,117,0,117,91.71,91.71,63,2,52,0
+model C,pee25009,Looking Away,classroom_log_pee25009_lookaway.txt,62,62,0,100.0,,0,62,0,0
+model C,pee25009,Looking at the board,classroom_log_pee25009_lookboard.txt,61,61,0,100.0,,61,0,0,0
+model C,pee25009,Looking down to write,classroom_log_pee25009_lookdown.txt,61,59,2,96.72,,0,2,59,0
+model C,pee25009,Using Phone,classroom_log_pee25009_usingphone.txt,64,0,64,90.03,90.03,62,1,1,0
+model C,phoom24009,Looking Away,classroom_log_phoom24009_lookaway.txt,99,63,36,63.64,,0,63,36,0
+model C,phoom24009,Looking at the board,classroom_log_phoom24009_lookboard.txt,68,62,6,91.18,,62,3,3,0
+model C,phoom24009,Looking down to write,classroom_log_phoom24009_lookdown.txt,51,22,29,43.14,,17,12,22,0
+model C,phoom24009,Using Phone,classroom_log_phoom24009_usingphone.txt,64,0,64,90.41,90.41,63,0,1,0
+model C,pugun,Looking Away,classroom_log_pugun_lookaway.txt,92,46,46,50.0,,15,46,31,0
+model C,pugun,Looking at the board,classroom_log_pugun_lookboard.txt,66,39,27,59.09,,39,22,5,0
+model C,pugun,Looking down to write,classroom_log_pugun_lookdown.txt,64,64,0,100.0,,0,0,64,0
+model C,pugun,Using Phone,classroom_log_pugun_usingphone.txt,62,0,62,87.07,87.07,61,1,0,0
+model C,q24010,Looking Away,classroom_log_q24010_lookaway.txt,83,63,20,75.9,,0,63,20,0
+model C,q24010,Looking at the board,classroom_log_q24010_lookboard.txt,72,63,9,87.5,,63,1,8,0
+model C,q24010,Using Phone,classroom_log_q24010_usingphone.txt,107,0,107,88.3,88.3,63,0,44,0
+model C,ramita,Looking Away,classroom_log_ramita_lookaway.txt,156,85,71,54.49,,49,85,22,0
+model C,ramita,Looking at the board,classroom_log_ramita_lookboard.txt,141,87,54,61.7,,87,16,38,0
+model C,ramita,Looking down to write,classroom_log_ramita_lookdown.txt,23,23,0,100.0,,0,0,23,0
+model C,ramita,Using Phone,classroom_log_ramita_phone.txt,73,0,73,89.2,89.2,65,2,6,0
+model C,sin24030,Looking Away,classroom_log_sin24030_lookaway.txt,125,63,62,50.4,,0,63,62,0
+model C,sin24030,Looking at the board,classroom_log_sin24030_lookboard.txt,123,62,61,50.41,,62,0,61,0
+model C,sin24030,Looking down to write,classroom_log_sin24030_lookdown.txt,14,2,12,14.29,,3,9,2,0
+model C,sin24030,Using Phone,classroom_log_sin24030_usingphone.txt,62,0,62,83.56,83.56,62,0,0,0
+model C,tawan24034,Looking at the board,classroom_log_tawan24034_lookboard.txt,70,64,6,91.43,,64,5,1,0
+model C,tawan24034,Looking Away,classroom_log_tawan_2434_lookaway.txt,63,57,6,90.48,,5,57,1,0
+model C,tawan24034,Looking down to write,classroom_log_tawan_2434_lookdown.txt,5,1,4,20.0,,1,3,1,0
+model C,tawan24034,Using Phone,classroom_log_tawan_2434_useingphone.txt,62,0,62,87.53,87.53,62,0,0,0
+model C,toto24016,Looking Away,classroom_log_toto24016_lookaway_.txt,64,62,2,96.88,,0,62,2,0
+model C,toto24016,Looking at the board,classroom_log_toto24016_lookboard_.txt,62,62,0,100.0,,62,0,0,0
+model C,toto24016,Looking down to write,classroom_log_toto24016_lookdown.txt,62,1,61,1.61,,61,0,1,0
+model C,toto24016,Using Phone,classroom_log_toto24016_usingphone_.txt,92,0,92,89.47,89.47,66,6,20,0
+model C,tung6024,Looking Away,classroom_log_tung6024_lookaway.txt,168,62,106,36.9,,0,62,106,0
+model C,tung6024,Looking at the board,classroom_log_tung6024_lookboard.txt,188,62,126,32.98,,62,6,120,0
+model C,tung6024,Looking down to write,classroom_log_tung6024_lookdown.txt,39,0,39,0.0,,0,0,0,0
+model C,tung6024,Using Phone,classroom_log_tung6024_usingphone.txt,177,0,177,89.4,89.4,63,1,113,0
+model C,woonsen,Looking at the board,classroom_log_woonsen6005_lookboard.txt,208,63,145,30.29,,63,1,144,0
+model C,woonsen,Looking Away,classroom_log_woonsen_lookaway.txt,154,62,92,40.26,,0,62,92,0
+model C,woonsen,Looking down to write,classroom_log_woonsen_lookdown.txt,101,65,36,64.36,,34,2,65,0
+model C,woonsen,Using Phone,classroom_log_woonsen_usingphone.txt,183,0,183,86.41,86.41,69,44,70,0
+model C,x24022,Looking Away,classroom_log_x24022_lookaway.txt,63,63,0,100.0,,0,63,0,0
+model C,x24022,Looking at the board,classroom_log_x24022_lookboard.txt,63,63,0,100.0,,63,0,0,0
+model C,x24022,Looking down to write,classroom_log_x24022_lookdown.txt,63,63,0,100.0,,0,0,63,0
+model C,x24022,Using Phone,classroom_log_x24022_usingphone.txt,89,0,89,80.14,80.14,80,6,3,0

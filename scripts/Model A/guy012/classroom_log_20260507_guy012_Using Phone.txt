@@ -1,0 +1,71 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:45:43.813 | ID:1 | Using Phone           | 69% | Phone:False
+13:45:44.360 | ID:1 | Using Phone           | 64% | Phone:False
+13:45:44.937 | ID:1 | Using Phone           | 65% | Phone:False
+13:45:45.483 | ID:1 | Using Phone           | 67% | Phone:False
+13:45:46.045 | ID:1 | Using Phone           | 67% | Phone:False
+13:45:46.561 | ID:1 | Using Phone           | 65% | Phone:False
+13:45:47.093 | ID:1 | Using Phone           | 65% | Phone:False
+13:45:47.625 | ID:1 | Using Phone           | 73% | Phone:False
+13:45:48.141 | ID:1 | Using Phone           | 64% | Phone:False
+13:45:48.672 | ID:1 | Using Phone           | 75% | Phone:False
+13:45:49.203 | ID:1 | Using Phone           | 63% | Phone:False
+13:45:49.716 | ID:1 | Using Phone           | 66% | Phone:False
+13:45:50.261 | ID:1 | Using Phone           | 68% | Phone:False
+13:45:50.824 | ID:1 | Using Phone           | 68% | Phone:False
+13:45:51.326 | ID:1 | Using Phone           | 64% | Phone:False
+13:45:51.831 | ID:1 | Using Phone           | 66% | Phone:False
+13:45:52.336 | ID:1 | Using Phone           | 71% | Phone:False
+13:45:52.872 | ID:1 | Using Phone           | 80% | Phone:False
+13:45:53.392 | ID:1 | Using Phone           | 79% | Phone:False
+13:45:53.904 | ID:1 | Using Phone           | 78% | Phone:False
+13:45:54.405 | ID:1 | Using Phone           | 78% | Phone:False
+13:45:54.932 | ID:1 | Using Phone           | 80% | Phone:True
+13:45:55.440 | ID:1 | Using Phone           | 79% | Phone:False
+13:45:55.968 | ID:1 | Using Phone           | 71% | Phone:False
+13:45:56.469 | ID:1 | Using Phone           | 68% | Phone:False
+13:45:56.995 | ID:1 | Using Phone           | 71% | Phone:False
+13:45:57.525 | ID:1 | Using Phone           | 71% | Phone:False
+13:45:58.058 | ID:1 | Using Phone           | 78% | Phone:True
+13:45:58.620 | ID:1 | Using Phone           | 77% | Phone:True
+13:45:59.121 | ID:1 | Using Phone           | 79% | Phone:True
+13:45:59.626 | ID:1 | Using Phone           | 82% | Phone:True
+13:46:00.140 | ID:1 | Using Phone           | 77% | Phone:False
+13:46:00.688 | ID:1 | Using Phone           | 79% | Phone:False
+13:46:01.203 | ID:1 | Using Phone           | 78% | Phone:False
+13:46:01.717 | ID:1 | Using Phone           | 79% | Phone:False
+13:46:02.262 | ID:1 | Using Phone           | 79% | Phone:False
+13:46:02.839 | ID:1 | Using Phone           | 84% | Phone:False
+13:46:03.385 | ID:1 | Using Phone           | 81% | Phone:False
+13:46:03.918 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:04.466 | ID:1 | Using Phone           | 80% | Phone:True
+13:46:04.968 | ID:1 | Using Phone           | 78% | Phone:True
+13:46:05.469 | ID:1 | Using Phone           | 77% | Phone:True
+13:46:05.973 | ID:1 | Using Phone           | 80% | Phone:True
+13:46:06.504 | ID:1 | Using Phone           | 80% | Phone:True
+13:46:07.008 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:07.535 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:08.066 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:08.582 | ID:1 | Using Phone           | 80% | Phone:True
+13:46:09.112 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:09.640 | ID:1 | Using Phone           | 77% | Phone:True
+13:46:10.144 | ID:1 | Using Phone           | 79% | Phone:True
+13:46:10.646 | ID:1 | Using Phone           | 78% | Phone:True
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 0 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 52 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 52 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 0.00% | ไม่ตั้งใจเรียน 100.00%
+==================================================

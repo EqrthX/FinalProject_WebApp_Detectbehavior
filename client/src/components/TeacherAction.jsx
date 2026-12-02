@@ -80,7 +80,7 @@ export const TeacherActionModal = ({
 
   const executeSubmit = async () => {
     setShowConfirmModal(false);
-    const { email, password, teacherId, fullname, facultyId, majorId } = formData;
+    const { email, password, teacherId, fullname, majorId } = formData;
     const nameParts = fullname.trim().split(" ");
     const firstName = nameParts[0];
     const lastName = nameParts.slice(1).join(" ") || "";
@@ -242,29 +242,16 @@ export const DeleteConfirmModal = ({ isOpen, onClose, onConfirm, title = "ลบ
 // =========================================================
 export const deleteTeacher = async (id) => {
   try {
-    // 🟢 สั่งลบข้อมูลเลย (ไม่ต้องเช็ค count ก่อน)
-    const { error } = await supabase.from("teacher").delete().eq("id", id);
-
-    if (error) {
-      // 🟢 ดักจับ Error Code '23503' (Foreign Key Violation)
-      // แปลว่าลบไม่ได้ เพราะข้อมูลถูกใช้อยู่ในตารางอื่น (เช่น class_schedule)
-      if (error.code === '23503') {
-        toast.error("ลบข้อมูลไม่สำเร็จ เนื่องจากอาจารย์ท่านนี้มีตารางสอนอยู่");
-        return false;
-      }
-      
-      // ถ้าเป็น Error อื่นๆ ให้โยนไปที่ catch
-      throw error;
-    }
-
-    // ถ้าไม่มี Error แปลว่าลบสำเร็จ
+    // The backend deletes the profile row AND the login account (admin only).
+    // Deleting only the row from the browser left the teacher able to sign in.
+    // 409 = still has schedules (foreign key), so nothing was deleted.
+    await axios.delete(`admin/teachers/${encodeURIComponent(id)}`);
     toast.success("ลบข้อมูลเรียบร้อย");
     return true;
 
   } catch (err) {
     console.error("Delete Error:", err);
-    // แสดง Error อื่นๆ (ถ้ามี)
-    toast.error("เกิดข้อผิดพลาด: " + (err.message || "ลบข้อมูลไม่สำเร็จ"));
+    toast.error(err.response?.data?.detail || "เกิดข้อผิดพลาด: ลบข้อมูลไม่สำเร็จ");
     return false;
   }
 };

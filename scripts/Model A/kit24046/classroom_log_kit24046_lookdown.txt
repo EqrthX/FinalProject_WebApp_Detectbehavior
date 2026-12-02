@@ -1,0 +1,17 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+16:13:19.078 | ID:4 | Looking down to write | 53% | Phone:False
+16:13:19.621 | ID:4 | Looking down to write | 71% | Phone:False
+16:13:20.149 | ID:4 | Looking down to write | 52% | Phone:False
+16:13:21.205 | ID:4 | Looking Away  | 65% | Phone:False
+16:13:21.749 | ID:4 | Looking down to write | 68% | Phone:False
+16:13:22.838 | ID:4 | Looking Away  | 52% | Phone:False
+16:13:23.382 | ID:4 | Looking at the board | 83% | Phone:False
+16:13:23.926 | ID:4 | Looking at the board | 73% | Phone:False
+16:13:24.470 | ID:4 | Looking at the board | 79% | Phone:False
+16:13:25.013 | ID:4 | Looking Away  | 51% | Phone:False
+16:13:26.102 | ID:4 | Looking down to write | 81% | Phone:False
+16:13:41.782 | ID:12 | Looking Away  | 53% | Phone:False
+16:13:42.326 | ID:12 | Looking Away  | 72% | Phone:False
+16:13:42.870 | ID:12 | Looking Away  | 72% | Phone:False
+16:13:43.414 | ID:12 | Looking down to write | 50% | Phone:False

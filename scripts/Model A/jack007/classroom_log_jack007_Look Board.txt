@@ -1,0 +1,71 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:49:47.750 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:48.295 | ID:1 | Looking at the board  | 73% | Phone:False
+13:49:48.826 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:49.340 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:49.872 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:50.373 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:50.877 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:51.394 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:51.914 | ID:1 | Looking at the board  | 86% | Phone:False
+13:49:52.434 | ID:1 | Looking at the board  | 86% | Phone:False
+13:49:52.961 | ID:1 | Looking at the board  | 86% | Phone:False
+13:49:53.476 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:54.005 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:54.536 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:55.043 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:55.570 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:56.100 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:56.610 | ID:1 | Looking at the board  | 84% | Phone:False
+13:49:57.111 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:57.634 | ID:1 | Looking at the board  | 86% | Phone:False
+13:49:58.161 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:58.675 | ID:1 | Looking at the board  | 86% | Phone:False
+13:49:59.203 | ID:1 | Looking at the board  | 85% | Phone:False
+13:49:59.735 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:00.238 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:00.738 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:01.267 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:01.778 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:02.305 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:02.835 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:03.378 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:03.915 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:04.434 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:04.947 | ID:1 | Looking at the board  | 84% | Phone:False
+13:50:05.448 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:05.977 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:06.498 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:07.006 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:07.509 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:08.034 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:08.546 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:09.074 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:09.603 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:10.115 | ID:1 | Looking at the board  | 84% | Phone:False
+13:50:10.645 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:11.174 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:11.713 | ID:1 | Looking at the board  | 84% | Phone:False
+13:50:12.239 | ID:1 | Looking at the board  | 86% | Phone:False
+13:50:12.770 | ID:1 | Looking at the board  | 84% | Phone:False
+13:50:13.282 | ID:1 | Looking at the board  | 85% | Phone:False
+13:50:13.806 | ID:1 | Looking at the board  | 84% | Phone:False
+13:50:14.307 | ID:1 | Looking at the board  | 77% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 52 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 52 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

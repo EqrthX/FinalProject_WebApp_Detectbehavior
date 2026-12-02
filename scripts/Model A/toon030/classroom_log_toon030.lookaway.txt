@@ -1,0 +1,79 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:23:42.748 | ID:1 | Looking Away          | 75% | Phone:False
+15:23:43.257 | ID:1 | Looking Away          | 82% | Phone:False
+15:23:43.787 | ID:1 | Looking Away          | 79% | Phone:False
+15:23:44.316 | ID:1 | Looking Away          | 77% | Phone:False
+15:23:44.819 | ID:1 | Looking Away          | 80% | Phone:False
+15:23:45.323 | ID:1 | Looking Away          | 79% | Phone:False
+15:23:45.855 | ID:1 | Looking Away          | 72% | Phone:False
+15:23:46.355 | ID:1 | Looking Away          | 78% | Phone:False
+15:23:46.859 | ID:1 | Looking Away          | 77% | Phone:False
+15:23:47.387 | ID:1 | Looking Away          | 76% | Phone:False
+15:23:47.888 | ID:1 | Looking Away          | 62% | Phone:False
+15:23:48.417 | ID:1 | Looking Away          | 67% | Phone:False
+15:23:48.936 | ID:1 | Looking Away          | 60% | Phone:False
+15:23:49.451 | ID:1 | Looking Away          | 74% | Phone:False
+15:23:49.983 | ID:1 | Looking Away          | 78% | Phone:False
+15:23:50.491 | ID:1 | Looking Away          | 80% | Phone:False
+15:23:51.019 | ID:1 | Looking Away          | 82% | Phone:False
+15:23:51.548 | ID:1 | Looking Away          | 80% | Phone:False
+15:23:52.061 | ID:1 | Looking Away          | 60% | Phone:False
+15:23:52.591 | ID:1 | Looking Away          | 59% | Phone:False
+15:23:53.092 | ID:1 | Looking Away          | 67% | Phone:False
+15:23:53.594 | ID:1 | Looking Away          | 77% | Phone:False
+15:23:54.123 | ID:1 | Looking Away          | 83% | Phone:False
+15:23:54.655 | ID:1 | Looking Away          | 78% | Phone:False
+15:23:55.155 | ID:1 | Looking Away          | 76% | Phone:False
+15:23:55.656 | ID:1 | Looking Away          | 82% | Phone:False
+15:23:56.158 | ID:1 | Looking Away          | 80% | Phone:False
+15:23:56.662 | ID:1 | Looking Away          | 62% | Phone:False
+15:23:57.195 | ID:1 | Looking Away          | 82% | Phone:False
+15:23:57.723 | ID:1 | Looking Away          | 82% | Phone:False
+15:23:58.253 | ID:1 | Looking Away          | 79% | Phone:False
+15:23:58.763 | ID:1 | Looking Away          | 79% | Phone:False
+15:23:59.291 | ID:1 | Looking Away          | 78% | Phone:False
+15:23:59.819 | ID:1 | Looking Away          | 75% | Phone:False
+15:24:00.319 | ID:1 | Looking Away          | 76% | Phone:False
+15:24:00.835 | ID:1 | Looking Away          | 77% | Phone:False
+15:24:01.355 | ID:1 | Looking Away          | 77% | Phone:False
+15:24:01.886 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:02.401 | ID:1 | Looking Away          | 67% | Phone:False
+15:24:02.923 | ID:1 | Looking Away          | 81% | Phone:False
+15:24:03.452 | ID:1 | Looking Away          | 73% | Phone:False
+15:24:03.970 | ID:1 | Looking Away          | 80% | Phone:False
+15:24:04.491 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:05.019 | ID:1 | Looking Away          | 81% | Phone:False
+15:24:05.531 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:06.035 | ID:1 | Looking Away          | 79% | Phone:False
+15:24:06.555 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:07.056 | ID:1 | Looking Away          | 71% | Phone:False
+15:24:07.559 | ID:1 | Looking Away          | 79% | Phone:False
+15:24:08.060 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:08.590 | ID:1 | Looking Away          | 79% | Phone:False
+15:24:09.099 | ID:1 | Looking Away          | 75% | Phone:False
+15:24:09.622 | ID:1 | Looking Away          | 81% | Phone:False
+15:24:10.124 | ID:1 | Looking Away          | 77% | Phone:False
+15:24:10.667 | ID:1 | Looking Away          | 79% | Phone:False
+15:24:11.198 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:11.700 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:12.232 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:12.734 | ID:1 | Looking Away          | 78% | Phone:False
+15:24:13.264 | ID:1 | Looking Away          | 72% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 0 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 60 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 60 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 0.00% | ไม่ตั้งใจเรียน 100.00%
+==================================================

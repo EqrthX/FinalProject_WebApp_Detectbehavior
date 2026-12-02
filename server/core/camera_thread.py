@@ -12,7 +12,7 @@ from ultralytics import YOLO
 
 from utils.model_loader import get_model_path
 from config.bn_supabase import supabase_client
-from utils.json_buffer import save_buffer
+from utils.json_buffer import save_buffer, update_recorded_seconds
 
 # คอนฟิกการแปลงคลาสและสี
 CLASS_MAPPING = {
@@ -35,10 +35,17 @@ FOUND_DET_CONF_THRESHOLD = 0.50
 MAX_RETRIES = 10
 RETRY_DELAY = 0.5
 MAIN_MAX_LOST_FRAMES = 5
+JPEG_QUALITY = 70          # stream quality (0-100); lower = less network traffic
+SUMMARY_QUEUE_SIZE = 10    # messages kept per summary viewer before dropping the oldest
 
 # เก็บข้อมูลสถานะกล้องที่แชร์ระหว่าง REST APIs และ WebSockets
 camera_threads: dict[str, "CameraThread"] = {}
 available_cameras: list[dict] = []
+# Backends to try, in order. DSHOW first (fast, works with almost every USB
+# webcam), then MSMF for cameras only Media Foundation can see, then ANY.
+CAMERA_BACKENDS = [cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY]
+# device index -> backend that opened it during the last scan
+camera_backends: dict[int, int] = {}
 last_scan_time: float = 0
 scan_lock = asyncio.Lock()
 model_path = get_model_path()
@@ -66,10 +73,18 @@ class CameraThread(threading.Thread):
         self.lock = threading.Lock()
 
         self.jpeg_buffer: bytes | None = None
+        # Goes up by 1 every time jpeg_buffer gets a new frame. The WebSocket
+        # compares it with the last number it sent, so it never re-sends a frame.
+        self.frame_seq: int = 0
         self.latest_summary: dict = {}
 
         self.loop: asyncio.AbstractEventLoop | None = None
-        self.summary_ready_event: asyncio.Event | None = None
+        # One queue per connected summary WebSocket. A single shared asyncio.Event
+        # let the first viewer clear() it before the second one woke up.
+        # Only touched on the event-loop thread (subscribe/unsubscribe/_fanout).
+        self.subscribers: set[asyncio.Queue] = set()
+        # Boxes from the last YOLO run, redrawn on the frames YOLO skips.
+        self.last_detections: list[tuple] = []
 
         self.class_durations = defaultdict(float)
 
@@ -95,17 +110,66 @@ class CameraThread(threading.Thread):
         self.last_target_center = None
         self.last_class_update_time = time.time()
         self.session_id = int(time.time())
-        self.start_time = None
+        self.start_time = None  # wall-clock time detection first started (kept for reference)
+        # Detection clock: counts ONLY time spent detecting, so a pause does not
+        # add time. This one number is shown on the Record page AND saved with
+        # the session, so the Record timer and the Results page always agree.
+        self._detect_seconds = 0.0      # finished stretches of detecting
+        self._detect_resumed_at = None  # time.monotonic() when the current stretch began
         self.frame_idx = 0
         self.skip_frames = 3
-        
+
+    # ---------- detection clock ----------
+
+    def start_detecting(self) -> None:
+        """Start or resume detection; the clock runs from now."""
+        with self.lock:
+            if self._detect_resumed_at is None:
+                self._detect_resumed_at = time.monotonic()
+            if self.start_time is None:
+                self.start_time = time.time()
+            self.detecting = True
+
+    def pause_detecting(self) -> None:
+        """Pause detection; the time so far is kept, the clock stops."""
+        with self.lock:
+            self.detecting = False
+            if self._detect_resumed_at is not None:
+                self._detect_seconds += time.monotonic() - self._detect_resumed_at
+                self._detect_resumed_at = None
+
+    def recorded_seconds(self) -> float:
+        """Seconds spent detecting in this session (pauses not counted)."""
+        with self.lock:
+            running = 0.0
+            if self._detect_resumed_at is not None:
+                running = time.monotonic() - self._detect_resumed_at
+            return self._detect_seconds + running
+
+    def save_final_duration(self) -> None:
+        """Write the final detection time into this session's buffer file.
+
+        The file gets a new record only once a minute, so without this the last
+        seconds before "end" would be missing from the saved duration.
+        """
+        if self.teacher_id and self.subject_id:
+            try:
+                update_recorded_seconds(
+                    camera_id=self.camera_id, teacher_id=self.teacher_id,
+                    subject_id=self.subject_id, group=self.group,
+                    session_id=self.session_id, seconds=self.recorded_seconds(),
+                )
+            except Exception as e:
+                print(f"❌ save_final_duration error cam {self.camera_id}: {e}")
+
     # รีเซ็ตค่า State ต่างๆ ของกล้องให้กลับเป็นค่าเริ่มต้น
     def reset_state(self):
         with self.lock:
             self.jpeg_buffer = None
             self.last_annotated = None
             self.latest_summary = {}
-        
+        self.last_detections = []
+
         self.main_track_id = None
         self.main_lost_frames = 0
         self.last_target_conf = None
@@ -121,7 +185,11 @@ class CameraThread(threading.Thread):
         }
 
     def open_camera(self) -> bool:
-        backends = [cv2.CAP_DSHOW, cv2.CAP_MSMF, cv2.CAP_ANY]
+        # Try the backend that worked during the scan first, then the rest.
+        preferred = camera_backends.get(self.source_index)
+        backends = ([preferred] if preferred is not None else []) + [
+            b for b in CAMERA_BACKENDS if b != preferred
+        ]
         max_retries = MAX_RETRIES  # เพิ่มจำนวนครั้งที่จะลองเปิดใหม่
         retry_delay = RETRY_DELAY # รอ 0.5 วินาทีก่อนลองใหม่
 
@@ -199,33 +267,23 @@ class CameraThread(threading.Thread):
                             )
 
                             result = results[0]
-                            annotated = frame.copy()
-                            if result.boxes:
-                                for box in result.boxes:
-                                    x1, y1, x2, y2 = map(int, box.xyxy[0])
-                                    cls_idx = int(box.cls)
-                                    raw_label = self.model.names[cls_idx]
-                                    conf = float(box.conf)
+                            detections = []
+                            for box in result.boxes or []:
+                                x1, y1, x2, y2 = map(int, box.xyxy[0])
+                                raw_label = self.model.names[int(box.cls)]
+                                # ดึงค่า Config (สีและชื่อใหม่); unknown label -> "Other" instead of crashing
+                                mapping = CLASS_MAPPING.get(raw_label, CLASS_MAPPING["Other"])
+                                text_show = f"{mapping['label']} {float(box.conf):.2f}"
+                                detections.append((x1, y1, x2, y2, mapping["color"], text_show))
+                            self.last_detections = detections
 
-                                    # ดึงค่า Config (สีและชื่อใหม่)
-                                    mapping = CLASS_MAPPING.get(raw_label)
-                                    label_text = mapping["label"] # ได้คำว่า "Looking Down"
-                                    color = mapping["color"]
-
-                                    # 1. วาดกล่อง
-                                    cv2.rectangle(annotated, (x1, y1), (x2, y2), color, 2)
-
-                                    # 2. วาดป้ายชื่อ (พื้นหลัง + ตัวหนังสือ)
-                                    text_show = f"{label_text} {conf:.2f}"
-                                    (w, h), _ = cv2.getTextSize(text_show, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
-                                    cv2.rectangle(annotated, (x1, y1 - 25), (x1 + w, y1), color, -1)
-                                    cv2.putText(annotated, text_show, (x1, y1 - 8),
-                                                cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
-                                    
+                            annotated = self.draw_detections(frame, detections)
                             self.last_annotated = annotated
                             self.process_behavior_track(result, now=time.time())
-                        else:
-                            ...
+                        elif self.last_detections:
+                            # YOLO skipped this frame: draw the last boxes on the new
+                            # frame, otherwise 2 of every 3 frames stream with no boxes (flicker).
+                            annotated = self.draw_detections(frame, self.last_detections)
                     except Exception as e:
                         print(f"❌ YOLO track error camera {self.camera_id}: {e}")
                         self.last_annotated = frame
@@ -237,11 +295,14 @@ class CameraThread(threading.Thread):
                     else:
                         annotated = frame
 
-                ok, buf = cv2.imencode(".jpg", annotated)
+                # Quality 70 instead of the default 95: roughly half the bytes per
+                # frame, and the difference is hard to see at 640x480.
+                ok, buf = cv2.imencode(".jpg", annotated, [cv2.IMWRITE_JPEG_QUALITY, JPEG_QUALITY])
 
                 if ok:
                     with self.lock:
                         self.jpeg_buffer = buf.tobytes()
+                        self.frame_seq += 1
                 else:
                     print(f"JPG encode เกิดข้อผิดพลาดของกล้อง {self.camera_id}")
                     continue
@@ -261,9 +322,59 @@ class CameraThread(threading.Thread):
         self.stop_flag.set()
 
         try:
-            self.join(timeout=1.0)
+            # 5 s gives a slow YOLO frame time to finish. Callers run this in a
+            # worker thread (asyncio.to_thread), so the wait doesn't freeze the server.
+            self.join(timeout=5.0)
         except RuntimeError:
             pass
+
+    @staticmethod
+    def draw_detections(frame, detections):
+        """Return a copy of frame with boxes and labels drawn on it."""
+        annotated = frame.copy()
+        for x1, y1, x2, y2, color, text_show in detections:
+            # 1. วาดกล่อง
+            cv2.rectangle(annotated, (x1, y1), (x2, y2), color, 2)
+            # 2. วาดป้ายชื่อ (พื้นหลัง + ตัวหนังสือ)
+            (w, h), _ = cv2.getTextSize(text_show, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
+            cv2.rectangle(annotated, (x1, y1 - 25), (x1 + w, y1), color, -1)
+            cv2.putText(annotated, text_show, (x1, y1 - 8),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
+        return annotated
+
+    # ---------- summary fan-out (one queue per viewer) ----------
+
+    def subscribe(self) -> asyncio.Queue:
+        """Call on the event loop. Each summary WebSocket gets its own queue."""
+        queue = asyncio.Queue(maxsize=SUMMARY_QUEUE_SIZE)
+        self.subscribers.add(queue)
+        return queue
+
+    def unsubscribe(self, queue: asyncio.Queue) -> None:
+        self.subscribers.discard(queue)
+
+    def publish_summary(self, payload: dict) -> None:
+        """Safe to call from the camera thread: hands the payload to the event loop."""
+        with self.lock:
+            self.latest_summary = payload
+        loop = self.loop
+        if loop is None or loop.is_closed():
+            return
+        try:
+            loop.call_soon_threadsafe(self._fanout, payload)
+        except RuntimeError:
+            pass  # loop closed between the check and the call (server shutting down)
+
+    def _fanout(self, payload: dict) -> None:
+        # Runs on the event-loop thread, so reading self.subscribers is safe.
+        for queue in list(self.subscribers):
+            if queue.full():
+                # Slow viewer: drop its oldest message instead of growing memory forever.
+                try:
+                    queue.get_nowait()
+                except asyncio.QueueEmpty:
+                    pass
+            queue.put_nowait(payload)
 
     # อัปเดตสถานะ Class ปัจจุบัน โดยมี Logic ป้องกันการเปลี่ยนสถานะไปมาไวเกินไป (Debounce)
     def update_class_state(self, label: str):
@@ -407,10 +518,8 @@ class CameraThread(threading.Thread):
         if len(self.interval_results) > self.max_intervals:
             self.interval_results.pop(0)
 
-        current_duration = 0
-        if self.start_time is not None:
-            current_duration = int(time.time() - self.start_time)
-        
+        current_duration = int(self.recorded_seconds())
+
         realtime_payload = {
             "type": "realtime",
             "CameraId": int(self.camera_id) + 1,
@@ -433,11 +542,7 @@ class CameraThread(threading.Thread):
             self.class_timer["miss"] = 0
             self.class_timer["duration"] = 0.0
         else:
-            with self.lock:
-                self.latest_summary = realtime_payload
-            
-            if self.loop and self.summary_ready_event:
-                self.loop.call_soon_threadsafe(self.summary_ready_event.set)
+            self.publish_summary(realtime_payload)
 
     # สร้างข้อมูลสรุปผล (Summary) เพื่อส่งผ่าน WebSocket และบันทึกลง Buffer
     def save_summary(self):
@@ -463,19 +568,15 @@ class CameraThread(threading.Thread):
             if self.jpeg_buffer:
                 img_base64 = base64.b64encode(self.jpeg_buffer).decode("utf-8")
 
-            payload = {
-                "type": "summary",
-                "CameraId": int(self.camera_id) + 1,
-                "Time": datetime.now().strftime("%H:%M:%S"),
-                "CurrentClass": lass_class,
-                "class_duration": class_duration_json,
-                "image": img_base64,
-            }
-
-            self.latest_summary = payload
-
-        if self.loop and self.summary_ready_event:
-            self.loop.call_soon_threadsafe(self.summary_ready_event.set)
+        payload = {
+            "type": "summary",
+            "CameraId": int(self.camera_id) + 1,
+            "Time": datetime.now().strftime("%H:%M:%S"),
+            "CurrentClass": lass_class,
+            "class_duration": class_duration_json,
+            "image": img_base64,
+        }
+        self.publish_summary(payload)
 
         if self.teacher_id and self.subject_id:
             try:
@@ -488,7 +589,8 @@ class CameraThread(threading.Thread):
                     subject_id=self.subject_id,
                     group=self.group,
                     class_duration=class_duration_json,
-                    session_id=self.session_id
+                    session_id=self.session_id,
+                    recorded_seconds=self.recorded_seconds(),
                 )
             except Exception as e:
                 print(f"❌ save_buffer error cam {self.camera_id}: {e}")

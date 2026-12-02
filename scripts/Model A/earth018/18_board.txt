@@ -1,0 +1,69 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:28:44.501 | ID:1 | Looking at the board  | 85% | Phone:False
+15:28:45.032 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:45.534 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:46.056 | ID:1 | Looking at the board  | 80% | Phone:False
+15:28:46.567 | ID:1 | Looking at the board  | 63% | Phone:False
+15:28:47.068 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:47.598 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:48.135 | ID:1 | Looking at the board  | 84% | Phone:False
+15:28:48.665 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:49.192 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:49.704 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:50.232 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:50.735 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:51.236 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:51.738 | ID:1 | Looking at the board  | 83% | Phone:False
+15:28:52.239 | ID:1 | Looking at the board  | 72% | Phone:False
+15:28:52.760 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:53.260 | ID:1 | Looking at the board  | 84% | Phone:False
+15:28:53.776 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:54.306 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:54.836 | ID:1 | Looking at the board  | 80% | Phone:False
+15:28:55.337 | ID:1 | Looking at the board  | 84% | Phone:False
+15:28:55.866 | ID:1 | Looking at the board  | 82% | Phone:False
+15:28:56.396 | ID:1 | Looking at the board  | 64% | Phone:False
+15:28:56.909 | ID:1 | Looking at the board  | 65% | Phone:False
+15:28:57.433 | ID:1 | Looking at the board  | 66% | Phone:False
+15:28:57.960 | ID:1 | Looking at the board  | 62% | Phone:False
+15:28:58.476 | ID:1 | Looking at the board  | 62% | Phone:False
+15:28:58.976 | ID:1 | Looking at the board  | 84% | Phone:False
+15:28:59.496 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:00.041 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:00.542 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:01.043 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:01.561 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:02.077 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:02.608 | ID:1 | Looking at the board  | 85% | Phone:False
+15:29:03.129 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:04.168 | ID:1 | Looking at the board  | 83% | Phone:False
+15:29:04.670 | ID:1 | Looking at the board  | 81% | Phone:False
+15:29:05.171 | ID:1 | Looking at the board  | 83% | Phone:False
+15:29:05.702 | ID:1 | Looking at the board  | 79% | Phone:False
+15:29:06.231 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:08.338 | ID:1 | Looking at the board  | 79% | Phone:False
+15:29:08.840 | ID:1 | Looking at the board  | 85% | Phone:False
+15:29:09.370 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:09.901 | ID:1 | Looking at the board  | 85% | Phone:False
+15:29:10.405 | ID:1 | Looking at the board  | 85% | Phone:False
+15:29:10.936 | ID:1 | Looking at the board  | 84% | Phone:False
+15:29:14.073 | ID:2 | Looking at the board  | 84% | Phone:False
+15:29:14.575 | ID:2 | Looking at the board  | 61% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 50 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 50 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

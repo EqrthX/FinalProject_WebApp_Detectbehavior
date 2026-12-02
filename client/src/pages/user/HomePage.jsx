@@ -99,7 +99,7 @@ const HomePage = () => {
         if (!behaviors) {
              behaviors = record.class_json_summary;
         }
-        if (typeof behaviors === "string") { try { behaviors = JSON.parse(behaviors); } catch (e) {} }
+        if (typeof behaviors === "string") { try { behaviors = JSON.parse(behaviors); } catch { /* not JSON: keep the value as it is */ } }
         behaviors = behaviors || {};
 
         // --- 🟢 ส่วนที่แก้ไข: วนลูปเช็คทุก Key เพื่อกวาดขยะลงถัง "อื่นๆ" ---

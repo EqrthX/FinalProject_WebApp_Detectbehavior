@@ -1,0 +1,55 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:38:20.209 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:20.719 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:21.252 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:21.770 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:22.303 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:22.839 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:23.359 | ID:1 | Look Left  <<<<< | 98% | Phone:False
+13:38:23.879 | ID:1 | Front         | 92% | Phone:False
+13:38:24.429 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:24.978 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:25.548 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:26.129 | ID:1 | Look Right >>>>> | 97% | Phone:False
+13:38:26.659 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:27.161 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:27.696 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:28.198 | ID:1 | Look Right >>>>> | 97% | Phone:False
+13:38:28.720 | ID:1 | Look Right >>>>> | 97% | Phone:False
+13:38:29.253 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:29.806 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:30.337 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:30.907 | ID:1 | Look Right >>>>> | 97% | Phone:False
+13:38:31.408 | ID:1 | Look Right >>>>> | 97% | Phone:False
+13:38:31.927 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:32.428 | ID:1 | << Look Left  | 83% | Phone:False
+13:38:32.967 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:33.500 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:34.033 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:34.586 | ID:1 | Look Left  <<<<< | 98% | Phone:False
+13:38:35.136 | ID:1 | >> Look Right  | 85% | Phone:False
+13:38:35.656 | ID:1 | Front         | 90% | Phone:False
+13:38:36.189 | ID:1 | Front         | 93% | Phone:False
+13:38:36.691 | ID:1 | Front         | 92% | Phone:False
+13:38:37.243 | ID:1 | Front         | 79% | Phone:False
+13:38:37.780 | ID:1 | Front         | 76% | Phone:False
+13:38:38.299 | ID:1 | Look Left  <<<<< | 97% | Phone:False
+13:38:38.807 | ID:1 | Look Left  <<<<< | 97% | Phone:False
+13:38:39.354 | ID:1 | Front         | 80% | Phone:False
+13:38:39.871 | ID:1 | Look Left  <<<<< | 97% | Phone:False
+13:38:40.410 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:40.917 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:41.438 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:41.957 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:42.496 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:43.017 | ID:1 | Unknown       | 0% | Phone:False
+13:38:43.549 | ID:1 | Unknown       | 0% | Phone:False
+13:38:44.104 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:44.607 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:45.142 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:45.661 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:46.216 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:46.738 | ID:1 | Look Right >>>>> | 98% | Phone:False
+13:38:47.273 | ID:1 | Look Left  <<<<< | 99% | Phone:False
+13:38:47.777 | ID:1 | Front         | 86% | Phone:False

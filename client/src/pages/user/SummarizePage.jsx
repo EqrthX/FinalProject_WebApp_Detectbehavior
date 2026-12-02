@@ -167,6 +167,22 @@ const SummarizePage = () => {
             return;
         }
 
+        // Detection time measured by the server for each session + camera
+        // (the same clock as the Record page timer).
+        const { data: summaryRows } = await supabase
+          .from("camera_daily_summary")
+          .select("*")
+          .eq("teacher_id", teacher_id)
+          .eq("subject_id", targetSubject)
+          .eq("group", targetGroup)
+          .eq("summary_date", targetDate);
+        const recordedSecondsByCamera = {};
+        (summaryRows || []).forEach((row) => {
+          if (row.recorded_seconds !== null && row.recorded_seconds !== undefined) {
+            recordedSecondsByCamera[`${row.session_id}|${row.camera_id}`] = Number(row.recorded_seconds);
+          }
+        });
+
         const sessionsMap = {};
         logs.forEach(log => {
             const sid = log.session_id || 'unknown_session';
@@ -244,7 +260,10 @@ const SummarizePage = () => {
                     const minTime = Math.min(...logTimes);
                     const maxTime = Math.max(...logTimes);
                     
-                    const durationSec = (maxTime - minTime) / 1000;
+                    // Exact server time if saved; otherwise the old estimate
+                    // (first to last log, about 1 minute short).
+                    const serverSec = recordedSecondsByCamera[`${group.logs[0].session_id}|${camId}`];
+                    const durationSec = serverSec ?? (maxTime - minTime) / 1000;
                     recordedDurationStr = formatDuration(durationSec);
 
                     startTimeStr = new Date(minTime).toLocaleTimeString("th-TH", { hour: '2-digit', minute: '2-digit' });

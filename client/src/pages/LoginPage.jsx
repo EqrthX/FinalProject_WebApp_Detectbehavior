@@ -2,6 +2,7 @@ import { useState } from "react";
 import BG from "../assets/backgroud.png";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "../util/axios.js";
+import { supabase } from "../config/supabase.js";
 import toast from "react-hot-toast";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 
@@ -47,6 +48,17 @@ const LoginPage = () => {
 
       if (!data.access_token) {
         throw new Error("ไม่ได้รับ token สำหรับเข้าสู่ระบบ");
+      }
+
+      // Give the session to the Supabase client so database queries run as
+      // this logged-in user (role "authenticated"), not as an anonymous visitor.
+      // Without this, Row Level Security cannot tell who is asking.
+      const { error: sessionError } = await supabase.auth.setSession({
+        access_token: data.access_token,
+        refresh_token: data.refresh_token,
+      });
+      if (sessionError) {
+        throw new Error("ไม่สามารถสร้าง session ได้ กรุณาเข้าสู่ระบบใหม่");
       }
 
       localStorage.setItem("token", data.access_token);

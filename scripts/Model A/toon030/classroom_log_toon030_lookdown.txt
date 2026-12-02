@@ -1,0 +1,69 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:21:29.562 | ID:1 | Using Phone           | 61% | Phone:False
+15:21:30.071 | ID:1 | Using Phone           | 64% | Phone:False
+15:21:31.121 | ID:1 | Using Phone           | 73% | Phone:False
+15:21:31.642 | ID:1 | Using Phone           | 72% | Phone:False
+15:21:32.155 | ID:1 | Using Phone           | 66% | Phone:False
+15:21:32.684 | ID:1 | Using Phone           | 64% | Phone:False
+15:21:33.214 | ID:1 | Using Phone           | 57% | Phone:False
+15:21:34.249 | ID:1 | Looking down to write | 56% | Phone:False
+15:21:35.792 | ID:1 | Looking down to write | 54% | Phone:False
+15:21:36.314 | ID:1 | Looking down to write | 53% | Phone:False
+15:21:36.860 | ID:1 | Looking down to write | 54% | Phone:False
+15:21:37.386 | ID:1 | Looking down to write | 51% | Phone:False
+15:21:38.410 | ID:1 | Looking down to write | 50% | Phone:False
+15:21:42.586 | ID:4 | Looking down to write | 62% | Phone:False
+15:21:43.626 | ID:4 | Looking down to write | 60% | Phone:False
+15:21:44.127 | ID:4 | Looking down to write | 62% | Phone:False
+15:21:44.657 | ID:4 | Looking down to write | 56% | Phone:False
+15:21:45.186 | ID:4 | Looking down to write | 60% | Phone:False
+15:21:45.722 | ID:4 | Looking down to write | 56% | Phone:False
+15:21:46.227 | ID:4 | Looking down to write | 58% | Phone:False
+15:21:46.746 | ID:4 | Looking down to write | 58% | Phone:False
+15:21:47.258 | ID:4 | Looking down to write | 64% | Phone:False
+15:21:47.772 | ID:4 | Looking down to write | 60% | Phone:False
+15:21:48.292 | ID:4 | Looking down to write | 60% | Phone:False
+15:21:48.794 | ID:4 | Looking down to write | 61% | Phone:False
+15:21:49.295 | ID:4 | Looking down to write | 64% | Phone:False
+15:21:49.826 | ID:4 | Looking down to write | 67% | Phone:False
+15:21:50.363 | ID:4 | Looking down to write | 65% | Phone:False
+15:21:50.892 | ID:4 | Looking down to write | 69% | Phone:False
+15:21:51.395 | ID:4 | Looking down to write | 62% | Phone:False
+15:21:51.926 | ID:4 | Looking down to write | 67% | Phone:False
+15:21:52.428 | ID:4 | Looking down to write | 66% | Phone:False
+15:21:52.959 | ID:4 | Looking down to write | 68% | Phone:False
+15:21:53.491 | ID:4 | Looking down to write | 62% | Phone:False
+15:21:54.018 | ID:4 | Looking down to write | 63% | Phone:False
+15:21:54.522 | ID:4 | Looking down to write | 67% | Phone:False
+15:21:55.049 | ID:4 | Looking down to write | 59% | Phone:False
+15:21:55.563 | ID:4 | Looking down to write | 57% | Phone:False
+15:21:56.093 | ID:4 | Looking down to write | 57% | Phone:False
+15:21:56.593 | ID:4 | Looking down to write | 63% | Phone:False
+15:21:57.130 | ID:4 | Looking down to write | 66% | Phone:False
+15:21:57.656 | ID:4 | Looking down to write | 62% | Phone:False
+15:21:58.187 | ID:4 | Looking down to write | 56% | Phone:False
+15:21:58.701 | ID:4 | Looking down to write | 64% | Phone:False
+15:21:59.202 | ID:4 | Looking down to write | 71% | Phone:False
+15:21:59.722 | ID:4 | Looking down to write | 67% | Phone:False
+15:22:00.250 | ID:4 | Looking down to write | 65% | Phone:False
+15:22:00.763 | ID:4 | Looking down to write | 51% | Phone:False
+15:22:01.263 | ID:4 | Looking down to write | 58% | Phone:False
+15:22:01.793 | ID:4 | Looking down to write | 58% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 43 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 43 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 7 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 7 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 86.00% | ไม่ตั้งใจเรียน 14.00%
+==================================================

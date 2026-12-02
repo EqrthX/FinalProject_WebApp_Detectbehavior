@@ -6,7 +6,7 @@ import { supabase } from "../config/supabase.js";
 
 const format = "HH:mm";
 
-const disabledRangeTime = (_, type) => {
+const disabledRangeTime = () => {
   const disabledHours = () => {
     let hours = [];
     for (let i = 0; i < 8; i++) hours.push(i);

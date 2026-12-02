@@ -1,0 +1,63 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+14:37:26.418 | Using Phone          | 98%
+14:37:26.994 | Using Phone          | 77%
+14:37:27.534 | Using Phone          | 86%
+14:37:28.075 | Looking Away         | 63%
+14:37:28.622 | Using Phone          | 98%
+14:37:29.171 | Using Phone          | 98%
+14:37:29.707 | Using Phone          | 97%
+14:37:30.254 | Looking Away         | 79%
+14:37:30.801 | Looking Away         | 55%
+14:37:31.342 | Looking Away         | 73%
+14:37:31.886 | Looking Away         | 71%
+14:37:32.430 | Looking Away         | 74%
+14:37:32.975 | Looking Away         | 74%
+14:37:33.513 | Looking Away         | 49%
+14:37:34.062 | Using Phone          | 81%
+14:37:34.607 | Using Phone          | 63%
+14:37:35.146 | Using Phone          | 54%
+14:37:35.692 | Looking Away         | 57%
+14:37:36.230 | Looking Away         | 50%
+14:37:36.775 | Looking Away         | 62%
+14:37:37.319 | Looking Away         | 74%
+14:37:37.861 | Using Phone          | 73%
+14:37:38.406 | Using Phone          | 74%
+14:37:38.951 | Using Phone          | 49%
+14:37:39.496 | Using Phone          | 98%
+14:37:40.039 | Using Phone          | 100%
+14:37:40.593 | Using Phone          | 99%
+14:37:41.135 | Using Phone          | 100%
+14:37:41.678 | Using Phone          | 100%
+14:37:42.223 | Using Phone          | 96%
+14:37:42.776 | Looking Away         | 51%
+14:37:43.319 | Using Phone          | 95%
+14:37:43.859 | Using Phone          | 93%
+14:37:44.420 | Using Phone          | 99%
+14:37:44.974 | Looking Away         | 99%
+14:37:45.516 | Looking at the board | 56%
+14:37:46.060 | Looking at the board | 81%
+14:37:46.605 | Looking at the board | 98%
+14:37:47.161 | Looking at the board | 97%
+14:37:47.713 | Looking at the board | 79%
+14:37:48.258 | Using Phone          | 74%
+14:37:48.798 | Using Phone          | 100%
+14:37:49.345 | Using Phone          | 99%
+14:37:49.890 | Using Phone          | 100%
+14:37:50.438 | Using Phone          | 100%
+14:37:50.977 | Using Phone          | 98%
+14:37:51.522 | Using Phone          | 100%
+14:37:52.070 | Using Phone          | 100%
+14:37:52.615 | Looking Away         | 100%
+14:37:53.194 | Using Phone          | 99%
+14:37:53.885 | Looking at the board | 97%
+14:37:54.579 | Using Phone          | 64%
+14:37:55.230 | Using Phone          | 99%
+14:37:55.887 | Using Phone          | 91%
+14:37:56.518 | Looking at the board | 74%
+14:37:57.141 | Using Phone          | 100%
+14:37:57.783 | Using Phone          | 79%
+14:37:58.456 | Using Phone          | 95%
+14:37:59.149 | Using Phone          | 68%
+14:37:59.821 | Looking at the board | 86%
+14:38:00.514 | Looking at the board | 81%

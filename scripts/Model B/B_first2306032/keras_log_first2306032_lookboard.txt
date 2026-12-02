@@ -1,0 +1,63 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+15:42:55.704 | Looking at the board | 90%
+15:42:56.236 | Looking Away         | 100%
+15:42:56.894 | Looking Away         | 100%
+15:42:57.436 | Looking Away         | 100%
+15:42:57.964 | Looking Away         | 100%
+15:42:58.644 | Looking Away         | 96%
+15:42:59.155 | Looking at the board | 84%
+15:42:59.821 | Looking at the board | 100%
+15:43:00.323 | Looking at the board | 100%
+15:43:00.873 | Looking at the board | 100%
+15:43:01.404 | Looking at the board | 100%
+15:43:01.927 | Looking at the board | 100%
+15:43:02.437 | Looking at the board | 100%
+15:43:03.048 | Looking Away         | 98%
+15:43:03.666 | Looking at the board | 99%
+15:43:04.249 | Looking at the board | 86%
+15:43:04.766 | Looking at the board | 90%
+15:43:05.306 | Looking at the board | 97%
+15:43:05.858 | Looking at the board | 100%
+15:43:06.544 | Looking at the board | 99%
+15:43:07.086 | Looking at the board | 100%
+15:43:07.597 | Looking Away         | 79%
+15:43:08.144 | Looking at the board | 100%
+15:43:08.645 | Looking at the board | 94%
+15:43:09.187 | Looking at the board | 100%
+15:43:09.729 | Looking Away         | 57%
+15:43:10.253 | Looking at the board | 90%
+15:43:10.762 | Looking at the board | 58%
+15:43:11.430 | Looking at the board | 95%
+15:43:11.953 | Looking at the board | 78%
+15:43:12.461 | Looking Away         | 100%
+15:43:13.012 | Looking Away         | 100%
+15:43:13.529 | Looking Away         | 89%
+15:43:14.036 | Looking Away         | 92%
+15:43:14.672 | Looking at the board | 99%
+15:43:15.261 | Looking at the board | 100%
+15:43:15.814 | Looking at the board | 64%
+15:43:16.488 | Looking at the board | 64%
+15:43:17.194 | Looking Away         | 99%
+15:43:17.694 | Looking Away         | 97%
+15:43:18.316 | Looking Away         | 85%
+15:43:18.855 | Looking Away         | 67%
+15:43:19.528 | Looking Away         | 91%
+15:43:20.068 | Looking Away         | 96%
+15:43:20.626 | Looking Away         | 86%
+15:43:21.181 | Looking Away         | 97%
+15:43:21.737 | Looking at the board | 87%
+15:43:22.278 | Looking at the board | 99%
+15:43:22.824 | Looking at the board | 100%
+15:43:23.372 | Looking at the board | 99%
+15:43:23.929 | Looking at the board | 100%
+15:43:24.485 | Looking at the board | 100%
+15:43:24.994 | Looking at the board | 100%
+15:43:25.565 | Looking at the board | 100%
+15:43:26.136 | Looking at the board | 100%
+15:43:26.656 | Looking at the board | 100%
+15:43:27.294 | Looking at the board | 100%
+15:43:27.865 | Looking at the board | 100%
+15:43:28.394 | Looking at the board | 99%
+15:43:28.965 | Looking at the board | 99%
+15:43:29.523 | Looking at the board | 100%

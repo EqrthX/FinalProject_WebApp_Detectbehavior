@@ -1,0 +1,11 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+17:43:31.333 | ID:1 | Looking down to write | 61% | Phone:False
+17:43:43.750 | ID:3 | Looking down to write | 59% | Phone:False
+17:43:44.294 | ID:3 | Looking down to write | 53% | Phone:False
+17:43:45.382 | ID:3 | Looking down to write | 70% | Phone:False
+17:43:45.927 | ID:3 | Looking down to write | 51% | Phone:False
+17:43:52.950 | ID:4 | Using Phone   | 70% | Phone:False
+17:43:56.214 | ID:5 | Using Phone   | 63% | Phone:False
+17:43:56.758 | ID:5 | Using Phone   | 65% | Phone:False
+17:43:57.302 | ID:5 | Using Phone   | 69% | Phone:False

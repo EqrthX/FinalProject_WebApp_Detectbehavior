@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+17:48:56.192 | Looking down to write | 53%
+17:48:56.706 | Looking down to write | 66%
+17:48:57.252 | Using Phone          | 54%
+17:48:57.792 | Using Phone          | 51%
+17:48:58.331 | Using Phone          | 76%
+17:48:58.874 | Using Phone          | 84%
+17:48:59.434 | Using Phone          | 83%
+17:48:59.976 | Using Phone          | 78%
+17:49:00.515 | Looking down to write | 68%
+17:49:01.080 | Using Phone          | 81%
+17:49:01.636 | Looking down to write | 59%
+17:49:02.184 | Using Phone          | 75%
+17:49:02.731 | Using Phone          | 86%
+17:49:03.276 | Using Phone          | 77%
+17:49:03.824 | Using Phone          | 86%
+17:49:04.397 | Using Phone          | 51%
+17:49:04.944 | Using Phone          | 94%
+17:49:05.508 | Using Phone          | 89%
+17:49:06.048 | Using Phone          | 57%
+17:49:06.596 | Using Phone          | 67%
+17:49:07.141 | Using Phone          | 57%
+17:49:07.679 | Looking down to write | 62%
+17:49:08.221 | Looking down to write | 54%
+17:49:08.766 | Looking down to write | 91%
+17:49:09.305 | Using Phone          | 65%
+17:49:09.855 | Looking down to write | 68%
+17:49:10.398 | Using Phone          | 75%
+17:49:10.941 | Using Phone          | 93%
+17:49:11.494 | Using Phone          | 97%
+17:49:12.032 | Using Phone          | 97%
+17:49:12.589 | Using Phone          | 89%
+17:49:13.139 | Using Phone          | 84%
+17:49:13.684 | Looking down to write | 58%
+17:49:14.228 | Using Phone          | 87%
+17:49:14.774 | Using Phone          | 95%
+17:49:15.321 | Using Phone          | 91%
+17:49:15.863 | Using Phone          | 80%
+17:49:16.403 | Using Phone          | 73%
+17:49:16.943 | Looking down to write | 51%
+17:49:17.488 | Using Phone          | 82%
+17:49:18.036 | Using Phone          | 73%
+17:49:18.573 | Using Phone          | 78%
+17:49:19.123 | Using Phone          | 83%
+17:49:19.667 | Using Phone          | 86%
+17:49:20.210 | Using Phone          | 83%
+17:49:20.763 | Using Phone          | 63%
+17:49:21.307 | Using Phone          | 91%
+17:49:21.864 | Using Phone          | 93%
+17:49:22.406 | Using Phone          | 99%
+17:49:22.984 | Using Phone          | 100%
+17:49:23.531 | Using Phone          | 98%
+17:49:24.085 | Using Phone          | 99%
+17:49:24.623 | Using Phone          | 95%
+17:49:25.166 | Using Phone          | 97%
+17:49:25.724 | Using Phone          | 97%
+17:49:26.263 | Using Phone          | 94%
+17:49:26.812 | Using Phone          | 84%
+17:49:27.356 | Using Phone          | 81%
+17:49:27.895 | Using Phone          | 92%
+17:49:28.454 | Using Phone          | 92%
+17:49:29.011 | Using Phone          | 96%
+17:49:29.559 | Using Phone          | 91%
+17:49:30.106 | Using Phone          | 100%

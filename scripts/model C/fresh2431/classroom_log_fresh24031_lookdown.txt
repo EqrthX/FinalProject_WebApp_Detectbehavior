@@ -1,0 +1,70 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:47:38.866 | ID:1 | Look Left  <<<<< | 74% | Phone:False
+15:47:39.420 | ID:1 | Look Left  <<<<< | 80% | Phone:False
+15:47:39.931 | ID:1 | SLEEPING      | 45% | Phone:False
+15:47:40.490 | ID:1 | Look Left  <<<<< | 65% | Phone:False
+15:47:41.048 | ID:1 | SLEEPING      | 46% | Phone:False
+15:47:41.604 | ID:1 | SLEEPING      | 49% | Phone:False
+15:47:42.160 | ID:1 | Look Left  <<<<< | 75% | Phone:False
+15:47:42.719 | ID:1 | SLEEPING      | 52% | Phone:False
+15:47:43.221 | ID:1 | Look Left  <<<<< | 66% | Phone:False
+15:47:43.723 | ID:1 | Front         | 59% | Phone:False
+15:47:44.282 | ID:1 | Look Left  <<<<< | 71% | Phone:False
+15:47:44.783 | ID:1 | Look Left  <<<<< | 74% | Phone:False
+15:47:45.289 | ID:1 | Look Left  <<<<< | 73% | Phone:False
+15:47:45.805 | ID:1 | Look Left  <<<<< | 79% | Phone:False
+15:47:46.319 | ID:1 | SLEEPING      | 48% | Phone:False
+15:47:46.845 | ID:1 | Look Left  <<<<< | 73% | Phone:False
+15:47:47.345 | ID:1 | Look Left  <<<<< | 78% | Phone:False
+15:47:47.904 | ID:1 | Look Left  <<<<< | 76% | Phone:False
+15:47:48.460 | ID:1 | Look Left  <<<<< | 78% | Phone:False
+15:47:49.023 | ID:1 | SLEEPING      | 46% | Phone:False
+15:47:49.540 | ID:1 | Look Left  <<<<< | 81% | Phone:False
+15:47:50.058 | ID:1 | Look Left  <<<<< | 78% | Phone:False
+15:47:50.581 | ID:1 | Look Left  <<<<< | 78% | Phone:False
+15:47:51.142 | ID:1 | Look Left  <<<<< | 80% | Phone:False
+15:47:51.706 | ID:1 | Look Left  <<<<< | 82% | Phone:False
+15:47:52.266 | ID:1 | SLEEPING      | 44% | Phone:False
+15:47:52.827 | ID:1 | SLEEPING      | 47% | Phone:False
+15:47:53.373 | ID:1 | Look Left  <<<<< | 82% | Phone:False
+15:47:53.889 | ID:1 | Look Left  <<<<< | 82% | Phone:False
+15:47:54.453 | ID:1 | Look Left  <<<<< | 81% | Phone:False
+15:47:54.453 | ID:2 | SLEEPING      | 93% | Phone:False
+15:47:54.964 | ID:1 | Look Left  <<<<< | 80% | Phone:False
+15:47:54.964 | ID:2 | Unknown       | 0% | Phone:False
+15:47:55.522 | ID:1 | Look Left  <<<<< | 83% | Phone:False
+15:47:56.034 | ID:1 | Look Left  <<<<< | 85% | Phone:False
+15:47:56.544 | ID:1 | Look Left  <<<<< | 81% | Phone:False
+15:47:56.544 | ID:3 | Unknown       | 0% | Phone:False
+15:47:57.060 | ID:1 | Look Left  <<<<< | 85% | Phone:False
+15:47:57.060 | ID:3 | Unknown       | 0% | Phone:False
+15:47:57.568 | ID:1 | Look Left  <<<<< | 83% | Phone:False
+15:47:57.568 | ID:3 | Unknown       | 0% | Phone:False
+15:47:58.145 | ID:1 | SLEEPING      | 49% | Phone:False
+15:47:58.694 | ID:1 | SLEEPING      | 48% | Phone:False
+15:47:59.247 | ID:1 | SLEEPING      | 42% | Phone:False
+15:47:59.795 | ID:1 | SLEEPING      | 44% | Phone:False
+15:48:00.355 | ID:1 | Look Left  <<<<< | 71% | Phone:False
+15:48:00.865 | ID:1 | Look Left  <<<<< | 77% | Phone:False
+15:48:01.371 | ID:1 | Look Left  <<<<< | 74% | Phone:False
+15:48:01.873 | ID:1 | Look Left  <<<<< | 76% | Phone:False
+15:48:02.429 | ID:1 | SLEEPING      | 44% | Phone:False
+15:48:02.930 | ID:1 | Look Left  <<<<< | 76% | Phone:False
+15:48:03.447 | ID:1 | SLEEPING      | 46% | Phone:False
+15:48:03.964 | ID:1 | Look Left  <<<<< | 77% | Phone:False
+15:48:04.473 | ID:1 | Look Left  <<<<< | 69% | Phone:False
+15:48:05.029 | ID:1 | Look Left  <<<<< | 71% | Phone:False
+15:48:05.573 | ID:1 | Look Left  <<<<< | 74% | Phone:False
+15:48:06.088 | ID:1 | Look Left  <<<<< | 78% | Phone:False
+15:48:06.603 | ID:1 | Look Left  <<<<< | 77% | Phone:False
+15:48:07.132 | ID:1 | Look Left  <<<<< | 70% | Phone:False
+15:48:07.635 | ID:1 | Look Left  <<<<< | 71% | Phone:False
+15:48:08.155 | ID:1 | Look Left  <<<<< | 70% | Phone:False
+15:48:08.672 | ID:1 | Look Left  <<<<< | 81% | Phone:False
+15:48:09.244 | ID:1 | Look Left  <<<<< | 84% | Phone:False
+15:48:09.757 | ID:1 | Look Left  <<<<< | 82% | Phone:False
+15:48:10.257 | ID:1 | Look Left  <<<<< | 85% | Phone:False
+15:48:10.790 | ID:1 | Look Left  <<<<< | 86% | Phone:False
+15:48:11.345 | ID:1 | Look Left  <<<<< | 85% | Phone:False
+15:48:11.857 | ID:1 | Look Left  <<<<< | 87% | Phone:False

@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+15:33:15.763 | Looking at the board | 60%
+15:33:16.321 | Looking down to write | 68%
+15:33:16.821 | Looking Away         | 79%
+15:33:17.494 | Looking down to write | 100%
+15:33:18.001 | Looking at the board | 94%
+15:33:18.686 | Looking down to write | 90%
+15:33:19.317 | Looking down to write | 76%
+15:33:19.863 | Looking down to write | 94%
+15:33:20.418 | Looking at the board | 91%
+15:33:21.023 | Looking down to write | 100%
+15:33:21.694 | Looking Away         | 77%
+15:33:22.355 | Looking at the board | 100%
+15:33:22.930 | Looking at the board | 100%
+15:33:23.586 | Looking at the board | 98%
+15:33:24.087 | Looking down to write | 61%
+15:33:24.644 | Looking at the board | 53%
+15:33:25.170 | Looking Away         | 92%
+15:33:25.705 | Looking Away         | 53%
+15:33:26.244 | Looking Away         | 72%
+15:33:26.770 | Looking at the board | 44%
+15:33:27.335 | Looking at the board | 50%
+15:33:27.861 | Looking at the board | 93%
+15:33:28.449 | Looking at the board | 79%
+15:33:28.950 | Looking at the board | 95%
+15:33:29.481 | Looking at the board | 99%
+15:33:30.032 | Looking at the board | 89%
+15:33:30.535 | Looking at the board | 97%
+15:33:31.209 | Looking at the board | 95%
+15:33:31.745 | Looking at the board | 52%
+15:33:32.259 | Looking at the board | 93%
+15:33:32.841 | Looking down to write | 60%
+15:33:33.510 | Looking down to write | 93%
+15:33:34.064 | Looking at the board | 96%
+15:33:34.647 | Looking at the board | 98%
+15:33:35.228 | Using Phone          | 98%
+15:33:35.732 | Looking down to write | 92%
+15:33:36.269 | Looking at the board | 99%
+15:33:36.773 | Looking at the board | 100%
+15:33:37.294 | Using Phone          | 98%
+15:33:37.847 | Looking at the board | 100%
+15:33:38.363 | Using Phone          | 90%
+15:33:38.876 | Looking at the board | 100%
+15:33:39.377 | Using Phone          | 65%
+15:33:39.910 | Using Phone          | 98%
+15:33:40.443 | Using Phone          | 100%
+15:33:40.943 | Using Phone          | 100%
+15:33:41.455 | Using Phone          | 90%
+15:33:41.956 | Using Phone          | 100%
+15:33:42.457 | Using Phone          | 100%
+15:33:42.961 | Using Phone          | 100%
+15:33:43.466 | Using Phone          | 100%
+15:33:43.994 | Using Phone          | 100%
+15:33:44.518 | Using Phone          | 100%
+15:33:45.021 | Using Phone          | 100%
+15:33:45.570 | Using Phone          | 100%
+15:33:46.094 | Using Phone          | 100%
+15:33:46.613 | Using Phone          | 100%
+15:33:47.124 | Looking down to write | 89%
+15:33:47.644 | Looking down to write | 92%
+15:33:48.165 | Looking down to write | 65%
+15:33:48.694 | Using Phone          | 100%
+15:33:49.212 | Using Phone          | 100%
+15:33:49.770 | Using Phone          | 100%

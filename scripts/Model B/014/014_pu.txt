@@ -1,0 +1,82 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+14:58:05.739 | Looking at t...      | 100%
+14:58:06.327 | Looking at t...      | 100%
+14:58:06.867 | Looking at t...      | 100%
+14:58:07.394 | Looking at t...      | 100%
+14:58:07.921 | Looking at t...      | 100%
+14:58:08.454 | Looking at t...      | 100%
+14:58:08.995 | Looking at t...      | 100%
+14:58:09.533 | Looking at t...      | 100%
+14:58:10.100 | Looking at t...      | 100%
+14:58:10.619 | Looking at t...      | 100%
+14:58:11.165 | Looking at t...      | 100%
+14:58:11.695 | Looking at t...      | 100%
+14:58:12.237 | Looking at t...      | 100%
+14:58:12.776 | Looking at t...      | 100%
+14:58:13.288 | Looking at t...      | 100%
+14:58:13.831 | Looking at t...      | 100%
+14:58:14.359 | Looking at t...      | 100%
+14:58:14.924 | Looking at t...      | 100%
+14:58:15.450 | Looking at t...      | 100%
+14:58:15.990 | Looking at t...      | 100%
+14:58:16.496 | Looking at t...      | 100%
+14:58:17.041 | Looking at t...      | 100%
+14:58:17.574 | Looking at t...      | 100%
+14:58:18.135 | Looking at t...      | 100%
+14:58:18.669 | Looking at t...      | 100%
+14:58:19.180 | Looking at t...      | 100%
+14:58:19.702 | Looking at t...      | 100%
+14:58:20.268 | Looking at t...      | 100%
+14:58:20.818 | Looking at t...      | 100%
+14:58:21.354 | Looking at t...      | 100%
+14:58:21.867 | Looking at t...      | 100%
+14:58:22.386 | Looking at t...      | 100%
+14:58:22.951 | Looking at t...      | 100%
+14:58:23.467 | Looking at t...      | 100%
+14:58:23.979 | Looking at t...      | 100%
+14:58:24.531 | Looking at t...      | 100%
+14:58:25.070 | Looking at t...      | 100%
+14:58:25.617 | Looking at t...      | 100%
+14:58:26.155 | Looking at t...      | 100%
+14:58:26.687 | Looking at t...      | 100%
+14:58:27.237 | Looking at t...      | 100%
+14:58:27.784 | Looking at t...      | 100%
+14:58:28.302 | Looking at t...      | 100%
+14:58:28.826 | Looking at t...      | 100%
+14:58:29.332 | Looking at t...      | 100%
+14:58:29.885 | Looking at t...      | 100%
+14:58:30.445 | Looking at t...      | 100%
+14:58:30.968 | Looking at t...      | 100%
+14:58:31.497 | Looking at t...      | 100%
+14:58:32.034 | Looking at t...      | 100%
+14:58:32.599 | Looking at t...      | 100%
+14:58:33.154 | Looking at t...      | 100%
+14:58:33.674 | Looking at t...      | 100%
+14:58:34.224 | Looking at t...      | 100%
+14:58:34.761 | Looking at t...      | 100%
+14:58:35.328 | Looking at t...      | 100%
+14:58:35.861 | Looking at t...      | 100%
+14:58:36.394 | Looking at t...      | 100%
+14:58:36.923 | Looking at t...      | 100%
+14:58:37.439 | Looking at t...      | 100%
+14:58:37.979 | Looking at t...      | 100%
+14:58:38.542 | Looking at t...      | 100%
+14:58:39.087 | Looking at t...      | 100%
+14:58:39.628 | Looking at t...      | 100%
+14:58:40.169 | Looking at t...      | 100%
+14:58:40.671 | Looking at t...      | 100%
+14:58:41.215 | Looking at t...      | 100%
+14:58:41.760 | Looking at t...      | 100%
+14:58:42.317 | Looking at t...      | 100%
+14:58:42.831 | Looking at t...      | 100%
+14:58:43.374 | Looking at t...      | 100%
+14:58:43.888 | Looking at t...      | 100%
+14:58:44.426 | Looking at t...      | 100%
+14:58:44.928 | Looking at t...      | 100%
+14:58:45.455 | Looking at t...      | 100%
+14:58:45.985 | Using Phone          | 87%
+14:58:46.522 | Using Phone          | 100%
+14:58:47.094 | Using Phone          | 65%
+14:58:47.661 | Looking down...      | 100%
+14:58:48.235 | Looking down...      | 100%

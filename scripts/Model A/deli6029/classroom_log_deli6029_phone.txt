@@ -1,0 +1,63 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:59:34.950 | ID:1 | Looking down to write | 79% | Phone:False
+13:59:35.475 | ID:1 | Looking at the board | 85% | Phone:False
+13:59:35.986 | ID:1 | Looking down to write | 81% | Phone:False
+13:59:36.531 | ID:1 | Looking down to write | 77% | Phone:False
+13:59:37.075 | ID:1 | Looking down to write | 74% | Phone:False
+13:59:37.619 | ID:1 | Looking down to write | 83% | Phone:False
+13:59:38.163 | ID:1 | Looking down to write | 82% | Phone:False
+13:59:38.707 | ID:1 | Looking down to write | 82% | Phone:False
+13:59:39.234 | ID:1 | Using Phone   | 84% | Phone:False
+13:59:39.746 | ID:1 | Using Phone   | 79% | Phone:False
+13:59:40.291 | ID:1 | Using Phone   | 57% | Phone:True
+13:59:40.834 | ID:1 | Using Phone   | 70% | Phone:True
+13:59:41.378 | ID:1 | Using Phone   | 57% | Phone:True
+13:59:41.922 | ID:1 | Using Phone   | 63% | Phone:True
+13:59:42.466 | ID:1 | Using Phone   | 65% | Phone:True
+13:59:43.010 | ID:1 | Using Phone   | 57% | Phone:True
+13:59:43.554 | ID:1 | Using Phone   | 70% | Phone:True
+13:59:44.098 | ID:1 | Using Phone   | 66% | Phone:True
+13:59:44.642 | ID:1 | Using Phone   | 59% | Phone:True
+13:59:45.186 | ID:1 | Using Phone   | 56% | Phone:True
+13:59:45.730 | ID:1 | Using Phone   | 58% | Phone:True
+13:59:46.274 | ID:1 | Using Phone   | 53% | Phone:True
+13:59:46.818 | ID:1 | Using Phone   | 61% | Phone:True
+13:59:47.362 | ID:1 | Using Phone   | 60% | Phone:True
+13:59:47.891 | ID:1 | Using Phone   | 56% | Phone:True
+13:59:48.403 | ID:1 | Using Phone   | 52% | Phone:True
+13:59:48.947 | ID:1 | Using Phone   | 52% | Phone:True
+13:59:49.490 | ID:1 | Using Phone   | 51% | Phone:True
+13:59:50.034 | ID:1 | Using Phone   | 61% | Phone:True
+13:59:50.578 | ID:1 | Using Phone   | 59% | Phone:True
+13:59:51.122 | ID:1 | Using Phone   | 61% | Phone:True
+13:59:51.667 | ID:1 | Using Phone   | 55% | Phone:True
+13:59:52.210 | ID:1 | Using Phone   | 59% | Phone:True
+13:59:52.755 | ID:1 | Using Phone   | 63% | Phone:True
+13:59:53.298 | ID:1 | Using Phone   | 68% | Phone:True
+13:59:53.842 | ID:1 | Using Phone   | 54% | Phone:True
+13:59:54.386 | ID:1 | Using Phone   | 63% | Phone:True
+13:59:54.930 | ID:1 | Using Phone   | 60% | Phone:True
+13:59:55.475 | ID:1 | Using Phone   | 67% | Phone:True
+13:59:56.019 | ID:1 | Using Phone   | 61% | Phone:True
+13:59:56.562 | ID:1 | Using Phone   | 65% | Phone:True
+13:59:57.091 | ID:1 | Using Phone   | 59% | Phone:True
+13:59:57.603 | ID:1 | Using Phone   | 61% | Phone:True
+13:59:58.146 | ID:1 | Using Phone   | 63% | Phone:True
+13:59:58.692 | ID:1 | Using Phone   | 66% | Phone:True
+13:59:59.234 | ID:1 | Using Phone   | 65% | Phone:True
+13:59:59.778 | ID:1 | Using Phone   | 67% | Phone:True
+14:00:00.323 | ID:1 | Using Phone   | 68% | Phone:True
+14:00:01.410 | ID:1 | Using Phone   | 78% | Phone:True
+14:00:01.954 | ID:1 | Using Phone   | 72% | Phone:True
+14:00:02.498 | ID:1 | Using Phone   | 73% | Phone:True
+14:00:03.042 | ID:1 | Using Phone   | 69% | Phone:True
+14:00:03.586 | ID:1 | Using Phone   | 71% | Phone:True
+14:00:04.130 | ID:1 | Using Phone   | 71% | Phone:True
+14:00:04.675 | ID:1 | Using Phone   | 70% | Phone:False
+14:00:05.219 | ID:1 | Using Phone   | 67% | Phone:True
+14:00:05.762 | ID:1 | Using Phone   | 66% | Phone:True
+14:00:06.290 | ID:1 | Using Phone   | 71% | Phone:True
+14:00:06.802 | ID:1 | Using Phone   | 63% | Phone:True
+14:00:07.346 | ID:1 | Using Phone   | 62% | Phone:True
+14:00:07.890 | ID:1 | Using Phone   | 66% | Phone:True

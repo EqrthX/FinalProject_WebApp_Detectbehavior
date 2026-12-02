@@ -1,0 +1,84 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:47:38.045 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:38.550 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:39.052 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:39.582 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:40.111 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:40.624 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:41.153 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:41.702 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:42.248 | ID:1 | Looking at the board  | 86% | Phone:False
+14:47:42.762 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:43.276 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:43.807 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:44.308 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:44.837 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:45.355 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:45.883 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:46.411 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:46.955 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:47.483 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:48.012 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:48.537 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:49.038 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:49.583 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:50.127 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:50.659 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:51.237 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:51.753 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:52.254 | ID:1 | Looking at the board  | 84% | Phone:False
+14:47:52.785 | ID:1 | Looking at the board  | 84% | Phone:False
+14:47:53.329 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:53.878 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:54.379 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:54.955 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:55.486 | ID:1 | Looking at the board  | 84% | Phone:False
+14:47:56.001 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:56.501 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:57.014 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:57.517 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:58.049 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:58.583 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:59.099 | ID:1 | Looking at the board  | 85% | Phone:False
+14:47:59.613 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:00.178 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:00.709 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:01.239 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:01.788 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:02.291 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:02.856 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:03.434 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:03.985 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:04.535 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:05.097 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:05.626 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:06.142 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:06.673 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:07.217 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:07.780 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:08.356 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:08.877 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:09.390 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:09.920 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:10.433 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:10.965 | ID:1 | Looking at the board  | 85% | Phone:False
+14:48:11.496 | ID:1 | Looking at the board  | 84% | Phone:False
+14:48:12.025 | ID:1 | Looking at the board  | 84% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 65 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 65 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

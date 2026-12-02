@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+14:43:43.779 | Looking Away         | 88%
+14:43:44.287 | Looking Away         | 75%
+14:43:44.838 | Looking Away         | 95%
+14:43:45.383 | Looking Away         | 69%
+14:43:45.925 | Looking Away         | 83%
+14:43:46.464 | Looking Away         | 88%
+14:43:47.013 | Looking Away         | 72%
+14:43:47.558 | Using Phone          | 50%
+14:43:48.101 | Looking Away         | 71%
+14:43:48.632 | Looking Away         | 70%
+14:43:49.186 | Looking Away         | 72%
+14:43:49.722 | Looking Away         | 83%
+14:43:50.267 | Looking Away         | 78%
+14:43:50.832 | Looking Away         | 52%
+14:43:51.391 | Using Phone          | 63%
+14:43:51.907 | Using Phone          | 58%
+14:43:52.471 | Using Phone          | 60%
+14:43:53.019 | Using Phone          | 73%
+14:43:53.559 | Looking Away         | 55%
+14:43:54.099 | Looking Away         | 83%
+14:43:54.661 | Looking Away         | 68%
+14:43:55.208 | Using Phone          | 70%
+14:43:55.751 | Looking Away         | 98%
+14:43:56.294 | Looking Away         | 99%
+14:43:56.854 | Looking Away         | 99%
+14:43:57.409 | Looking Away         | 93%
+14:43:57.953 | Looking Away         | 86%
+14:43:58.496 | Looking Away         | 96%
+14:43:59.035 | Looking Away         | 96%
+14:43:59.582 | Looking Away         | 54%
+14:44:00.124 | Using Phone          | 51%
+14:44:00.683 | Looking down to write | 61%
+14:44:01.227 | Looking down to write | 89%
+14:44:01.772 | Looking down to write | 62%
+14:44:02.336 | Looking down to write | 89%
+14:44:02.873 | Looking down to write | 84%
+14:44:03.423 | Looking down to write | 87%
+14:44:03.967 | Looking down to write | 87%
+14:44:04.524 | Looking down to write | 94%
+14:44:05.075 | Looking down to write | 88%
+14:44:05.621 | Looking down to write | 87%
+14:44:06.161 | Looking down to write | 99%
+14:44:06.702 | Looking down to write | 98%
+14:44:07.250 | Looking down to write | 97%
+14:44:07.806 | Looking down to write | 99%
+14:44:08.346 | Using Phone          | 84%
+14:44:08.893 | Looking Away         | 79%
+14:44:09.438 | Looking down to write | 60%
+14:44:09.978 | Looking Away         | 80%
+14:44:10.523 | Looking Away         | 95%
+14:44:11.067 | Looking Away         | 79%
+14:44:11.616 | Using Phone          | 71%
+14:44:12.186 | Looking Away         | 88%
+14:44:12.737 | Looking Away         | 50%
+14:44:13.297 | Looking Away         | 82%
+14:44:13.838 | Looking Away         | 100%
+14:44:14.387 | Looking Away         | 81%
+14:44:14.946 | Looking Away         | 100%
+14:44:15.495 | Looking Away         | 100%
+14:44:16.042 | Looking Away         | 100%
+14:44:16.606 | Looking Away         | 100%
+14:44:17.147 | Looking Away         | 100%
+14:44:17.689 | Looking Away         | 99%

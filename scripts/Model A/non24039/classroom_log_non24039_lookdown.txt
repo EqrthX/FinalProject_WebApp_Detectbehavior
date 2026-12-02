@@ -1,0 +1,60 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+16:22:30.539 | ID:2 | Looking Away  | 83% | Phone:False
+16:22:31.066 | ID:2 | Looking Away  | 82% | Phone:False
+16:22:31.580 | ID:2 | Looking Away  | 65% | Phone:False
+16:22:32.123 | ID:2 | Looking Away  | 74% | Phone:False
+16:22:33.211 | ID:2 | Looking down to write | 73% | Phone:False
+16:22:33.756 | ID:2 | Looking down to write | 79% | Phone:False
+16:22:34.300 | ID:2 | Looking down to write | 62% | Phone:False
+16:22:34.844 | ID:2 | Looking down to write | 70% | Phone:False
+16:22:35.387 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:35.932 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:36.475 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:37.019 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:37.564 | ID:2 | Looking down to write | 77% | Phone:False
+16:22:38.107 | ID:2 | Looking down to write | 74% | Phone:False
+16:22:38.652 | ID:2 | Looking down to write | 75% | Phone:False
+16:22:39.195 | ID:2 | Looking down to write | 71% | Phone:False
+16:22:39.739 | ID:2 | Looking down to write | 78% | Phone:False
+16:22:40.268 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:40.779 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:41.324 | ID:2 | Looking down to write | 78% | Phone:False
+16:22:41.867 | ID:2 | Looking down to write | 66% | Phone:False
+16:22:42.411 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:42.913 | ID:2 | Looking down to write | 73% | Phone:False
+16:22:43.419 | ID:2 | Looking down to write | 74% | Phone:False
+16:22:43.947 | ID:2 | Looking down to write | 71% | Phone:False
+16:22:44.459 | ID:2 | Looking down to write | 73% | Phone:False
+16:22:45.003 | ID:2 | Looking down to write | 82% | Phone:False
+16:22:45.547 | ID:2 | Looking down to write | 78% | Phone:False
+16:22:46.091 | ID:2 | Looking down to write | 70% | Phone:False
+16:22:47.179 | ID:2 | Looking down to write | 70% | Phone:False
+16:22:47.724 | ID:2 | Looking down to write | 73% | Phone:False
+16:22:48.268 | ID:2 | Looking down to write | 68% | Phone:False
+16:22:48.812 | ID:2 | Looking down to write | 61% | Phone:False
+16:22:49.355 | ID:2 | Looking down to write | 71% | Phone:False
+16:22:49.899 | ID:2 | Looking down to write | 55% | Phone:False
+16:22:50.443 | ID:2 | Looking down to write | 61% | Phone:False
+16:22:50.988 | ID:2 | Looking down to write | 71% | Phone:False
+16:22:51.531 | ID:2 | Looking down to write | 83% | Phone:False
+16:22:52.076 | ID:2 | Looking down to write | 82% | Phone:False
+16:22:52.620 | ID:2 | Looking down to write | 82% | Phone:False
+16:22:53.147 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:53.659 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:54.204 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:54.747 | ID:2 | Looking down to write | 81% | Phone:False
+16:22:55.291 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:55.836 | ID:2 | Looking down to write | 73% | Phone:False
+16:22:56.379 | ID:2 | Looking down to write | 76% | Phone:False
+16:22:56.923 | ID:2 | Looking down to write | 75% | Phone:False
+16:22:57.468 | ID:2 | Looking down to write | 75% | Phone:False
+16:22:58.012 | ID:2 | Looking down to write | 78% | Phone:False
+16:22:58.555 | ID:2 | Looking down to write | 76% | Phone:False
+16:22:59.100 | ID:2 | Looking down to write | 80% | Phone:False
+16:22:59.644 | ID:2 | Looking down to write | 78% | Phone:False
+16:23:00.187 | ID:2 | Looking down to write | 81% | Phone:False
+16:23:00.731 | ID:2 | Looking down to write | 79% | Phone:False
+16:23:01.276 | ID:2 | Looking down to write | 80% | Phone:False
+16:23:01.820 | ID:2 | Looking down to write | 81% | Phone:False
+16:23:02.347 | ID:2 | Looking down to write | 79% | Phone:False

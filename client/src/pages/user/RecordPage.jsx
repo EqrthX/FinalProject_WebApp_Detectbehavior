@@ -4,14 +4,23 @@ import MyBreadcrumb from "../../components/MyBreadcrumb";
 import axios from "../../util/axios";
 import toast from "react-hot-toast";
 import { useNavigate, useParams } from "react-router-dom";
-import { CLASS_LABEL_MAP } from "../../util/constants";
+import { supabase } from "../../config/supabase";
+
+// "http://localhost:8000/api" -> "ws://localhost:8000/api" (https -> wss)
+const wsBaseUrl = () =>
+  (import.meta.env.VITE_API_BASE || "http://localhost:8000/api").replace(/^http/, "ws");
+
+// Fresh token from the Supabase session (it refreshes itself); old copy as fallback.
+const currentToken = async () => {
+  const { data } = await supabase.auth.getSession();
+  return data.session?.access_token ?? localStorage.getItem("token");
+};
 
 const RecordPage = () => {
   const navigate = useNavigate();
   const { subjectId, group } = useParams();
-  const teacherId = localStorage.getItem("teacher_id");
 
-  const [startTime, setStartTime] = useState(null);
+  const [, setStartTime] = useState(null);
   const [cameras, setCameras] = useState([]);
   const [isRecording, setIsRecording] = useState(false);
   const [timer, setTimer] = useState(0);
@@ -20,15 +29,11 @@ const RecordPage = () => {
 
   const wsRefs = useRef({});
   const summaryRefs = useRef({});
-  const imgRef = useRef({});
   const canvasRef = useRef({});
   const scanningToastId = useRef(null);
   const retryInterval = useRef(null);
 
   // ---------------------- ฟังก์ชัน Utils (ฟังก์ชันช่วยงานทั่วไป) ----------------------
-  const convertClass = (cls) => {
-    return CLASS_LABEL_MAP[cls] || cls;
-  }
 
   // ฟังก์ชันสร้างชื่อกล้องจาก id เช่น 0 -> "กล้องตัวที่ 1"
   const getCameraName = (id) => `กล้องตัวที่ ${Number(id) + 1}`;
@@ -72,18 +77,18 @@ const RecordPage = () => {
 
   // ฟังก์ชันเชื่อม WebSocket สำหรับ "สตรีมภาพกล้อง"
   const connectWebSocket = (cameraId) => {
-    const token = localStorage.getItem("token");
-
-    const base = import.meta.env.VITE_API_BASE;
-    const wsProtocol = base.startsWith("https") ? "wss" : "ws";
-    const wsBase = base.replace(/^https?:\/\//, "");
+    // No token and no teacher_id in the URL: URLs are written to server logs,
+    // and the server now works out the teacher from the token itself.
     const wsUrl =
-      `${wsProtocol}://${wsBase}/camera/ws/camera/${cameraId}` +
-      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}&token=${token}`;
+      `${wsBaseUrl()}/camera/ws/camera/${cameraId}` +
+      `?subject_id=${encodeURIComponent(subjectId)}&group=${encodeURIComponent(group)}`;
 
     const ws = new WebSocket(wsUrl);
+    ws.binaryType = "blob"; // frames arrive as raw JPEG bytes, not base64 text
+    let drawing = false; // true while the previous frame is still being decoded
 
-    ws.onopen = () => {
+    ws.onopen = async () => {
+      ws.send(JSON.stringify({ token: await currentToken() }));
       console.log("✅ WS เปิดสำหรับกล้อง", Number(cameraId) + 1);
     };
 
@@ -95,29 +100,29 @@ const RecordPage = () => {
       console.log("🔌 WS ปิดสำหรับกล้อง", Number(cameraId) + 1);
     };
 
-    ws.onmessage = (event) => {
-      if (typeof event.data === "string" && event.data.startsWith("error:")) {
+    ws.onmessage = async (event) => {
+      if (typeof event.data === "string") {
         console.error(`Camera ${getCameraName(cameraId)} error:`, event.data);
         return;
       }
 
-      if (!imgRef.current[cameraId]) {
-        imgRef.current[cameraId] = new Image();
-      }
-
-      const imageSrc = "data:image/jpeg;base64," + event.data;
-      const img = imgRef.current[cameraId];
-
-      img.onload = () => {
+      // If the last frame is still decoding, skip this one. Otherwise a slow
+      // laptop builds up a queue of old frames and the video falls behind.
+      if (drawing) return;
+      drawing = true;
+      try {
+        const bitmap = await createImageBitmap(event.data);
         const canvas = canvasRef.current[cameraId];
-        if (!canvas) return;
-
-        const ctx = canvas.getContext("2d");
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      };
-
-      img.src = imageSrc;
+        if (canvas) {
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+        }
+        bitmap.close(); // free the decoded image memory right away
+      } catch (e) {
+        console.error("frame decode error:", e);
+      } finally {
+        drawing = false;
+      }
     };
 
     wsRefs.current[cameraId] = ws;
@@ -127,20 +132,12 @@ const RecordPage = () => {
 
   // ฟังก์ชันเชื่อม WebSocket สำหรับรับข้อมูลสรุป (summary) ของกล้องแต่ละตัว
   const connectSummarySocket = (cameraId) => {
-    const token = localStorage.getItem("token");
-
-    const base = import.meta.env.VITE_API_BASE;
-    const wsProtocol = base.startsWith("https") ? "wss" : "ws";
-    const wsBase = base.replace(/^https?:\/\//, "");
-    const wsUrl =
-      `${wsProtocol}://${wsBase}/camera/ws/camera/summary/${cameraId}` +
-      `?teacher_id=${teacherId}&subject_id=${subjectId}&group=${group}&token=${token}`;
-
-    console.log("[connectSummarySocket] connecting", wsUrl);
+    const wsUrl = `${wsBaseUrl()}/camera/ws/camera/summary/${cameraId}`;
 
     const ws = new WebSocket(wsUrl);
 
-    ws.onopen = () => {
+    ws.onopen = async () => {
+      ws.send(JSON.stringify({ token: await currentToken() }));
       console.log("✅ Summary WS open for camera", Number(cameraId) + 1);
     };
 

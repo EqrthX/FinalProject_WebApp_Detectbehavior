@@ -1,13 +1,20 @@
 """อ่าน buffer คำนวณผลสรุป และบันทึก Supabase ด้วยสูตรและลำดับเดิม."""
 
+import asyncio
 import json
+import logging
 import os
 from collections import defaultdict
 from datetime import datetime
 from typing import Optional
 
+from postgrest.exceptions import APIError
+
 from config.bn_supabase import supabase_client
+from core.camera_thread import camera_threads
 from utils.json_buffer import get_all_pending_files
+
+logger = logging.getLogger(__name__)
 
 
 def _read_log_file(path: str) -> Optional[dict]:
@@ -103,11 +110,63 @@ def _build_daily_row(data: dict, summary_date: str, avg_att: float, avg_non: flo
         "class_json_summary": class_summary,
         "class_duration_summary": {k: round(v, 1) for k, v in class_duration_totals.items()},
         "group": data["group"],
-        "session_id": data.get("session_id")
+        "session_id": data.get("session_id"),
+        # Detection time shown on the Record page. Files saved before this
+        # change have none; the Results page then falls back to the old estimate.
+        "recorded_seconds": data.get("recorded_seconds"),
     }
 
 
+MISSING_COLUMN = "PGRST204"  # PostgREST: column not in the table (migration not run yet)
+
+
+def _insert_daily_row(daily_row: dict) -> None:
+    try:
+        supabase_client.table("camera_daily_summary").insert(daily_row).execute()
+    except APIError as exc:
+        if exc.code != MISSING_COLUMN or "recorded_seconds" not in daily_row:
+            raise
+        # The recorded_seconds column was not added yet
+        # (supabase/migrations/add_recorded_seconds.sql). Save the row without
+        # it rather than failing: a failed summary would keep the file and
+        # insert its camera_logs a second time on the next try.
+        logger.warning("camera_daily_summary has no recorded_seconds column; run the migration")
+        row = {k: v for k, v in daily_row.items() if k != "recorded_seconds"}
+        supabase_client.table("camera_daily_summary").insert(row).execute()
+
+
+# One upload at a time. Without it, the "end" button and the background job
+# could both read the same file and insert its rows twice before either deletes it.
+_upload_lock = asyncio.Lock()
+
+
+def _active_session_ids() -> set:
+    """Sessions still recording: their files are still being written, so skip them."""
+    return {th.session_id for th in list(camera_threads.values()) if th.is_alive()}
+
+
 async def summary_to_supabase():
+    async with _upload_lock:
+        return await _summary_to_supabase_locked()
+
+
+async def upload_pending_forever(interval_seconds: float) -> None:
+    """Background job: upload files left behind (browser closed, power cut, crash).
+
+    Runs once at startup, then every interval_seconds. Errors are logged and the
+    loop keeps going, so one bad file or a network blip never stops it.
+    """
+    while True:
+        try:
+            result = await summary_to_supabase()
+            if result.get("inserted"):
+                logger.info("Background upload: %s", result["message"])
+        except Exception:
+            logger.exception("Background upload failed; will retry")
+        await asyncio.sleep(interval_seconds)
+
+
+async def _summary_to_supabase_locked():
     files = get_all_pending_files()
     print(f"📂 Found {len(files)} files pending upload")
     
@@ -116,12 +175,16 @@ async def summary_to_supabase():
 
     total_inserted = 0
     total_summary_inserted = 0
+    active_sessions = _active_session_ids()
 
     # ✅ วนลูปทำทีละไฟล์ (ทีละ Session) ไม่เอามารวมกันแล้ว
     for path in files:
         data = _read_log_file(path)
         if not data:
             continue
+
+        if data.get("session_id") in active_sessions:
+            continue  # still recording; it is uploaded when the session ends
 
         records = data.get("records", [])
         if not records:
@@ -149,7 +212,7 @@ async def summary_to_supabase():
 
         # 4. Insert Summary (1 ไฟล์ = 1 แถวสรุป)
         try:
-            supabase_client.table("camera_daily_summary").insert(daily_row).execute()
+            _insert_daily_row(daily_row)
             total_summary_inserted += 1
             
             # ✅ ทำเสร็จแล้วลบไฟล์ทิ้ง

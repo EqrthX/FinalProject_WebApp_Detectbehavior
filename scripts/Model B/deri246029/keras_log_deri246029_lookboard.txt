@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+13:56:02.840 | Looking at the board | 87%
+13:56:03.340 | Looking at the board | 80%
+13:56:03.883 | Looking at the board | 100%
+13:56:04.429 | Looking at the board | 87%
+13:56:04.971 | Looking at the board | 71%
+13:56:05.523 | Looking at the board | 100%
+13:56:06.065 | Looking Away         | 55%
+13:56:06.627 | Looking at the board | 85%
+13:56:07.171 | Looking at the board | 88%
+13:56:07.714 | Looking Away         | 97%
+13:56:08.255 | Using Phone          | 95%
+13:56:08.804 | Looking at the board | 91%
+13:56:09.346 | Looking Away         | 90%
+13:56:09.892 | Looking at the board | 79%
+13:56:10.437 | Looking at the board | 95%
+13:56:10.937 | Looking at the board | 80%
+13:56:11.474 | Looking at the board | 95%
+13:56:12.016 | Looking at the board | 99%
+13:56:12.559 | Looking at the board | 97%
+13:56:13.113 | Looking Away         | 79%
+13:56:13.651 | Looking Away         | 85%
+13:56:14.202 | Looking at the board | 51%
+13:56:14.763 | Looking at the board | 100%
+13:56:15.331 | Looking at the board | 100%
+13:56:15.890 | Looking at the board | 100%
+13:56:16.434 | Looking at the board | 100%
+13:56:16.976 | Looking at the board | 100%
+13:56:17.522 | Looking at the board | 100%
+13:56:18.070 | Looking at the board | 100%
+13:56:18.614 | Looking at the board | 100%
+13:56:19.155 | Looking at the board | 100%
+13:56:19.701 | Looking at the board | 100%
+13:56:20.245 | Looking at the board | 100%
+13:56:20.790 | Looking at the board | 100%
+13:56:21.327 | Looking at the board | 99%
+13:56:21.873 | Looking at the board | 100%
+13:56:22.413 | Looking at the board | 100%
+13:56:22.959 | Looking at the board | 99%
+13:56:23.500 | Looking at the board | 83%
+13:56:24.042 | Looking Away         | 98%
+13:56:24.604 | Looking Away         | 90%
+13:56:25.145 | Looking Away         | 50%
+13:56:25.691 | Looking at the board | 59%
+13:56:26.244 | Looking Away         | 69%
+13:56:26.792 | Looking at the board | 93%
+13:56:27.343 | Looking at the board | 95%
+13:56:27.889 | Looking at the board | 100%
+13:56:28.454 | Looking at the board | 100%
+13:56:28.997 | Looking at the board | 100%
+13:56:29.540 | Looking at the board | 97%
+13:56:30.092 | Looking at the board | 96%
+13:56:30.643 | Looking at the board | 100%
+13:56:31.200 | Looking at the board | 98%
+13:56:31.752 | Looking at the board | 99%
+13:56:32.306 | Looking at the board | 100%
+13:56:32.848 | Looking at the board | 100%
+13:56:33.389 | Looking at the board | 54%
+13:56:33.940 | Looking at the board | 93%
+13:56:34.483 | Using Phone          | 41%
+13:56:35.026 | Using Phone          | 61%
+13:56:35.578 | Looking at the board | 94%
+13:56:36.136 | Looking at the board | 79%
+13:56:36.706 | Looking at the board | 100%

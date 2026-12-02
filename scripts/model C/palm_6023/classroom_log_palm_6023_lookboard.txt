@@ -1,0 +1,129 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:49:52.953 | ID:1 | Front         | 93% | Phone:False
+15:49:52.953 | ID:2 | Look Left  <<<<< | 91% | Phone:False
+15:49:53.510 | ID:1 | Front         | 93% | Phone:False
+15:49:53.510 | ID:2 | Look Left  <<<<< | 93% | Phone:False
+15:49:54.012 | ID:1 | Front         | 93% | Phone:False
+15:49:54.012 | ID:2 | Look Left  <<<<< | 92% | Phone:False
+15:49:54.572 | ID:1 | Front         | 94% | Phone:False
+15:49:55.075 | ID:1 | Front         | 93% | Phone:False
+15:49:55.610 | ID:1 | Front         | 94% | Phone:False
+15:49:56.113 | ID:1 | Front         | 93% | Phone:False
+15:49:56.671 | ID:1 | Front         | 93% | Phone:False
+15:49:56.671 | ID:3 | Unknown       | 0% | Phone:False
+15:49:56.671 | ID:4 | Front         | 81% | Phone:False
+15:49:57.226 | ID:1 | Front         | 93% | Phone:False
+15:49:57.226 | ID:4 | Front         | 53% | Phone:False
+15:49:57.791 | ID:1 | Front         | 93% | Phone:False
+15:49:58.328 | ID:1 | Front         | 93% | Phone:False
+15:49:58.872 | ID:1 | Front         | 94% | Phone:False
+15:49:59.375 | ID:1 | Front         | 93% | Phone:False
+15:49:59.930 | ID:1 | Front         | 92% | Phone:False
+15:50:00.490 | ID:1 | Front         | 93% | Phone:False
+15:50:00.490 | ID:5 | Front         | 85% | Phone:False
+15:50:00.490 | ID:6 | Look Right >>>>> | 96% | Phone:False
+15:50:01.005 | ID:1 | Front         | 92% | Phone:False
+15:50:01.005 | ID:5 | Front         | 84% | Phone:False
+15:50:01.565 | ID:1 | Front         | 88% | Phone:False
+15:50:01.565 | ID:5 | Front         | 85% | Phone:False
+15:50:02.122 | ID:1 | Front         | 91% | Phone:False
+15:50:02.122 | ID:5 | Front         | 84% | Phone:False
+15:50:02.638 | ID:1 | Front         | 93% | Phone:False
+15:50:02.638 | ID:5 | Front         | 83% | Phone:False
+15:50:02.638 | ID:8 | Look Left  <<<<< | 83% | Phone:False
+15:50:03.179 | ID:1 | Front         | 93% | Phone:False
+15:50:03.179 | ID:9 | Front         | 81% | Phone:False
+15:50:03.179 | ID:10 | Look Left  <<<<< | 86% | Phone:False
+15:50:03.179 | ID:5 | Front         | 85% | Phone:False
+15:50:03.691 | ID:1 | Front         | 93% | Phone:False
+15:50:03.691 | ID:9 | Front         | 84% | Phone:False
+15:50:03.691 | ID:5 | << Look Left  | 81% | Phone:False
+15:50:04.253 | ID:1 | Front         | 93% | Phone:False
+15:50:04.253 | ID:9 | Front         | 84% | Phone:False
+15:50:04.253 | ID:5 | Front         | 82% | Phone:False
+15:50:04.253 | ID:10 | Look Left  <<<<< | 80% | Phone:False
+15:50:04.810 | ID:1 | Front         | 93% | Phone:False
+15:50:04.810 | ID:9 | Front         | 76% | Phone:False
+15:50:04.810 | ID:5 | Front         | 81% | Phone:False
+15:50:04.810 | ID:10 | Look Left  <<<<< | 62% | Phone:False
+15:50:05.370 | ID:1 | Front         | 92% | Phone:False
+15:50:05.370 | ID:9 | Front         | 75% | Phone:False
+15:50:05.370 | ID:5 | Look Left  <<<<< | 95% | Phone:False
+15:50:05.898 | ID:1 | Front         | 92% | Phone:False
+15:50:05.898 | ID:9 | Front         | 82% | Phone:False
+15:50:05.898 | ID:5 | Look Left  <<<<< | 90% | Phone:False
+15:50:06.411 | ID:1 | Front         | 93% | Phone:False
+15:50:06.411 | ID:9 | Front         | 86% | Phone:False
+15:50:06.411 | ID:5 | Look Left  <<<<< | 92% | Phone:False
+15:50:06.972 | ID:1 | Front         | 93% | Phone:False
+15:50:06.972 | ID:9 | Front         | 76% | Phone:False
+15:50:06.972 | ID:5 | Front         | 76% | Phone:False
+15:50:07.531 | ID:1 | Front         | 93% | Phone:False
+15:50:07.531 | ID:9 | Look Right >>>>> | 94% | Phone:False
+15:50:07.531 | ID:12 | Front         | 81% | Phone:False
+15:50:08.073 | ID:1 | Front         | 93% | Phone:False
+15:50:08.073 | ID:12 | Front         | 85% | Phone:False
+15:50:08.638 | ID:1 | Front         | 93% | Phone:False
+15:50:08.638 | ID:12 | Front         | 85% | Phone:False
+15:50:09.179 | ID:1 | Front         | 94% | Phone:False
+15:50:09.179 | ID:12 | Front         | 84% | Phone:False
+15:50:09.741 | ID:1 | Front         | 94% | Phone:False
+15:50:10.299 | ID:1 | Front         | 94% | Phone:False
+15:50:10.299 | ID:15 | Unknown       | 0% | Phone:False
+15:50:10.299 | ID:12 | Look Right >>>>> | 90% | Phone:False
+15:50:10.856 | ID:1 | Front         | 93% | Phone:False
+15:50:10.856 | ID:15 | Unknown       | 0% | Phone:False
+15:50:10.856 | ID:12 | Look Right >>>>> | 83% | Phone:False
+15:50:11.414 | ID:1 | Front         | 93% | Phone:False
+15:50:11.414 | ID:12 | Look Left  <<<<< | 95% | Phone:False
+15:50:11.974 | ID:1 | Front         | 94% | Phone:False
+15:50:11.974 | ID:12 | Look Left  <<<<< | 96% | Phone:False
+15:50:12.475 | ID:1 | Front         | 94% | Phone:False
+15:50:13.020 | ID:1 | Front         | 93% | Phone:False
+15:50:13.020 | ID:17 | Unknown       | 0% | Phone:False
+15:50:13.582 | ID:1 | Front         | 93% | Phone:False
+15:50:13.582 | ID:17 | Look Left  <<<<< | 89% | Phone:False
+15:50:14.124 | ID:1 | Front         | 94% | Phone:False
+15:50:14.124 | ID:17 | Look Left  <<<<< | 90% | Phone:False
+15:50:14.639 | ID:1 | Front         | 93% | Phone:False
+15:50:15.194 | ID:1 | Front         | 92% | Phone:False
+15:50:15.194 | ID:19 | Unknown       | 0% | Phone:False
+15:50:15.756 | ID:1 | Front         | 91% | Phone:False
+15:50:15.756 | ID:19 | Unknown       | 0% | Phone:False
+15:50:16.319 | ID:1 | Front         | 91% | Phone:False
+15:50:16.319 | ID:19 | Unknown       | 0% | Phone:False
+15:50:16.319 | ID:20 | Front         | 83% | Phone:False
+15:50:16.833 | ID:1 | Front         | 91% | Phone:False
+15:50:16.833 | ID:20 | Front         | 79% | Phone:False
+15:50:17.343 | ID:1 | Front         | 91% | Phone:False
+15:50:17.343 | ID:20 | Front         | 39% | Phone:False
+15:50:17.343 | ID:19 | Unknown       | 0% | Phone:False
+15:50:17.887 | ID:1 | Front         | 93% | Phone:False
+15:50:17.887 | ID:19 | Unknown       | 0% | Phone:False
+15:50:17.887 | ID:20 | Unknown       | 0% | Phone:False
+15:50:18.449 | ID:1 | Front         | 92% | Phone:False
+15:50:18.958 | ID:1 | Front         | 93% | Phone:False
+15:50:19.473 | ID:1 | Front         | 92% | Phone:False
+15:50:19.473 | ID:22 | Unknown       | 0% | Phone:False
+15:50:20.002 | ID:1 | Front         | 92% | Phone:False
+15:50:20.002 | ID:22 | Unknown       | 0% | Phone:False
+15:50:20.002 | ID:23 | Unknown       | 0% | Phone:False
+15:50:20.559 | ID:1 | Front         | 92% | Phone:False
+15:50:20.559 | ID:23 | Unknown       | 0% | Phone:False
+15:50:20.559 | ID:25 | Look Left  <<<<< | 87% | Phone:False
+15:50:21.104 | ID:1 | Front         | 91% | Phone:False
+15:50:21.615 | ID:1 | Front         | 92% | Phone:False
+15:50:21.615 | ID:27 | Front         | 78% | Phone:False
+15:50:22.141 | ID:1 | Front         | 93% | Phone:False
+15:50:22.141 | ID:27 | Front         | 82% | Phone:False
+15:50:22.685 | ID:1 | Front         | 92% | Phone:False
+15:50:22.685 | ID:27 | Look Left  <<<<< | 89% | Phone:False
+15:50:23.198 | ID:1 | Front         | 92% | Phone:False
+15:50:23.198 | ID:27 | Unknown       | 0% | Phone:False
+15:50:23.770 | ID:1 | Front         | 92% | Phone:False
+15:50:24.285 | ID:1 | Front         | 92% | Phone:False
+15:50:24.797 | ID:1 | Front         | 92% | Phone:False
+15:50:25.356 | ID:1 | Front         | 92% | Phone:False
+15:50:25.869 | ID:1 | Front         | 93% | Phone:False
+15:50:26.385 | ID:1 | Front         | 93% | Phone:False

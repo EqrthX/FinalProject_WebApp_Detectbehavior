@@ -8,6 +8,28 @@ export const formatDuration = (seconds) => {
   return `${remainingSeconds} วินาที`;
 };
 
+/**
+ * Detection time measured by the server: the same clock as the Record page timer.
+ *
+ * Each camera saves its own summary row, so one session can have several rows.
+ * All cameras in a session run together, so we take the longest camera per
+ * session and add the sessions up (adding every camera would double the time).
+ *
+ * Returns null when any row has no recorded_seconds (saved before this
+ * feature, or before the database column was added). The caller then uses
+ * the old estimate for that group instead.
+ */
+export const recordedSecondsFromSummaries = (summaries) => {
+  if (!summaries || summaries.length === 0) return null;
+  const longestPerSession = {};
+  for (const row of summaries) {
+    if (row.recorded_seconds === null || row.recorded_seconds === undefined) return null;
+    const key = String(row.session_id ?? "no-session");
+    longestPerSession[key] = Math.max(longestPerSession[key] ?? 0, Number(row.recorded_seconds));
+  }
+  return Object.values(longestPerSession).reduce((sum, seconds) => sum + seconds, 0);
+};
+
 export const processDataTo3MinIntervals = (logs) => {
   const buckets = {};
   logs.forEach((log) => {

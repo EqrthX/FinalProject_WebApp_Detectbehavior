@@ -1,0 +1,56 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+17:48:44.583 | ID:1 | Looking down to write | 63% | Phone:False
+17:48:45.127 | ID:1 | Looking down to write | 69% | Phone:False
+17:48:45.671 | ID:1 | Looking down to write | 61% | Phone:False
+17:48:46.215 | ID:1 | Looking down to write | 69% | Phone:False
+17:48:46.759 | ID:1 | Looking down to write | 57% | Phone:False
+17:48:47.302 | ID:1 | Looking down to write | 68% | Phone:False
+17:48:47.847 | ID:1 | Looking down to write | 72% | Phone:False
+17:48:48.935 | ID:1 | Looking down to write | 75% | Phone:False
+17:48:50.023 | ID:1 | Using Phone   | 65% | Phone:False
+17:48:50.567 | ID:1 | Using Phone   | 77% | Phone:False
+17:48:51.111 | ID:1 | Using Phone   | 74% | Phone:False
+17:48:51.655 | ID:1 | Using Phone   | 72% | Phone:False
+17:48:52.199 | ID:1 | Using Phone   | 56% | Phone:False
+17:48:52.743 | ID:1 | Using Phone   | 61% | Phone:False
+17:48:53.287 | ID:1 | Using Phone   | 57% | Phone:False
+17:48:53.831 | ID:1 | Using Phone   | 52% | Phone:False
+17:48:54.375 | ID:1 | Using Phone   | 52% | Phone:False
+17:48:54.919 | ID:1 | Using Phone   | 58% | Phone:False
+17:48:55.462 | ID:1 | Using Phone   | 54% | Phone:False
+17:48:55.991 | ID:1 | Using Phone   | 55% | Phone:False
+17:48:56.503 | ID:1 | Using Phone   | 68% | Phone:False
+17:48:57.047 | ID:1 | Using Phone   | 59% | Phone:False
+17:48:57.591 | ID:1 | Using Phone   | 53% | Phone:False
+17:48:58.135 | ID:1 | Using Phone   | 63% | Phone:False
+17:48:58.679 | ID:1 | Using Phone   | 67% | Phone:False
+17:48:59.223 | ID:1 | Using Phone   | 60% | Phone:False
+17:48:59.768 | ID:1 | Using Phone   | 64% | Phone:False
+17:49:00.310 | ID:1 | Using Phone   | 66% | Phone:False
+17:49:00.855 | ID:1 | Using Phone   | 64% | Phone:False
+17:49:01.398 | ID:1 | Using Phone   | 68% | Phone:False
+17:49:01.943 | ID:1 | Using Phone   | 65% | Phone:False
+17:49:02.488 | ID:1 | Using Phone   | 56% | Phone:False
+17:49:03.031 | ID:1 | Using Phone   | 59% | Phone:False
+17:49:03.575 | ID:1 | Using Phone   | 53% | Phone:False
+17:49:04.119 | ID:1 | Using Phone   | 58% | Phone:False
+17:49:04.663 | ID:1 | Using Phone   | 63% | Phone:False
+17:49:05.191 | ID:1 | Using Phone   | 58% | Phone:False
+17:49:05.702 | ID:1 | Using Phone   | 50% | Phone:False
+17:49:06.791 | ID:1 | Using Phone   | 57% | Phone:False
+17:49:07.334 | ID:1 | Using Phone   | 55% | Phone:False
+17:49:07.879 | ID:1 | Using Phone   | 60% | Phone:False
+17:49:08.968 | ID:1 | Using Phone   | 61% | Phone:False
+17:49:09.512 | ID:1 | Using Phone   | 66% | Phone:False
+17:49:10.599 | ID:1 | Using Phone   | 56% | Phone:False
+17:49:11.687 | ID:1 | Using Phone   | 55% | Phone:False
+17:49:12.231 | ID:1 | Using Phone   | 52% | Phone:False
+17:49:12.775 | ID:1 | Using Phone   | 56% | Phone:False
+17:49:13.862 | ID:1 | Using Phone   | 65% | Phone:False
+17:49:14.391 | ID:1 | Using Phone   | 63% | Phone:False
+17:49:14.903 | ID:1 | Using Phone   | 61% | Phone:False
+17:49:15.447 | ID:1 | Using Phone   | 58% | Phone:False
+17:49:15.995 | ID:1 | Using Phone   | 63% | Phone:False
+17:49:16.535 | ID:1 | Using Phone   | 55% | Phone:False
+17:49:17.079 | ID:1 | Using Phone   | 52% | Phone:False

@@ -1,0 +1,68 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+13:24:22.418 | Looking down to write | 100%
+13:24:22.960 | Looking down to write | 100%
+13:24:23.509 | Looking down to write | 92%
+13:24:24.018 | Looking down to write | 100%
+13:24:24.565 | Looking down to write | 100%
+13:24:25.120 | Looking down to write | 55%
+13:24:25.644 | Looking down to write | 59%
+13:24:26.161 | Looking down to write | 85%
+13:24:26.705 | Using Phone          | 51%
+13:24:27.230 | Looking Away         | 80%
+13:24:27.744 | Looking down to write | 86%
+13:24:28.254 | Looking Away         | 90%
+13:24:28.756 | Looking Away         | 51%
+13:24:29.260 | Looking down to write | 100%
+13:24:29.794 | Looking down to write | 85%
+13:24:30.315 | Looking down to write | 93%
+13:24:30.844 | Looking down to write | 100%
+13:24:31.353 | Looking down to write | 88%
+13:24:31.866 | Looking down to write | 100%
+13:24:32.372 | Looking down to write | 100%
+13:24:32.893 | Looking down to write | 100%
+13:24:33.415 | Looking down to write | 100%
+13:24:33.931 | Looking down to write | 100%
+13:24:34.479 | Looking down to write | 100%
+13:24:34.994 | Looking down to write | 93%
+13:24:35.522 | Looking down to write | 100%
+13:24:36.054 | Looking down to write | 100%
+13:24:36.561 | Looking down to write | 100%
+13:24:37.117 | Looking down to write | 100%
+13:24:37.644 | Looking down to write | 100%
+13:24:38.157 | Looking down to write | 100%
+13:24:38.708 | Looking down to write | 100%
+13:24:39.244 | Looking down to write | 100%
+13:24:39.779 | Looking down to write | 100%
+13:24:40.294 | Looking down to write | 100%
+13:24:40.805 | Looking down to write | 99%
+13:24:41.318 | Looking down to write | 98%
+13:24:41.844 | Looking down to write | 100%
+13:24:42.409 | Looking down to write | 99%
+13:24:42.910 | Looking down to write | 100%
+13:24:43.429 | Looking down to write | 100%
+13:24:43.958 | Looking down to write | 100%
+13:24:44.469 | Looking down to write | 99%
+13:24:44.976 | Looking down to write | 100%
+13:24:45.479 | Looking down to write | 100%
+13:24:46.005 | Looking down to write | 100%
+13:24:46.511 | Looking down to write | 100%
+13:24:47.022 | Looking down to write | 100%
+13:24:47.556 | Looking down to write | 100%
+13:24:48.074 | Looking down to write | 100%
+13:24:48.612 | Looking down to write | 100%
+13:24:49.113 | Looking down to write | 100%
+13:24:49.655 | Looking down to write | 100%
+13:24:50.194 | Looking down to write | 100%
+13:24:50.702 | Looking down to write | 100%
+13:24:51.254 | Looking down to write | 100%
+13:24:51.794 | Looking down to write | 100%
+13:24:52.317 | Looking down to write | 100%
+13:24:52.844 | Looking down to write | 100%
+13:24:53.394 | Looking down to write | 100%
+13:24:53.944 | Looking down to write | 100%
+13:24:54.494 | Looking down to write | 100%
+13:24:55.028 | Looking down to write | 100%
+13:24:55.574 | Looking down to write | 100%
+13:24:56.111 | Looking down to write | 100%
+13:24:56.625 | Looking down to write | 100%

@@ -1,0 +1,83 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:39:35.161 | ID:1 | Looking down to write | 67% | Phone:False
+14:39:35.677 | ID:1 | Looking down to write | 64% | Phone:False
+14:39:36.194 | ID:1 | Looking down to write | 63% | Phone:False
+14:39:36.708 | ID:1 | Looking down to write | 62% | Phone:False
+14:39:37.235 | ID:1 | Looking down to write | 64% | Phone:False
+14:39:37.737 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:38.266 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:38.766 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:39.273 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:39.801 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:40.329 | ID:1 | Looking down to write | 63% | Phone:False
+14:39:40.843 | ID:1 | Looking down to write | 67% | Phone:False
+14:39:41.344 | ID:1 | Looking down to write | 70% | Phone:False
+14:39:41.865 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:42.393 | ID:1 | Looking down to write | 69% | Phone:False
+14:39:42.904 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:43.420 | ID:1 | Looking down to write | 68% | Phone:False
+14:39:43.934 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:44.441 | ID:1 | Looking down to write | 68% | Phone:False
+14:39:44.969 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:45.509 | ID:1 | Looking down to write | 67% | Phone:False
+14:39:46.041 | ID:1 | Looking down to write | 68% | Phone:False
+14:39:46.569 | ID:1 | Looking down to write | 72% | Phone:False
+14:39:47.099 | ID:1 | Looking down to write | 69% | Phone:False
+14:39:47.609 | ID:1 | Looking down to write | 69% | Phone:False
+14:39:48.113 | ID:1 | Looking down to write | 67% | Phone:False
+14:39:48.644 | ID:1 | Looking down to write | 69% | Phone:False
+14:39:49.174 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:49.675 | ID:1 | Looking down to write | 70% | Phone:False
+14:39:50.203 | ID:1 | Looking down to write | 68% | Phone:False
+14:39:50.707 | ID:1 | Looking down to write | 69% | Phone:False
+14:39:51.212 | ID:1 | Looking down to write | 71% | Phone:False
+14:39:51.716 | ID:1 | Looking down to write | 70% | Phone:False
+14:39:52.235 | ID:1 | Looking down to write | 68% | Phone:False
+14:39:52.777 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:53.280 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:53.812 | ID:1 | Looking down to write | 64% | Phone:False
+14:39:54.330 | ID:1 | Looking down to write | 62% | Phone:False
+14:39:54.844 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:55.375 | ID:1 | Looking down to write | 67% | Phone:False
+14:39:55.897 | ID:1 | Looking down to write | 64% | Phone:False
+14:39:56.407 | ID:1 | Looking down to write | 64% | Phone:False
+14:39:56.907 | ID:1 | Looking down to write | 62% | Phone:False
+14:39:57.436 | ID:1 | Looking down to write | 65% | Phone:False
+14:39:57.946 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:58.472 | ID:1 | Looking down to write | 66% | Phone:False
+14:39:59.000 | ID:1 | Looking down to write | 70% | Phone:False
+14:39:59.513 | ID:1 | Looking down to write | 68% | Phone:False
+14:40:00.014 | ID:1 | Looking down to write | 63% | Phone:False
+14:40:00.537 | ID:1 | Looking down to write | 63% | Phone:False
+14:40:01.065 | ID:1 | Looking down to write | 62% | Phone:False
+14:40:01.575 | ID:1 | Looking down to write | 59% | Phone:False
+14:40:02.077 | ID:1 | Looking down to write | 59% | Phone:False
+14:40:02.594 | ID:1 | Looking down to write | 60% | Phone:False
+14:40:03.114 | ID:1 | Looking down to write | 59% | Phone:False
+14:40:03.645 | ID:1 | Looking down to write | 56% | Phone:False
+14:40:04.173 | ID:1 | Looking down to write | 62% | Phone:False
+14:40:04.681 | ID:1 | Looking down to write | 55% | Phone:False
+14:40:05.206 | ID:1 | Looking down to write | 59% | Phone:False
+14:40:05.707 | ID:1 | Looking down to write | 61% | Phone:False
+14:40:06.209 | ID:1 | Looking down to write | 64% | Phone:False
+14:40:06.713 | ID:1 | Looking down to write | 63% | Phone:False
+14:40:07.242 | ID:1 | Looking down to write | 61% | Phone:False
+14:40:07.773 | ID:1 | Looking down to write | 59% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 64 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 64 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

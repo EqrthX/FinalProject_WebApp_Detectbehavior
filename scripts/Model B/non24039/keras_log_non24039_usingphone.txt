@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+16:21:01.100 | Looking Away         | 64%
+16:21:01.672 | Looking Away         | 55%
+16:21:02.215 | Looking down to write | 84%
+16:21:02.760 | Looking down to write | 87%
+16:21:03.309 | Looking down to write | 49%
+16:21:03.871 | Looking Away         | 68%
+16:21:04.434 | Looking down to write | 89%
+16:21:04.986 | Looking down to write | 95%
+16:21:05.540 | Looking Away         | 95%
+16:21:06.082 | Looking at the board | 72%
+16:21:06.629 | Looking Away         | 89%
+16:21:07.165 | Looking down to write | 66%
+16:21:07.715 | Looking Away         | 70%
+16:21:08.255 | Looking down to write | 94%
+16:21:08.800 | Looking down to write | 95%
+16:21:09.358 | Looking down to write | 95%
+16:21:09.903 | Looking Away         | 54%
+16:21:10.452 | Looking Away         | 75%
+16:21:10.995 | Looking Away         | 77%
+16:21:11.533 | Looking down to write | 70%
+16:21:12.079 | Looking at the board | 59%
+16:21:12.633 | Looking Away         | 90%
+16:21:13.182 | Looking Away         | 74%
+16:21:13.721 | Looking Away         | 50%
+16:21:14.266 | Looking Away         | 51%
+16:21:14.812 | Looking Away         | 76%
+16:21:15.347 | Looking Away         | 74%
+16:21:15.911 | Looking Away         | 63%
+16:21:16.452 | Looking Away         | 84%
+16:21:16.991 | Looking Away         | 51%
+16:21:17.538 | Looking Away         | 59%
+16:21:18.080 | Looking down to write | 96%
+16:21:18.643 | Looking down to write | 59%
+16:21:19.183 | Looking at the board | 48%
+16:21:19.746 | Looking Away         | 67%
+16:21:20.287 | Looking down to write | 78%
+16:21:20.831 | Looking down to write | 81%
+16:21:21.373 | Looking Away         | 48%
+16:21:21.917 | Looking Away         | 98%
+16:21:22.460 | Looking Away         | 65%
+16:21:23.003 | Looking Away         | 98%
+16:21:23.545 | Looking Away         | 91%
+16:21:24.084 | Looking Away         | 98%
+16:21:24.628 | Looking Away         | 94%
+16:21:25.183 | Looking Away         | 76%
+16:21:25.732 | Looking at the board | 93%
+16:21:26.291 | Looking Away         | 86%
+16:21:26.831 | Looking Away         | 95%
+16:21:27.381 | Looking at the board | 81%
+16:21:27.918 | Looking at the board | 57%
+16:21:28.483 | Looking down to write | 96%
+16:21:29.030 | Looking down to write | 91%
+16:21:29.599 | Looking at the board | 54%
+16:21:30.146 | Looking at the board | 50%
+16:21:30.700 | Looking down to write | 72%
+16:21:31.269 | Looking down to write | 67%
+16:21:31.813 | Looking down to write | 93%
+16:21:32.359 | Looking down to write | 48%
+16:21:32.912 | Looking Away         | 92%
+16:21:33.460 | Looking Away         | 81%
+16:21:33.998 | Looking Away         | 97%
+16:21:34.566 | Looking Away         | 70%
+16:21:35.122 | Looking Away         | 82%

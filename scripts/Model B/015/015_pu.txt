@@ -1,0 +1,62 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+15:10:14.125 | Looking at t...      | 96%
+15:10:14.644 | Looking at t...      | 100%
+15:10:15.236 | Looking at t...      | 97%
+15:10:15.738 | Looking at t...      | 79%
+15:10:16.309 | Using Phone          | 81%
+15:10:16.811 | Looking at t...      | 100%
+15:10:17.382 | Looking at t...      | 100%
+15:10:17.894 | Looking at t...      | 100%
+15:10:18.398 | Looking at t...      | 100%
+15:10:18.899 | Looking at t...      | 100%
+15:10:19.400 | Looking at t...      | 91%
+15:10:19.972 | Using Phone          | 93%
+15:10:20.542 | Using Phone          | 97%
+15:10:21.049 | Looking at t...      | 81%
+15:10:21.553 | Using Phone          | 75%
+15:10:22.121 | Using Phone          | 96%
+15:10:22.699 | Using Phone          | 80%
+15:10:23.276 | Using Phone          | 86%
+15:10:23.782 | Using Phone          | 54%
+15:10:24.353 | Using Phone          | 100%
+15:10:24.925 | Using Phone          | 100%
+15:10:25.490 | Using Phone          | 83%
+15:10:26.051 | Using Phone          | 100%
+15:10:26.618 | Using Phone          | 98%
+15:10:27.196 | Looking at t...      | 98%
+15:10:27.768 | Looking at t...      | 78%
+15:10:28.347 | Using Phone          | 55%
+15:10:28.935 | Using Phone          | 97%
+15:10:29.511 | Using Phone          | 51%
+15:10:30.019 | Using Phone          | 89%
+15:10:30.597 | Using Phone          | 57%
+15:10:31.159 | Looking at t...      | 90%
+15:10:31.732 | Looking at t...      | 100%
+15:10:32.244 | Using Phone          | 99%
+15:10:32.815 | Using Phone          | 94%
+15:10:33.331 | Using Phone          | 100%
+15:10:33.833 | Using Phone          | 99%
+15:10:34.418 | Looking at t...      | 99%
+15:10:34.980 | Looking at t...      | 100%
+15:10:35.547 | Looking at t...      | 89%
+15:10:36.122 | Looking at t...      | 58%
+15:10:36.705 | Looking at t...      | 93%
+15:10:37.280 | Looking at t...      | 84%
+15:10:37.783 | Looking at t...      | 100%
+15:10:38.360 | Looking at t...      | 100%
+15:10:38.931 | Looking Away         | 50%
+15:10:39.500 | Looking Away         | 73%
+15:10:40.074 | Looking at t...      | 87%
+15:10:40.581 | Looking at t...      | 99%
+15:10:41.151 | Using Phone          | 74%
+15:10:41.722 | Using Phone          | 90%
+15:10:42.298 | Using Phone          | 95%
+15:10:42.812 | Using Phone          | 49%
+15:10:43.391 | Looking at t...      | 96%
+15:10:43.964 | Using Phone          | 99%
+15:10:44.538 | Using Phone          | 98%
+15:10:45.041 | Using Phone          | 56%
+15:10:45.609 | Looking at t...      | 51%
+15:10:46.192 | Using Phone          | 84%
+15:10:46.696 | Using Phone          | 92%

@@ -1,0 +1,6 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+17:19:04.597 | Looking at the board | 97%
+17:19:05.172 | Looking at the board | 93%
+17:19:05.735 | Looking at the board | 97%
+17:19:06.274 | Looking at the board | 99%

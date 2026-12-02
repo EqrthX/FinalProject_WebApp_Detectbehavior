@@ -1,0 +1,37 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:49:49.730 | ID:1 | Looking at the board | 81% | Phone:False
+13:49:57.078 | ID:2 | Looking Away  | 73% | Phone:False
+13:49:57.606 | ID:2 | Looking Away  | 69% | Phone:False
+13:49:58.150 | ID:2 | Looking Away  | 72% | Phone:False
+13:49:58.678 | ID:2 | Looking Away  | 58% | Phone:False
+13:49:59.206 | ID:2 | Looking Away  | 54% | Phone:False
+13:49:59.719 | ID:2 | Looking Away  | 62% | Phone:False
+13:50:00.246 | ID:2 | Looking Away  | 63% | Phone:False
+13:50:00.774 | ID:2 | Looking Away  | 52% | Phone:False
+13:50:02.375 | ID:2 | Looking Away  | 50% | Phone:False
+13:50:07.655 | ID:4 | Looking Away  | 60% | Phone:False
+13:50:08.182 | ID:4 | Looking Away  | 63% | Phone:False
+13:50:08.710 | ID:4 | Looking Away  | 70% | Phone:False
+13:50:09.255 | ID:4 | Looking Away  | 65% | Phone:False
+13:50:09.782 | ID:4 | Looking Away  | 68% | Phone:False
+13:50:10.310 | ID:4 | Looking Away  | 68% | Phone:False
+13:50:10.823 | ID:4 | Looking Away  | 68% | Phone:False
+13:50:11.350 | ID:4 | Looking Away  | 62% | Phone:False
+13:50:11.878 | ID:4 | Looking Away  | 65% | Phone:False
+13:50:12.950 | ID:4 | Looking Away  | 54% | Phone:False
+13:50:13.478 | ID:4 | Looking Away  | 54% | Phone:False
+13:50:14.022 | ID:4 | Looking Away  | 54% | Phone:False
+13:50:14.550 | ID:4 | Looking Away  | 52% | Phone:False
+13:50:15.079 | ID:4 | Looking Away  | 51% | Phone:False
+13:50:16.118 | ID:4 | Looking Away  | 57% | Phone:False
+13:50:16.646 | ID:4 | Looking at the board | 79% | Phone:False
+13:50:17.191 | ID:4 | Looking at the board | 79% | Phone:False
+13:50:17.718 | ID:4 | Looking at the board | 82% | Phone:False
+13:50:18.790 | ID:4 | Looking at the board | 60% | Phone:False
+13:50:19.318 | ID:4 | Looking at the board | 72% | Phone:False
+13:50:19.846 | ID:4 | Looking at the board | 71% | Phone:False
+13:50:20.887 | ID:4 | Looking at the board | 81% | Phone:False
+13:50:21.414 | ID:4 | Looking at the board | 76% | Phone:False
+13:50:21.958 | ID:4 | Looking at the board | 75% | Phone:False
+13:50:22.486 | ID:4 | Looking at the board | 78% | Phone:False

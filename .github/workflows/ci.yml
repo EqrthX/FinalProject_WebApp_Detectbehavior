@@ -1,0 +1,69 @@
+# Runs on every push and pull request. A red ❌ on GitHub means something broke;
+# click it to see which step failed and why. Free for public and private repos
+# (private repos get 2,000 minutes a month; one run takes about 2-3 minutes).
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+
+# A newer push to the same branch cancels the older, still-running check.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend tests (FastAPI)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11" # same as venv311 on the classroom PC
+          cache: pip
+          cache-dependency-path: server/requirements-ci.txt
+
+      - name: Install test packages
+        run: pip install -r requirements-ci.txt
+
+      - name: Run tests
+        # No real camera, model or database: the tests use fakes.
+        run: python -X utf8 -B -m unittest discover -s tests -v
+
+  frontend:
+    name: Frontend lint + build (React)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: client
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: client/package-lock.json
+
+      - name: Install packages (exact versions from package-lock.json)
+        run: npm ci
+
+      - name: Lint
+        # Errors fail the check; warnings are shown but allowed.
+        run: npx eslint .
+
+      - name: Build
+        # Catches broken imports, missing files and syntax errors before deploy.
+        run: npm run build

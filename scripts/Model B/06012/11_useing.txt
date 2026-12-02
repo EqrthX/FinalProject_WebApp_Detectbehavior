@@ -1,0 +1,63 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+13:45:38.292 | Looking Away         | 100%
+13:45:38.822 | Looking Away         | 100%
+13:45:39.394 | Looking Away         | 100%
+13:45:39.971 | Looking Away         | 100%
+13:45:40.535 | Looking Away         | 100%
+13:45:41.039 | Looking Away         | 100%
+13:45:41.542 | Looking Away         | 100%
+13:45:42.113 | Looking Away         | 100%
+13:45:42.624 | Looking Away         | 100%
+13:45:43.190 | Looking Away         | 100%
+13:45:43.742 | Looking Away         | 100%
+13:45:44.306 | Looking Away         | 100%
+13:45:44.873 | Looking Away         | 100%
+13:45:45.404 | Looking Away         | 100%
+13:45:45.969 | Looking Away         | 100%
+13:45:46.548 | Looking Away         | 100%
+13:45:47.121 | Looking Away         | 100%
+13:45:47.632 | Looking Away         | 100%
+13:45:48.139 | Looking Away         | 100%
+13:45:48.685 | Looking Away         | 100%
+13:45:49.250 | Looking Away         | 100%
+13:45:49.825 | Looking Away         | 100%
+13:45:50.330 | Looking Away         | 100%
+13:45:50.906 | Looking Away         | 100%
+13:45:51.475 | Looking Away         | 100%
+13:45:52.047 | Looking Away         | 100%
+13:45:52.553 | Looking Away         | 100%
+13:45:53.115 | Looking Away         | 100%
+13:45:53.663 | Looking Away         | 100%
+13:45:54.239 | Looking Away         | 100%
+13:45:54.818 | Looking Away         | 100%
+13:45:55.396 | Looking Away         | 100%
+13:45:55.971 | Looking Away         | 100%
+13:45:56.546 | Looking Away         | 100%
+13:45:57.099 | Looking Away         | 100%
+13:45:57.681 | Looking Away         | 100%
+13:45:58.246 | Looking Away         | 99%
+13:45:58.824 | Looking Away         | 100%
+13:45:59.396 | Looking Away         | 100%
+13:45:59.897 | Looking Away         | 100%
+13:46:00.406 | Looking Away         | 100%
+13:46:00.982 | Looking Away         | 100%
+13:46:01.548 | Looking Away         | 100%
+13:46:02.050 | Looking Away         | 100%
+13:46:02.624 | Looking Away         | 88%
+13:46:03.189 | Looking at t...      | 74%
+13:46:03.765 | Looking Away         | 73%
+13:46:04.330 | Looking at t...      | 98%
+13:46:04.905 | Looking at t...      | 77%
+13:46:05.480 | Looking Away         | 88%
+13:46:06.047 | Looking at t...      | 59%
+13:46:06.560 | Looking Away         | 70%
+13:46:07.134 | Looking at t...      | 53%
+13:46:07.701 | Looking Away         | 86%
+13:46:08.272 | Looking Away         | 83%
+13:46:08.846 | Looking at t...      | 70%
+13:46:09.431 | Looking Away         | 51%
+13:46:10.001 | Looking Away         | 77%
+13:46:10.579 | Looking Away         | 66%
+13:46:11.148 | Looking at t...      | 88%
+13:46:11.710 | Looking at t...      | 50%

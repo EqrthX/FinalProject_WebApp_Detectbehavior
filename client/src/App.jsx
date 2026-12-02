@@ -17,6 +17,7 @@ import SummarizePage from "./pages/user/SummarizePage.jsx";
 import ResultsPage from "./pages/user/ResultsPage.jsx";
 
 import { Toaster } from "react-hot-toast";
+import ProtectedRoute from "./components/ProtectedRoute.jsx";
 
 
 function App() {
@@ -27,20 +28,25 @@ function App() {
         <Route path="/" element={<LoginPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
         <Route path="/reset-password" element={<ResetPasswordPage />} />
-        {/* User */}
-        <Route path="/user/Homepage" element={<HomePage />} />
-        <Route path="/user/TeachingSchedule" element={<TeachingSchedule />} />
-        <Route path="/user/Record/:subjectId/:group" element={<Record />} />
-        <Route path="/user/summarize/:subjectId/:group" element={<SummarizePage />} />
-        <Route path="/user/ResultsPage" element={<ResultsPage />} />
+        {/* User: logged-in teachers only */}
+        <Route element={<ProtectedRoute allow={["teacher"]} />}>
+          <Route path="/user/Homepage" element={<HomePage />} />
+          <Route path="/user/TeachingSchedule" element={<TeachingSchedule />} />
+          <Route path="/user/Record/:subjectId/:group" element={<Record />} />
+          <Route path="/user/summarize/:subjectId/:group" element={<SummarizePage />} />
+          <Route path="/user/ResultsPage" element={<ResultsPage />} />
+        </Route>
 
-        <Route path="/admin/AdminHomePage" element={<AdminHomePage />} />
-        <Route path="/admin/AdminTeachingschedule" element={<AdminTeachingschedule />} />
-        <Route path="/admin/AdminTeachers" element={<AdminTeachers />} />
-        <Route path="/admin/AdminClassRoom/:id" element={<AdminClassRoom />} />
+        {/* Admin: logged-in admins only */}
+        <Route element={<ProtectedRoute allow={["admin"]} />}>
+          <Route path="/admin/AdminHomePage" element={<AdminHomePage />} />
+          <Route path="/admin/AdminTeachingschedule" element={<AdminTeachingschedule />} />
+          <Route path="/admin/AdminTeachers" element={<AdminTeachers />} />
+          <Route path="/admin/AdminClassRoom/:id" element={<AdminClassRoom />} />
+        </Route>
 
-
-
+        {/* Unknown URL -> login page */}
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>
   );

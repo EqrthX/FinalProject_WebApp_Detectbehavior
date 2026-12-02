@@ -1,0 +1,64 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:52:25.669 | ID:1 | Looking at the board | 86% | Phone:False
+15:52:26.182 | ID:1 | Looking at the board | 85% | Phone:False
+15:52:26.726 | ID:1 | Looking at the board | 85% | Phone:False
+15:52:27.270 | ID:1 | Looking at the board | 83% | Phone:False
+15:52:27.814 | ID:1 | Looking Away  | 87% | Phone:False
+15:52:28.358 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:28.902 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:29.446 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:29.990 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:30.534 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:31.078 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:31.622 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:32.166 | ID:1 | Looking Away  | 85% | Phone:False
+15:52:32.710 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:33.254 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:33.798 | ID:1 | Looking Away  | 81% | Phone:False
+15:52:34.342 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:34.886 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:35.430 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:35.974 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:36.518 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:37.062 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:37.606 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:38.149 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:38.678 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:39.191 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:39.734 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:40.278 | ID:1 | Looking Away  | 75% | Phone:False
+15:52:40.823 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:41.366 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:41.910 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:42.454 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:42.999 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:43.542 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:44.086 | ID:1 | Looking Away  | 84% | Phone:False
+15:52:44.630 | ID:1 | Looking Away  | 81% | Phone:False
+15:52:45.174 | ID:1 | Looking Away  | 81% | Phone:False
+15:52:45.718 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:46.262 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:46.806 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:47.350 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:47.878 | ID:1 | Looking Away  | 81% | Phone:False
+15:52:48.390 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:48.934 | ID:1 | Looking Away  | 77% | Phone:False
+15:52:49.479 | ID:1 | Looking Away  | 76% | Phone:False
+15:52:50.022 | ID:1 | Looking Away  | 76% | Phone:False
+15:52:50.566 | ID:1 | Looking Away  | 78% | Phone:False
+15:52:51.111 | ID:1 | Looking Away  | 76% | Phone:False
+15:52:51.654 | ID:1 | Looking Away  | 77% | Phone:False
+15:52:52.198 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:52.742 | ID:1 | Looking Away  | 83% | Phone:False
+15:52:53.286 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:53.830 | ID:1 | Looking Away  | 81% | Phone:False
+15:52:54.374 | ID:1 | Looking Away  | 82% | Phone:False
+15:52:54.918 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:55.462 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:56.006 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:56.534 | ID:1 | Looking Away  | 76% | Phone:False
+15:52:57.046 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:57.590 | ID:1 | Looking Away  | 79% | Phone:False
+15:52:58.134 | ID:1 | Looking Away  | 80% | Phone:False
+15:52:58.678 | ID:1 | Looking Away  | 82% | Phone:False

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect } from "react";
 import AdminNavbar from "../../components/AdminNavbar";
 import { Pagination, Select } from "antd";
 import toast, { Toaster } from "react-hot-toast";

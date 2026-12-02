@@ -1,0 +1,80 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:30:47.008 | ID:1 | Using Phone           | 87% | Phone:True
+15:30:47.537 | ID:1 | Using Phone           | 84% | Phone:False
+15:30:48.037 | ID:1 | Using Phone           | 82% | Phone:False
+15:30:48.566 | ID:1 | Using Phone           | 81% | Phone:False
+15:30:49.069 | ID:1 | Using Phone           | 82% | Phone:False
+15:30:49.572 | ID:1 | Using Phone           | 82% | Phone:True
+15:30:50.073 | ID:1 | Using Phone           | 84% | Phone:False
+15:30:50.606 | ID:1 | Using Phone           | 80% | Phone:False
+15:30:51.140 | ID:1 | Using Phone           | 79% | Phone:True
+15:30:51.650 | ID:1 | Using Phone           | 79% | Phone:True
+15:30:52.179 | ID:1 | Using Phone           | 80% | Phone:True
+15:30:52.710 | ID:1 | Using Phone           | 82% | Phone:False
+15:30:53.242 | ID:1 | Using Phone           | 82% | Phone:True
+15:30:53.772 | ID:1 | Using Phone           | 79% | Phone:False
+15:30:54.308 | ID:1 | Using Phone           | 84% | Phone:True
+15:30:54.810 | ID:1 | Using Phone           | 84% | Phone:False
+15:30:55.311 | ID:1 | Using Phone           | 81% | Phone:True
+15:30:55.828 | ID:1 | Using Phone           | 80% | Phone:True
+15:30:56.340 | ID:1 | Using Phone           | 82% | Phone:True
+15:30:56.843 | ID:1 | Using Phone           | 84% | Phone:False
+15:30:57.364 | ID:1 | Using Phone           | 83% | Phone:True
+15:30:57.876 | ID:1 | Using Phone           | 82% | Phone:True
+15:30:58.377 | ID:1 | Using Phone           | 81% | Phone:False
+15:30:58.878 | ID:1 | Using Phone           | 82% | Phone:True
+15:30:59.409 | ID:1 | Using Phone           | 84% | Phone:True
+15:30:59.940 | ID:1 | Using Phone           | 85% | Phone:True
+15:31:00.452 | ID:1 | Using Phone           | 85% | Phone:False
+15:31:00.953 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:01.468 | ID:1 | Using Phone           | 79% | Phone:True
+15:31:01.998 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:02.514 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:03.030 | ID:1 | Using Phone           | 82% | Phone:True
+15:31:03.560 | ID:1 | Using Phone           | 79% | Phone:True
+15:31:04.076 | ID:1 | Using Phone           | 76% | Phone:True
+15:31:04.621 | ID:1 | Using Phone           | 78% | Phone:True
+15:31:05.140 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:05.654 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:06.171 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:06.673 | ID:1 | Using Phone           | 84% | Phone:True
+15:31:07.178 | ID:1 | Using Phone           | 79% | Phone:True
+15:31:07.679 | ID:1 | Using Phone           | 78% | Phone:True
+15:31:08.195 | ID:1 | Using Phone           | 78% | Phone:True
+15:31:08.709 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:09.223 | ID:1 | Using Phone           | 82% | Phone:False
+15:31:09.739 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:10.270 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:10.772 | ID:1 | Using Phone           | 79% | Phone:True
+15:31:11.284 | ID:1 | Using Phone           | 78% | Phone:True
+15:31:11.819 | ID:1 | Using Phone           | 80% | Phone:True
+15:31:12.351 | ID:1 | Using Phone           | 79% | Phone:True
+15:31:12.868 | ID:1 | Using Phone           | 83% | Phone:False
+15:31:13.379 | ID:1 | Using Phone           | 82% | Phone:False
+15:31:13.897 | ID:1 | Using Phone           | 82% | Phone:True
+15:31:14.409 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:14.910 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:15.424 | ID:1 | Using Phone           | 81% | Phone:True
+15:31:15.940 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:16.448 | ID:1 | Using Phone           | 83% | Phone:True
+15:31:16.948 | ID:1 | Using Phone           | 82% | Phone:True
+15:31:17.480 | ID:1 | Using Phone           | 80% | Phone:False
+15:31:18.011 | ID:1 | Using Phone           | 77% | Phone:True
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 0 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 61 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 61 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 0.00% | ไม่ตั้งใจเรียน 100.00%
+==================================================

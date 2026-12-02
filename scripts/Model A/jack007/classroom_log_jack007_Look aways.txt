@@ -1,0 +1,74 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:51:31.166 | ID:1 | Looking Away          | 76% | Phone:False
+13:51:31.866 | ID:1 | Looking Away          | 76% | Phone:False
+13:51:32.397 | ID:1 | Looking Away          | 72% | Phone:False
+13:51:32.927 | ID:1 | Looking Away          | 77% | Phone:False
+13:51:33.457 | ID:1 | Looking Away          | 76% | Phone:False
+13:51:33.995 | ID:1 | Looking Away          | 78% | Phone:False
+13:51:34.523 | ID:1 | Looking Away          | 73% | Phone:False
+13:51:35.054 | ID:1 | Looking Away          | 73% | Phone:False
+13:51:35.558 | ID:1 | Looking Away          | 68% | Phone:False
+13:51:36.059 | ID:1 | Looking Away          | 77% | Phone:False
+13:51:36.589 | ID:1 | Looking Away          | 75% | Phone:False
+13:51:37.119 | ID:1 | Looking Away          | 68% | Phone:False
+13:51:37.633 | ID:1 | Looking Away          | 70% | Phone:False
+13:51:38.155 | ID:1 | Looking Away          | 64% | Phone:False
+13:51:38.663 | ID:1 | Looking Away          | 71% | Phone:False
+13:51:39.164 | ID:1 | Looking Away          | 73% | Phone:False
+13:51:39.692 | ID:1 | Looking Away          | 72% | Phone:False
+13:51:40.223 | ID:1 | Looking Away          | 62% | Phone:False
+13:51:40.731 | ID:1 | Looking Away          | 63% | Phone:False
+13:51:41.234 | ID:1 | Looking Away          | 63% | Phone:False
+13:51:41.755 | ID:1 | Looking Away          | 63% | Phone:False
+13:51:42.282 | ID:1 | Looking Away          | 71% | Phone:False
+13:51:42.796 | ID:1 | Looking Away          | 70% | Phone:False
+13:51:43.301 | ID:1 | Looking Away          | 73% | Phone:False
+13:51:43.819 | ID:1 | Looking Away          | 67% | Phone:False
+13:51:44.331 | ID:1 | Looking Away          | 63% | Phone:False
+13:51:44.834 | ID:1 | Looking Away          | 71% | Phone:False
+13:51:45.355 | ID:1 | Looking Away          | 70% | Phone:False
+13:51:45.861 | ID:1 | Looking Away          | 77% | Phone:False
+13:51:46.395 | ID:1 | Looking Away          | 72% | Phone:False
+13:51:46.923 | ID:1 | Looking Away          | 58% | Phone:False
+13:51:47.453 | ID:1 | Looking Away          | 56% | Phone:False
+13:51:47.968 | ID:1 | Looking Away          | 52% | Phone:False
+13:51:48.496 | ID:1 | Looking Away          | 53% | Phone:False
+13:51:48.997 | ID:7 | Looking Away          | 65% | Phone:False
+13:51:49.513 | ID:7 | Looking Away          | 66% | Phone:False
+13:51:50.030 | ID:7 | Looking Away          | 72% | Phone:False
+13:51:50.531 | ID:7 | Looking Away          | 64% | Phone:False
+13:51:51.067 | ID:7 | Looking Away          | 67% | Phone:False
+13:51:51.595 | ID:7 | Looking Away          | 59% | Phone:False
+13:51:52.124 | ID:7 | Looking Away          | 61% | Phone:False
+13:51:52.667 | ID:7 | Looking Away          | 59% | Phone:False
+13:51:53.195 | ID:7 | Looking Away          | 56% | Phone:False
+13:51:53.733 | ID:7 | Looking Away          | 52% | Phone:False
+13:51:54.235 | ID:7 | Looking Away          | 50% | Phone:False
+13:51:54.763 | ID:7 | Looking Away          | 52% | Phone:False
+13:51:55.263 | ID:7 | Looking Away          | 52% | Phone:False
+13:51:55.793 | ID:7 | Looking Away          | 53% | Phone:False
+13:51:56.306 | ID:7 | Looking Away          | 59% | Phone:False
+13:51:56.827 | ID:7 | Looking Away          | 59% | Phone:False
+13:51:57.367 | ID:7 | Looking Away          | 62% | Phone:False
+13:51:57.867 | ID:7 | Looking Away          | 54% | Phone:False
+13:51:57.867 | ID:18 | Looking Away          | 50% | Phone:False
+13:51:58.397 | ID:7 | Looking at the board  | 63% | Phone:False
+13:51:58.927 | ID:7 | Looking Away          | 58% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 1 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 1 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 54 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 54 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 1.82% | ไม่ตั้งใจเรียน 98.18%
+==================================================

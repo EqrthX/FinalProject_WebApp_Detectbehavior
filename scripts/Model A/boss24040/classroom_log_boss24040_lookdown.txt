@@ -1,0 +1,39 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+17:10:52.086 | ID:1 | Using Phone   | 75% | Phone:False
+17:10:52.630 | ID:1 | Using Phone   | 67% | Phone:False
+17:10:53.173 | ID:1 | Using Phone   | 60% | Phone:False
+17:10:55.350 | ID:4 | Looking at the board | 55% | Phone:False
+17:10:55.893 | ID:4 | Looking at the board | 58% | Phone:False
+17:10:56.437 | ID:4 | Looking Away  | 68% | Phone:False
+17:11:03.462 | ID:6 | Looking down to write | 55% | Phone:False
+17:11:04.006 | ID:6 | Looking down to write | 53% | Phone:False
+17:11:05.094 | ID:6 | Looking down to write | 62% | Phone:False
+17:11:05.638 | ID:6 | Looking down to write | 55% | Phone:False
+17:11:06.182 | ID:6 | Looking down to write | 52% | Phone:False
+17:11:06.726 | ID:6 | Looking down to write | 52% | Phone:False
+17:11:07.270 | ID:6 | Looking down to write | 66% | Phone:False
+17:11:08.358 | ID:6 | Looking down to write | 51% | Phone:False
+17:11:12.118 | ID:8 | Looking down to write | 67% | Phone:False
+17:11:12.662 | ID:8 | Looking down to write | 70% | Phone:False
+17:11:13.205 | ID:8 | Looking down to write | 69% | Phone:False
+17:11:13.749 | ID:8 | Looking down to write | 69% | Phone:False
+17:11:14.294 | ID:8 | Looking down to write | 64% | Phone:False
+17:11:14.838 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:15.382 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:15.926 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:16.470 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:17.013 | ID:8 | Looking down to write | 69% | Phone:False
+17:11:17.558 | ID:8 | Looking down to write | 67% | Phone:False
+17:11:18.102 | ID:8 | Looking down to write | 69% | Phone:False
+17:11:18.645 | ID:8 | Looking down to write | 70% | Phone:False
+17:11:19.190 | ID:8 | Looking down to write | 74% | Phone:False
+17:11:19.734 | ID:8 | Looking down to write | 69% | Phone:False
+17:11:20.278 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:20.805 | ID:8 | Looking down to write | 68% | Phone:False
+17:11:21.317 | ID:8 | Looking down to write | 70% | Phone:False
+17:11:21.861 | ID:8 | Looking down to write | 67% | Phone:False
+17:11:22.406 | ID:8 | Looking down to write | 66% | Phone:False
+17:11:22.949 | ID:8 | Looking down to write | 67% | Phone:False
+17:11:23.493 | ID:8 | Looking down to write | 64% | Phone:False
+17:11:24.037 | ID:8 | Looking down to write | 60% | Phone:False

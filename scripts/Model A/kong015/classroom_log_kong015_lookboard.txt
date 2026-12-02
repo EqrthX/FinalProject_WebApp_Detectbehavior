@@ -1,0 +1,76 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:08:13.560 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:14.065 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:14.581 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:15.082 | ID:1 | Looking Away          | 55% | Phone:False
+15:08:15.599 | ID:1 | Looking Away          | 54% | Phone:False
+15:08:16.111 | ID:1 | Looking at the board  | 81% | Phone:False
+15:08:16.615 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:17.117 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:17.632 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:18.144 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:18.674 | ID:1 | Looking at the board  | 80% | Phone:False
+15:08:19.680 | ID:1 | Looking Away          | 83% | Phone:False
+15:08:20.215 | ID:1 | Looking Away          | 87% | Phone:False
+15:08:20.744 | ID:1 | Looking at the board  | 70% | Phone:False
+15:08:20.744 | ID:2 | Looking Away          | 67% | Phone:False
+15:08:21.279 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:21.807 | ID:1 | Looking at the board  | 85% | Phone:False
+15:08:22.336 | ID:1 | Looking at the board  | 86% | Phone:False
+15:08:22.847 | ID:1 | Looking at the board  | 85% | Phone:False
+15:08:23.384 | ID:1 | Looking at the board  | 73% | Phone:False
+15:08:23.903 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:24.447 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:24.975 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:25.503 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:26.047 | ID:1 | Looking at the board  | 80% | Phone:False
+15:08:26.575 | ID:1 | Looking at the board  | 77% | Phone:False
+15:08:27.076 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:27.616 | ID:1 | Looking at the board  | 80% | Phone:False
+15:08:28.144 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:29.215 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:29.716 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:30.240 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:30.767 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:31.285 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:31.815 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:32.336 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:32.844 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:33.360 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:33.878 | ID:1 | Looking at the board  | 62% | Phone:False
+15:08:34.384 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:34.912 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:35.952 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:36.481 | ID:1 | Looking at the board  | 77% | Phone:False
+15:08:37.012 | ID:1 | Looking at the board  | 81% | Phone:False
+15:08:37.552 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:38.075 | ID:1 | Looking at the board  | 82% | Phone:False
+15:08:38.577 | ID:1 | Looking at the board  | 84% | Phone:False
+15:08:39.105 | ID:1 | Looking at the board  | 83% | Phone:False
+15:08:41.182 | ID:4 | Looking at the board  | 84% | Phone:False
+15:08:41.713 | ID:4 | Looking at the board  | 83% | Phone:False
+15:08:42.213 | ID:4 | Looking at the board  | 82% | Phone:False
+15:08:42.719 | ID:4 | Looking at the board  | 84% | Phone:False
+15:08:43.246 | ID:4 | Looking at the board  | 83% | Phone:False
+15:08:43.777 | ID:4 | Looking at the board  | 83% | Phone:False
+15:08:44.287 | ID:4 | Looking at the board  | 77% | Phone:False
+15:08:44.810 | ID:4 | Looking at the board  | 84% | Phone:False
+15:08:45.311 | ID:4 | Looking at the board  | 62% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 52 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 52 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 5 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 5 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 91.23% | ไม่ตั้งใจเรียน 8.77%
+==================================================

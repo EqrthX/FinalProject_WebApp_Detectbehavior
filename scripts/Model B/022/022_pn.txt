@@ -1,0 +1,60 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+14:32:25.743 | Looking at t...      | 95%
+14:32:26.259 | Looking at t...      | 91%
+14:32:26.821 | Looking at t...      | 98%
+14:32:27.397 | Looking at t...      | 94%
+14:32:27.985 | Looking at t...      | 95%
+14:32:28.553 | Looking at t...      | 93%
+14:32:29.056 | Looking at t...      | 98%
+14:32:29.630 | Looking at t...      | 99%
+14:32:30.138 | Looking at t...      | 99%
+14:32:30.638 | Looking at t...      | 99%
+14:32:31.199 | Looking at t...      | 99%
+14:32:31.780 | Using Phone          | 74%
+14:32:32.336 | Using Phone          | 98%
+14:32:32.843 | Using Phone          | 99%
+14:32:33.414 | Using Phone          | 86%
+14:32:33.922 | Using Phone          | 59%
+14:32:34.500 | Looking Away         | 76%
+14:32:35.067 | Looking Away         | 66%
+14:32:35.569 | Using Phone          | 66%
+14:32:36.077 | Using Phone          | 83%
+14:32:36.585 | Looking Away         | 80%
+14:32:37.163 | Using Phone          | 58%
+14:32:37.734 | Using Phone          | 85%
+14:32:38.239 | Using Phone          | 100%
+14:32:38.742 | Using Phone          | 98%
+14:32:39.306 | Using Phone          | 96%
+14:32:39.892 | Using Phone          | 100%
+14:32:40.455 | Using Phone          | 100%
+14:32:41.034 | Using Phone          | 100%
+14:32:41.605 | Using Phone          | 100%
+14:32:42.180 | Using Phone          | 100%
+14:32:42.745 | Using Phone          | 100%
+14:32:43.256 | Using Phone          | 100%
+14:32:43.823 | Using Phone          | 100%
+14:32:44.327 | Using Phone          | 100%
+14:32:44.894 | Using Phone          | 91%
+14:32:45.405 | Looking Away         | 99%
+14:32:45.981 | Using Phone          | 99%
+14:32:46.554 | Using Phone          | 100%
+14:32:47.125 | Using Phone          | 100%
+14:32:47.633 | Using Phone          | 100%
+14:32:48.204 | Using Phone          | 100%
+14:32:48.707 | Using Phone          | 100%
+14:32:49.270 | Using Phone          | 100%
+14:32:49.846 | Using Phone          | 100%
+14:32:50.423 | Using Phone          | 100%
+14:32:50.994 | Using Phone          | 100%
+14:32:51.501 | Using Phone          | 100%
+14:32:52.073 | Using Phone          | 100%
+14:32:52.576 | Using Phone          | 100%
+14:32:53.147 | Using Phone          | 100%
+14:32:53.717 | Using Phone          | 100%
+14:32:54.290 | Using Phone          | 100%
+14:32:54.862 | Using Phone          | 100%
+14:32:55.433 | Using Phone          | 100%
+14:32:55.935 | Using Phone          | 100%
+14:32:56.442 | Using Phone          | 81%
+14:32:57.008 | Using Phone          | 100%

@@ -1,0 +1,63 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+15:19:31.515 | Looking down to write | 83%
+15:19:32.089 | Looking Away         | 99%
+15:19:32.629 | Looking Away         | 100%
+15:19:33.173 | Looking Away         | 100%
+15:19:33.714 | Looking Away         | 100%
+15:19:34.265 | Looking Away         | 100%
+15:19:34.810 | Looking Away         | 99%
+15:19:35.346 | Looking Away         | 100%
+15:19:35.888 | Looking Away         | 100%
+15:19:36.436 | Looking Away         | 88%
+15:19:36.997 | Looking Away         | 72%
+15:19:37.535 | Looking Away         | 66%
+15:19:38.083 | Looking Away         | 68%
+15:19:38.645 | Looking Away         | 98%
+15:19:39.187 | Looking Away         | 99%
+15:19:39.730 | Looking Away         | 100%
+15:19:40.299 | Looking down to write | 65%
+15:19:40.855 | Looking Away         | 75%
+15:19:41.395 | Looking Away         | 67%
+15:19:41.944 | Looking Away         | 94%
+15:19:42.489 | Looking Away         | 72%
+15:19:43.033 | Looking Away         | 53%
+15:19:43.580 | Looking Away         | 90%
+15:19:44.134 | Looking Away         | 91%
+15:19:44.680 | Looking Away         | 85%
+15:19:45.244 | Looking Away         | 83%
+15:19:45.788 | Looking Away         | 74%
+15:19:46.332 | Looking Away         | 55%
+15:19:46.880 | Looking down to write | 68%
+15:19:47.435 | Looking Away         | 68%
+15:19:47.974 | Looking Away         | 98%
+15:19:48.522 | Looking Away         | 95%
+15:19:49.068 | Looking Away         | 93%
+15:19:49.619 | Looking Away         | 62%
+15:19:50.166 | Looking down to write | 95%
+15:19:50.700 | Looking down to write | 81%
+15:19:51.250 | Looking Away         | 100%
+15:19:51.796 | Looking down to write | 100%
+15:19:52.350 | Looking down to write | 100%
+15:19:52.920 | Looking down to write | 98%
+15:19:53.466 | Looking down to write | 99%
+15:19:54.012 | Looking Away         | 86%
+15:19:54.555 | Looking down to write | 90%
+15:19:55.101 | Looking Away         | 51%
+15:19:55.642 | Looking down to write | 69%
+15:19:56.194 | Looking Away         | 61%
+15:19:56.699 | Looking Away         | 99%
+15:19:57.251 | Looking Away         | 97%
+15:19:57.799 | Looking Away         | 96%
+15:19:58.346 | Looking Away         | 98%
+15:19:59.008 | Looking Away         | 100%
+15:19:59.716 | Looking Away         | 100%
+15:20:00.406 | Looking Away         | 99%
+15:20:00.912 | Looking Away         | 99%
+15:20:01.482 | Looking Away         | 96%
+15:20:02.142 | Looking Away         | 91%
+15:20:02.837 | Looking Away         | 99%
+15:20:03.458 | Looking Away         | 81%
+15:20:04.085 | Looking down to write | 52%
+15:20:04.726 | Looking down to write | 57%
+15:20:05.387 | Looking Away         | 97%

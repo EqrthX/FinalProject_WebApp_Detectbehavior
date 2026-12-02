@@ -1,0 +1,19 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+16:41:27.147 | Looking at the board | 100%
+16:41:27.723 | Looking at the board | 100%
+16:41:28.266 | Looking at the board | 100%
+16:41:28.811 | Looking at the board | 100%
+16:41:29.358 | Looking at the board | 100%
+16:41:29.903 | Looking at the board | 100%
+16:41:30.463 | Looking at the board | 100%
+16:41:31.006 | Looking at the board | 100%
+16:41:31.888 | Looking at the board | 100%
+16:41:32.435 | Looking at the board | 100%
+16:41:32.983 | Looking at the board | 100%
+16:41:33.528 | Looking at the board | 100%
+16:41:34.067 | Looking at the board | 100%
+16:41:34.616 | Looking at the board | 100%
+16:41:35.159 | Looking at the board | 100%
+16:41:35.707 | Looking at the board | 100%
+16:41:36.244 | Looking at the board | 100%

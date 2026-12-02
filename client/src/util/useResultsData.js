@@ -1,7 +1,12 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { supabase } from "../config/supabase";
-import { processSummaryData, processDataTo3MinIntervals, formatDuration } from "./dataProcessors";
+import {
+  processSummaryData,
+  processDataTo3MinIntervals,
+  formatDuration,
+  recordedSecondsFromSummaries,
+} from "./dataProcessors";
 
 export const useResultsData = () => {
   const teacher_id = localStorage.getItem("teacher_id");
@@ -210,8 +215,13 @@ export const useResultsData = () => {
         latestTimeForSort = Math.max(...logTimes);
         const minTime = Math.min(...logTimes);
         const maxTime = Math.max(...logTimes);
+        // Old estimate (first log to last log). Logs come once a minute, so this
+        // is about 1 minute short, and it also counts gaps between sessions.
         realDurationSeconds = (maxTime - minTime) / 1000;
       }
+      // Exact time from the server, the same number the Record page showed.
+      const serverSeconds = recordedSecondsFromSummaries(data.summaries);
+      if (serverSeconds !== null) realDurationSeconds = serverSeconds;
 
       return {
         key,

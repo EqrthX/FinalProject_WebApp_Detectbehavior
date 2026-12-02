@@ -1,0 +1,21 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+17:55:54.544 | ID:1 | Looking at the board | 81% | Phone:False
+17:55:55.632 | ID:3 | Using Phone   | 51% | Phone:False
+17:55:56.176 | ID:3 | Using Phone   | 52% | Phone:False
+17:55:56.720 | ID:3 | Using Phone   | 56% | Phone:False
+17:55:58.352 | ID:3 | Using Phone   | 55% | Phone:False
+17:56:05.920 | ID:4 | Looking at the board | 80% | Phone:False
+17:56:06.464 | ID:4 | Looking at the board | 83% | Phone:False
+17:56:07.007 | ID:4 | Looking at the board | 64% | Phone:False
+17:56:07.552 | ID:4 | Looking at the board | 80% | Phone:False
+17:56:09.711 | ID:4 | Using Phone   | 64% | Phone:False
+17:56:11.312 | ID:4 | Using Phone   | 55% | Phone:False
+17:56:11.856 | ID:4 | Using Phone   | 50% | Phone:False
+17:56:15.120 | ID:4 | Using Phone   | 52% | Phone:False
+17:56:17.296 | ID:4 | Using Phone   | 54% | Phone:False
+17:56:18.384 | ID:4 | Using Phone   | 55% | Phone:False
+17:56:19.424 | ID:4 | Using Phone   | 50% | Phone:False
+17:56:22.688 | ID:4 | Using Phone   | 57% | Phone:False
+17:56:23.232 | ID:4 | Using Phone   | 63% | Phone:False
+17:56:24.320 | ID:4 | Using Phone   | 53% | Phone:False

@@ -1,0 +1,54 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:36:51.358 | ID:2 | Looking down to write | 58% | Phone:False
+14:36:52.445 | ID:2 | Looking down to write | 61% | Phone:False
+14:36:52.990 | ID:2 | Looking down to write | 55% | Phone:False
+14:36:53.534 | ID:2 | Looking down to write | 52% | Phone:False
+14:36:54.077 | ID:2 | Looking down to write | 53% | Phone:False
+14:36:55.661 | ID:2 | Using Phone   | 62% | Phone:False
+14:36:56.206 | ID:2 | Using Phone   | 52% | Phone:False
+14:36:56.750 | ID:3 | Looking down to write | 62% | Phone:False
+14:36:57.293 | ID:3 | Looking down to write | 67% | Phone:False
+14:36:58.381 | ID:3 | Looking down to write | 63% | Phone:False
+14:36:58.926 | ID:3 | Looking down to write | 64% | Phone:False
+14:36:59.469 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:00.013 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:00.558 | ID:3 | Looking down to write | 66% | Phone:False
+14:37:01.101 | ID:3 | Looking down to write | 65% | Phone:False
+14:37:01.645 | ID:3 | Looking down to write | 66% | Phone:False
+14:37:02.190 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:02.733 | ID:3 | Looking down to write | 67% | Phone:False
+14:37:03.278 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:03.821 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:04.349 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:04.862 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:05.405 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:05.949 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:06.493 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:07.042 | ID:3 | Looking down to write | 60% | Phone:False
+14:37:07.581 | ID:3 | Looking down to write | 61% | Phone:False
+14:37:08.125 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:08.670 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:09.213 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:09.757 | ID:3 | Looking down to write | 65% | Phone:False
+14:37:10.302 | ID:3 | Looking down to write | 61% | Phone:False
+14:37:10.846 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:11.389 | ID:3 | Looking down to write | 57% | Phone:False
+14:37:11.934 | ID:3 | Looking down to write | 62% | Phone:False
+14:37:12.478 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:13.021 | ID:3 | Looking down to write | 66% | Phone:False
+14:37:13.549 | ID:3 | Looking down to write | 59% | Phone:False
+14:37:14.062 | ID:3 | Looking down to write | 55% | Phone:False
+14:37:14.606 | ID:3 | Looking down to write | 67% | Phone:False
+14:37:15.150 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:15.693 | ID:3 | Looking down to write | 57% | Phone:False
+14:37:16.237 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:16.782 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:17.326 | ID:3 | Looking down to write | 63% | Phone:False
+14:37:17.869 | ID:3 | Looking down to write | 64% | Phone:False
+14:37:18.413 | ID:3 | Looking down to write | 59% | Phone:False
+14:37:18.958 | ID:3 | Looking down to write | 55% | Phone:False
+14:37:19.501 | ID:3 | Looking down to write | 55% | Phone:False
+14:37:20.046 | ID:3 | Looking down to write | 57% | Phone:False
+14:37:20.590 | ID:3 | Looking down to write | 51% | Phone:False
+14:37:21.133 | ID:3 | Looking down to write | 59% | Phone:False

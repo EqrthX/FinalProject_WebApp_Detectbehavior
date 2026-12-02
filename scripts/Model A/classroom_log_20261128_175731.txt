@@ -1,0 +1,29 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+17:57:36.557 | ID:2 | Looking at the board | 78% | Phone:False
+17:57:38.140 | ID:2 | Using Phone   | 61% | Phone:False
+17:57:50.604 | ID:4 | Looking at the board | 63% | Phone:False
+17:57:51.149 | ID:4 | Looking down to write | 72% | Phone:False
+17:57:52.781 | ID:4 | Looking down to write | 57% | Phone:False
+17:57:53.325 | ID:4 | Looking down to write | 60% | Phone:False
+17:57:53.869 | ID:4 | Looking down to write | 66% | Phone:False
+17:57:54.413 | ID:4 | Looking down to write | 66% | Phone:False
+17:57:54.957 | ID:4 | Looking down to write | 63% | Phone:False
+17:57:55.485 | ID:4 | Looking down to write | 67% | Phone:False
+17:57:55.997 | ID:4 | Looking down to write | 64% | Phone:False
+17:57:57.085 | ID:4 | Looking down to write | 54% | Phone:False
+17:57:57.629 | ID:4 | Looking down to write | 52% | Phone:False
+17:57:58.173 | ID:4 | Looking down to write | 52% | Phone:False
+17:57:59.261 | ID:4 | Looking down to write | 60% | Phone:False
+17:57:59.805 | ID:4 | Looking down to write | 54% | Phone:False
+17:58:00.348 | ID:4 | Looking down to write | 60% | Phone:False
+17:58:00.893 | ID:4 | Looking down to write | 60% | Phone:False
+17:58:01.437 | ID:4 | Looking down to write | 70% | Phone:False
+17:58:01.981 | ID:4 | Looking down to write | 79% | Phone:False
+17:58:02.525 | ID:4 | Looking down to write | 67% | Phone:False
+17:58:03.069 | ID:4 | Looking down to write | 62% | Phone:False
+17:58:03.613 | ID:4 | Looking down to write | 64% | Phone:False
+17:58:04.157 | ID:4 | Looking down to write | 64% | Phone:False
+17:58:04.684 | ID:4 | Looking down to write | 55% | Phone:False
+17:58:05.741 | ID:4 | Looking down to write | 50% | Phone:False
+17:58:06.284 | ID:4 | Looking down to write | 57% | Phone:False

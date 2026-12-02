@@ -1,0 +1,22 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+16:52:24.394 | ID:1 | Using Phone   | 76% | Phone:False
+16:52:25.446 | ID:2 | Using Phone   | 75% | Phone:False
+16:52:25.990 | ID:2 | Using Phone   | 61% | Phone:False
+16:52:26.534 | ID:2 | Using Phone   | 54% | Phone:False
+16:52:27.622 | ID:2 | Using Phone   | 52% | Phone:False
+16:52:28.166 | ID:2 | Using Phone   | 54% | Phone:False
+16:52:34.694 | ID:3 | Using Phone   | 68% | Phone:False
+16:52:35.237 | ID:3 | Using Phone   | 60% | Phone:False
+16:52:35.782 | ID:3 | Using Phone   | 60% | Phone:False
+16:52:44.982 | ID:8 | Using Phone   | 75% | Phone:False
+16:52:45.510 | ID:8 | Using Phone   | 84% | Phone:False
+16:52:46.022 | ID:8 | Using Phone   | 81% | Phone:True
+16:52:48.742 | ID:9 | Looking Away  | 78% | Phone:False
+16:52:49.286 | ID:10 | Using Phone   | 82% | Phone:False
+16:52:49.830 | ID:10 | Using Phone   | 83% | Phone:True
+16:52:50.374 | ID:10 | Using Phone   | 80% | Phone:False
+16:52:50.918 | ID:10 | Using Phone   | 75% | Phone:False
+16:52:51.462 | ID:10 | Using Phone   | 70% | Phone:False
+16:52:56.854 | ID:12 | Using Phone   | 78% | Phone:False
+16:52:57.397 | ID:12 | Using Phone   | 79% | Phone:False

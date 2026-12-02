@@ -1,0 +1,65 @@
+Timestamp | Class | Confidence
+---------------------------------------------
+16:36:41.501 | Looking down to write | 55%
+16:36:42.079 | Using Phone          | 75%
+16:36:42.631 | Using Phone          | 73%
+16:36:43.174 | Looking at the board | 58%
+16:36:43.719 | Using Phone          | 80%
+16:36:44.271 | Looking at the board | 67%
+16:36:44.821 | Using Phone          | 55%
+16:36:45.367 | Using Phone          | 93%
+16:36:45.906 | Using Phone          | 72%
+16:36:46.453 | Using Phone          | 48%
+16:36:46.993 | Using Phone          | 88%
+16:36:47.552 | Using Phone          | 58%
+16:36:48.099 | Looking down to write | 75%
+16:36:48.664 | Looking down to write | 86%
+16:36:49.207 | Looking down to write | 67%
+16:36:49.754 | Looking down to write | 71%
+16:36:50.296 | Looking down to write | 65%
+16:36:50.841 | Using Phone          | 53%
+16:36:51.383 | Looking down to write | 46%
+16:36:51.940 | Looking down to write | 65%
+16:36:52.483 | Using Phone          | 76%
+16:36:53.040 | Looking Away         | 88%
+16:36:53.598 | Using Phone          | 49%
+16:36:54.137 | Using Phone          | 66%
+16:36:54.703 | Looking Away         | 69%
+16:36:55.249 | Looking Away         | 86%
+16:36:55.788 | Looking Away         | 86%
+16:36:56.335 | Looking Away         | 93%
+16:36:56.886 | Using Phone          | 52%
+16:36:57.418 | Looking Away         | 93%
+16:36:57.968 | Using Phone          | 45%
+16:36:58.517 | Using Phone          | 52%
+16:36:59.071 | Using Phone          | 100%
+16:36:59.614 | Using Phone          | 99%
+16:37:00.151 | Using Phone          | 79%
+16:37:00.694 | Looking at the board | 64%
+16:37:01.237 | Looking Away         | 53%
+16:37:01.784 | Looking Away         | 52%
+16:37:02.346 | Looking Away         | 79%
+16:37:02.888 | Looking Away         | 83%
+16:37:03.453 | Using Phone          | 55%
+16:37:03.995 | Using Phone          | 56%
+16:37:04.541 | Looking down to write | 49%
+16:37:05.085 | Looking Away         | 50%
+16:37:05.623 | Using Phone          | 93%
+16:37:06.171 | Using Phone          | 86%
+16:37:06.731 | Using Phone          | 65%
+16:37:07.271 | Using Phone          | 58%
+16:37:07.817 | Using Phone          | 47%
+16:37:08.364 | Looking Away         | 74%
+16:37:08.917 | Using Phone          | 73%
+16:37:09.473 | Using Phone          | 97%
+16:37:10.031 | Looking Away         | 79%
+16:37:10.582 | Looking Away         | 68%
+16:37:11.132 | Using Phone          | 66%
+16:37:11.687 | Using Phone          | 80%
+16:37:12.255 | Looking Away         | 53%
+16:37:12.816 | Using Phone          | 84%
+16:37:13.366 | Looking Away         | 44%
+16:37:13.920 | Using Phone          | 95%
+16:37:14.466 | Using Phone          | 90%
+16:37:15.011 | Using Phone          | 88%
+16:37:15.556 | Using Phone          | 92%

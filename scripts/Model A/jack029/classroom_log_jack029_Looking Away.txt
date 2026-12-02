@@ -1,0 +1,69 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+13:58:27.857 | ID:1 | Looking Away          | 57% | Phone:False
+13:58:28.532 | ID:1 | Looking Away          | 58% | Phone:False
+13:58:29.057 | ID:1 | Looking Away          | 58% | Phone:False
+13:58:29.557 | ID:1 | Looking Away          | 56% | Phone:False
+13:58:30.076 | ID:1 | Looking Away          | 58% | Phone:False
+13:58:30.603 | ID:1 | Looking Away          | 77% | Phone:False
+13:58:31.118 | ID:1 | Looking Away          | 63% | Phone:False
+13:58:31.647 | ID:1 | Looking Away          | 59% | Phone:False
+13:58:32.177 | ID:1 | Looking Away          | 68% | Phone:False
+13:58:32.694 | ID:1 | Looking Away          | 70% | Phone:False
+13:58:33.212 | ID:1 | Looking Away          | 81% | Phone:False
+13:58:33.740 | ID:1 | Looking Away          | 79% | Phone:False
+13:58:34.252 | ID:1 | Looking Away          | 82% | Phone:False
+13:58:34.781 | ID:1 | Looking Away          | 82% | Phone:False
+13:58:35.282 | ID:1 | Looking Away          | 72% | Phone:False
+13:58:35.804 | ID:1 | Looking Away          | 72% | Phone:False
+13:58:36.317 | ID:1 | Looking Away          | 70% | Phone:False
+13:58:36.847 | ID:1 | Looking Away          | 79% | Phone:False
+13:58:37.372 | ID:1 | Looking Away          | 65% | Phone:False
+13:58:37.884 | ID:1 | Looking Away          | 68% | Phone:False
+13:58:38.414 | ID:1 | Looking Away          | 71% | Phone:False
+13:58:38.943 | ID:1 | Looking Away          | 80% | Phone:False
+13:58:39.456 | ID:1 | Looking Away          | 80% | Phone:False
+13:58:39.986 | ID:1 | Looking Away          | 79% | Phone:False
+13:58:40.531 | ID:1 | Looking Away          | 81% | Phone:False
+13:58:41.044 | ID:1 | Looking Away          | 83% | Phone:False
+13:58:41.638 | ID:1 | Looking Away          | 83% | Phone:False
+13:58:42.170 | ID:1 | Looking Away          | 76% | Phone:False
+13:58:42.690 | ID:1 | Looking Away          | 68% | Phone:False
+13:58:43.258 | ID:1 | Looking Away          | 73% | Phone:False
+13:58:43.789 | ID:1 | Looking Away          | 73% | Phone:False
+13:58:44.335 | ID:1 | Looking Away          | 71% | Phone:False
+13:58:44.911 | ID:1 | Looking Away          | 64% | Phone:False
+13:58:45.460 | ID:1 | Looking Away          | 65% | Phone:False
+13:58:45.973 | ID:1 | Looking Away          | 56% | Phone:False
+13:58:46.489 | ID:1 | Looking Away          | 62% | Phone:False
+13:58:47.036 | ID:1 | Looking Away          | 68% | Phone:False
+13:58:47.601 | ID:1 | Looking Away          | 67% | Phone:False
+13:58:48.101 | ID:1 | Looking Away          | 61% | Phone:False
+13:58:48.652 | ID:1 | Looking Away          | 72% | Phone:False
+13:58:49.155 | ID:1 | Looking Away          | 75% | Phone:False
+13:58:49.676 | ID:1 | Looking Away          | 75% | Phone:False
+13:58:50.187 | ID:1 | Looking Away          | 64% | Phone:False
+13:58:50.717 | ID:1 | Looking Away          | 73% | Phone:False
+13:58:51.249 | ID:1 | Looking Away          | 74% | Phone:False
+13:58:51.762 | ID:1 | Looking Away          | 69% | Phone:False
+13:58:52.292 | ID:1 | Looking Away          | 71% | Phone:False
+13:58:52.812 | ID:1 | Looking Away          | 69% | Phone:False
+13:58:53.324 | ID:1 | Looking Away          | 75% | Phone:False
+13:58:53.854 | ID:1 | Looking Away          | 66% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 0 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 0 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 50 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 50 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 0.00% | ไม่ตั้งใจเรียน 100.00%
+==================================================

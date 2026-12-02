@@ -1,0 +1,17 @@
+# Packages the backend TESTS need. Used by GitHub Actions (.github/workflows/ci.yml).
+# The tests replace torch, OpenCV and YOLO with fakes, so those ~2 GB of
+# packages are not installed in CI. Versions match requirement_cpu.txt:
+# when you upgrade one there, change it here too.
+fastapi==0.115.14
+starlette==0.46.2
+pydantic==2.11.7
+pydantic_core==2.33.2
+anyio==4.9.0
+httpx==0.28.1
+python-dotenv==1.1.1
+supabase==2.22.1
+supabase-auth==2.22.1
+postgrest==2.22.1
+realtime==2.22.1
+storage3==2.22.1
+python-multipart==0.0.20

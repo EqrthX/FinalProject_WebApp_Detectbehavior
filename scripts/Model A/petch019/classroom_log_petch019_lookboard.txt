@@ -1,0 +1,72 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+14:03:56.344 | ID:1 | Looking at the board  | 82% | Phone:False
+14:03:57.031 | ID:1 | Looking at the board  | 83% | Phone:False
+14:03:57.534 | ID:1 | Looking at the board  | 82% | Phone:False
+14:03:58.036 | ID:1 | Looking at the board  | 82% | Phone:False
+14:03:58.550 | ID:1 | Looking at the board  | 82% | Phone:False
+14:03:59.063 | ID:1 | Looking at the board  | 81% | Phone:False
+14:03:59.572 | ID:1 | Looking at the board  | 79% | Phone:False
+14:04:00.077 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:00.597 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:01.136 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:01.637 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:02.138 | ID:1 | Looking at the board  | 79% | Phone:False
+14:04:02.640 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:03.140 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:03.672 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:04.202 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:04.740 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:05.267 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:05.796 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:06.309 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:06.837 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:07.338 | ID:1 | Looking at the board  | 82% | Phone:False
+14:04:07.868 | ID:1 | Looking at the board  | 76% | Phone:False
+14:04:08.372 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:08.900 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:09.412 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:09.916 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:10.436 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:10.965 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:11.476 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:11.979 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:12.480 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:13.010 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:13.541 | ID:1 | Looking at the board  | 71% | Phone:False
+14:04:14.042 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:14.570 | ID:1 | Looking at the board  | 75% | Phone:False
+14:04:15.077 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:15.584 | ID:1 | Looking at the board  | 85% | Phone:False
+14:04:16.100 | ID:1 | Looking at the board  | 85% | Phone:False
+14:04:16.644 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:17.146 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:17.675 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:18.212 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:18.741 | ID:1 | Looking at the board  | 71% | Phone:False
+14:04:19.268 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:19.769 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:20.281 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:20.808 | ID:1 | Looking at the board  | 84% | Phone:False
+14:04:21.337 | ID:1 | Looking at the board  | 77% | Phone:False
+14:04:21.844 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:22.372 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:22.900 | ID:1 | Looking at the board  | 83% | Phone:False
+14:04:23.912 | ID:1 | Looking at the board  | 83% | Phone:False
+
+
+==================================================
+📊 สรุปผลพฤติกรรมในห้องเรียน (Summary Report)
+==================================================
+🟢 กลุ่มตั้งใจเรียน (Attentive):
+   - Looking at the board  : 53 ครั้ง (Logs)
+   - Looking down to write : 0 ครั้ง (Logs)
+   >> รวมตั้งใจเรียนทั้งหมด : 53 ครั้ง (Logs)
+--------------------------------------------------
+🔴 กลุ่มไม่ตั้งใจเรียน (Inattentive):
+   - Looking Away          : 0 ครั้ง (Logs)
+   - Using Phone           : 0 ครั้ง (Logs)
+   >> รวมไม่ตั้งใจเรียนทั้งหมด: 0 ครั้ง (Logs)
+--------------------------------------------------
+📈 สรุปภาพรวม: ตั้งใจเรียน 100.00% | ไม่ตั้งใจเรียน 0.00%
+==================================================

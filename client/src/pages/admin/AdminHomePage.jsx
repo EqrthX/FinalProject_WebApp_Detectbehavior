@@ -6,7 +6,7 @@ import { supabase } from "../../config/supabase.js";
 
 const AdminHomePage = () => {
   // 🔑 State สำหรับเก็บหมวดหมู่ที่ถูกเลือก
-  const [selectedCategory, setSelectedCategory] = useState("all");
+  const [selectedCategory] = useState("all");
 
   // 🔑 State สำหรับเก็บจำนวนรวม
   const [summaryCounts, setSummaryCounts] = useState({

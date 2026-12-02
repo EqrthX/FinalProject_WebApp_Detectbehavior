@@ -1,0 +1,12 @@
+Timestamp | ID | Status | Confidence | Phone_Detected
+------------------------------------------------------------
+15:03:31.274 | ID:1 | Unknown       | 0% | Phone:False
+15:03:32.390 | ID:1 | Unknown       | 0% | Phone:False
+15:03:32.947 | ID:1 | Unknown       | 0% | Phone:False
+15:03:33.524 | ID:1 | Unknown       | 0% | Phone:False
+15:03:34.037 | ID:1 | Unknown       | 0% | Phone:False
+15:03:34.597 | ID:1 | Unknown       | 0% | Phone:False
+15:03:35.157 | ID:1 | Unknown       | 0% | Phone:False
+15:03:36.216 | ID:1 | Unknown       | 0% | Phone:False
+15:03:37.332 | ID:1 | Unknown       | 0% | Phone:False
+15:03:37.888 | ID:1 | Unknown       | 0% | Phone:False
